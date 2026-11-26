@@ -1,0 +1,130 @@
+{
+  "method": "re-run of linegrain_census_v43_60 crossing loop (== census of record) over the MT-removed corpus; source finer state from LAW.line_state(...)[0] pre-LAW.to3.",
+  "mt_removed": true,
+  "to3_collapse": {
+    "stated": "stated",
+    "present*": "ghost",
+    "latent": "latent",
+    "ghost": "ghost",
+    "silent": "absent",
+    "silent*": "absent"
+  },
+  "fields": {
+    "color": {
+      "finer_counts": {
+        "stated": 127,
+        "present*": 0,
+        "latent": 0,
+        "ghost": 438,
+        "silent": 302,
+        "silent*": 0
+      },
+      "collapsed_cells_mine": {
+        "STIRRED": 267,
+        "UNHEARD": 158,
+        "GHOST-CARRY": 242,
+        "ECHO": 40,
+        "SURVIVAL": 70,
+        "LATENT-INVENTION": 11,
+        "GHOST-GROUNDED": 7,
+        "RENDERED": 31,
+        "DEFORMATION": 16,
+        "INVENTION": 24,
+        "PARTIAL-LOSS": 1
+      },
+      "committed_cells": {
+        "STIRRED": 267,
+        "GHOST-CARRY": 242,
+        "UNHEARD": 158,
+        "SURVIVAL": 70,
+        "ECHO": 40,
+        "RENDERED": 31,
+        "INVENTION": 24,
+        "DEFORMATION": 16,
+        "LATENT-INVENTION": 11,
+        "GHOST-GROUNDED": 7,
+        "PARTIAL-LOSS": 1
+      },
+      "source_3state": {
+        "absent": 302,
+        "ghost": 438,
+        "stated": 127
+      },
+      "task_existence_form": {
+        "stated": 127,
+        "latent": 0,
+        "ghost": 438,
+        "absent": 302
+      },
+      "latent_written_referent_3state": 0,
+      "total": 867,
+      "gates": {
+        "cell_reproduction": true,
+        "src3_matches_committed": true,
+        "finer_folds_to_src3": true,
+        "present_star_extinct": true,
+        "stated_folds_clean": true
+      }
+    },
+    "sound": {
+      "finer_counts": {
+        "stated": 35,
+        "present*": 0,
+        "latent": 10,
+        "ghost": 697,
+        "silent": 65,
+        "silent*": 148
+      },
+      "collapsed_cells_mine": {
+        "GHOST-CARRY": 422,
+        "UNHEARD": 177,
+        "STIRRED": 170,
+        "ECHO": 13,
+        "DEFORMATION": 7,
+        "RENDERED": 94,
+        "INVENTION": 39,
+        "SURVIVAL": 15,
+        "REVIVAL": 8,
+        "LATENT-ECHO": 2,
+        "GHOST-GROUNDED": 4,
+        "LATENT-INVENTION": 4
+      },
+      "committed_cells": {
+        "GHOST-CARRY": 422,
+        "UNHEARD": 177,
+        "STIRRED": 170,
+        "RENDERED": 94,
+        "INVENTION": 39,
+        "SURVIVAL": 15,
+        "ECHO": 13,
+        "REVIVAL": 8,
+        "DEFORMATION": 7,
+        "GHOST-GROUNDED": 4,
+        "LATENT-INVENTION": 4,
+        "LATENT-ECHO": 2
+      },
+      "source_3state": {
+        "ghost": 697,
+        "absent": 213,
+        "stated": 35,
+        "latent": 10
+      },
+      "task_existence_form": {
+        "stated": 35,
+        "latent": 10,
+        "ghost": 697,
+        "absent": 213
+      },
+      "latent_written_referent_3state": 10,
+      "total": 955,
+      "gates": {
+        "cell_reproduction": true,
+        "src3_matches_committed": true,
+        "finer_folds_to_src3": true,
+        "present_star_extinct": true,
+        "stated_folds_clean": true
+      }
+    }
+  },
+  "all_gates_pass": true
+}

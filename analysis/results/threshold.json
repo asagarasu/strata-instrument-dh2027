@@ -1,0 +1,132 @@
+{
+ "corpus": "FLORES-200 dev (997 line-aligned sentences/direction)",
+ "directions": [
+  "en->de",
+  "en->jp",
+  "en->zh",
+  "fr->de",
+  "fr->en",
+  "fr->zh",
+  "zh->de",
+  "zh->en"
+ ],
+ "n_pairs_pooled": 7976,
+ "pooled": {
+  "n": 7976,
+  "mean": 0.8626,
+  "median": 0.8709,
+  "min": 0.3315,
+  "max": 0.9843,
+  "p5": 0.7543,
+  "p25": 0.8287,
+  "p50": 0.8709,
+  "p75": 0.9056,
+  "p95": 0.9474
+ },
+ "per_direction": {
+  "en->de": {
+   "n": 997,
+   "mean": 0.8784,
+   "median": 0.882,
+   "min": 0.6703,
+   "max": 0.9765,
+   "p5": 0.797,
+   "p25": 0.8543,
+   "p50": 0.882,
+   "p75": 0.9105,
+   "p95": 0.9431
+  },
+  "en->jp": {
+   "n": 997,
+   "mean": 0.8439,
+   "median": 0.8536,
+   "min": 0.5525,
+   "max": 0.9641,
+   "p5": 0.7561,
+   "p25": 0.8165,
+   "p50": 0.8536,
+   "p75": 0.8785,
+   "p95": 0.9121
+  },
+  "en->zh": {
+   "n": 997,
+   "mean": 0.8566,
+   "median": 0.8671,
+   "min": 0.4308,
+   "max": 0.9632,
+   "p5": 0.7625,
+   "p25": 0.8286,
+   "p50": 0.8671,
+   "p75": 0.8943,
+   "p95": 0.927
+  },
+  "fr->de": {
+   "n": 997,
+   "mean": 0.9163,
+   "median": 0.9276,
+   "min": 0.6768,
+   "max": 0.9843,
+   "p5": 0.8268,
+   "p25": 0.8961,
+   "p50": 0.9276,
+   "p75": 0.9482,
+   "p95": 0.9662
+  },
+  "fr->en": {
+   "n": 997,
+   "mean": 0.8989,
+   "median": 0.906,
+   "min": 0.6355,
+   "max": 0.9816,
+   "p5": 0.8151,
+   "p25": 0.8779,
+   "p50": 0.906,
+   "p75": 0.9282,
+   "p95": 0.9563
+  },
+  "fr->zh": {
+   "n": 997,
+   "mean": 0.8356,
+   "median": 0.8463,
+   "min": 0.3315,
+   "max": 0.9514,
+   "p5": 0.727,
+   "p25": 0.8013,
+   "p50": 0.8463,
+   "p75": 0.8779,
+   "p95": 0.9141
+  },
+  "zh->de": {
+   "n": 997,
+   "mean": 0.8149,
+   "median": 0.8199,
+   "min": 0.3624,
+   "max": 0.9626,
+   "p5": 0.7104,
+   "p25": 0.7788,
+   "p50": 0.8199,
+   "p75": 0.8595,
+   "p95": 0.9048
+  },
+  "zh->en": {
+   "n": 997,
+   "mean": 0.8566,
+   "median": 0.8671,
+   "min": 0.4308,
+   "max": 0.9632,
+   "p5": 0.7625,
+   "p25": 0.8286,
+   "p50": 0.8671,
+   "p75": 0.8943,
+   "p95": 0.927
+  }
+ },
+ "chosen_bar": 0.7543,
+ "chosen_rule": "5th percentile of pooled faithful-pair LaBSE cosine",
+ "crosscheck_constant": {
+  "value": 0.8,
+  "source": "IndicTrans2",
+  "meaning": "raw-cosine >=0.80 = strong semantic match"
+ },
+ "note": "FLORES is prose-sentence-level; STRATA crossings are poetic LINES (shorter/denser). Threshold is an EXTERNAL reference floor, deliberately NOT self-calibrated on STRATA."
+}

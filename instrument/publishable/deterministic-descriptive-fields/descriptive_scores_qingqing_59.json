@@ -1,0 +1,8580 @@
+{
+  "what": "deterministic descriptive fields — e7 corpus-breadth, board qingqing",
+  "registration": "caesitas_proto/corpus_breadth_scoring_registration_56.md §C/§D",
+  "law": "methodology_statement_0716.md §3/§5/§6/§7/§8/§9; RULERS.md A1/A3/A4/A5/A7",
+  "source_lang": "zh",
+  "flags": [
+    "F1 grain=poem (line needs chair alignment, unfrozen)",
+    "F2 booleans en+zh only; de/jp/fr target states UNAVAILABLE",
+    "F3 raw scalar deltas NON-TRANSFERABLE (§3); equating unfrozen"
+  ],
+  "manifest": {
+    "axes": {
+      "color_salience_axis_48.npz": {
+        "sha256": "581d378126a16b893968fb4dda6520ecea0e5ecfe2c66c7983e683f7ed12b686",
+        "key": "axis",
+        "field": "color",
+        "credential": "AUC .879 [.830-.926] (R1-gamma, RULERS A3)"
+      },
+      "sound_salience_axis_v3_49.npz": {
+        "sha256": "80443b38810f5fd28374b370c945f703bda3e9f9c6e87378820f726d2e53ddb8",
+        "key": "axis",
+        "field": "sound",
+        "credential": ".815 [.786-.843] (R1-gamma, RULERS A5, realized)"
+      }
+    },
+    "boolean_lexicons": {
+      "trait_labelers.py": "02f177611b7cdefde9fa8efb701bc128e8503d20f747b1a4bb6358328d1bbc1b"
+    },
+    "comparator": {
+      "rubric_compare.py": "0bcc7a1a6aee9145f5e3854e9a0e806a2ceaa544e08e6eba551f9e31a8f325e8"
+    },
+    "model": {
+      "LaBSE/model.safetensors": {
+        "sha256": "77d8e1f2dbab6eb5d3c261ce9d3dbf1e3c69e02938c95f934f94f42c22dfa31f"
+      }
+    },
+    "latent_carriers": {
+      "sound_amended": "9a487608afe4a31e09c743b3b93a33063885c1f260f9dd464ebd187b516f8aa6",
+      "written_labeler": "5378419bd78805cfa12e6bbf3a95cd2566a83e0b9c89105af653060fc70a0d2c",
+      "etym_chains": "311326f6bea392d6027dd4fdba86db01c45b8cbe9ce1b658d4e2c98ab34bf335",
+      "rubric_compare": "0bcc7a1a6aee9145f5e3854e9a0e806a2ceaa544e08e6eba551f9e31a8f325e8"
+    },
+    "seed": 48,
+    "board": "qingqing",
+    "source_lang": "zh",
+    "source_rid": "zh:gushi19_02",
+    "certificate_drift": 0.0,
+    "n_inventory": 775,
+    "corpus_present": {
+      "de:bethge_1907": {
+        "sha256": "8938dd9c67cb6a953febd20e709beffe2e6fa482b493a2d64b404d13f8d57b28",
+        "tier": "repo",
+        "file": "<LAB>/corpus/ensemble/qingqing_hepancao/bethge_de_1907.md",
+        "spec": "M",
+        "parsed_n_lines": 15,
+        "registered_exp": 15,
+        "text_redacted_in_outputs": false
+      },
+      "de:heilmann_1905": {
+        "sha256": "a7c71c2dcfd6984841dc8c873c4da64747b29e0b04cfbb5d11320f3d21c34c61",
+        "tier": "repo",
+        "file": "<LAB>/corpus/ensemble/qingqing_hepancao/heilmann_de_1905.md",
+        "spec": "X",
+        "parsed_n_lines": 10,
+        "registered_exp": 10,
+        "text_redacted_in_outputs": false
+      },
+      "en:birrell": {
+        "sha256": "24d282043d5dd9683ede66a86277beed40a182fb123cc6dcf04c0b3b5dd6913c",
+        "tier": "local",
+        "file": "<ACQUISITIONS>/birrell_jade_terrace/qingqing_hepan_cao.md",
+        "spec": "M",
+        "parsed_n_lines": 10,
+        "registered_exp": 10,
+        "text_redacted_in_outputs": false
+      },
+      "en:giles_1898": {
+        "sha256": "4baa7e5e6156b2ba93b8687f02bc2575d90c2a1920b2043b4c463e6876e6a663",
+        "tier": "repo",
+        "file": "<LAB>/corpus/ensemble/qingqing_hepancao/giles_en_1898.md",
+        "spec": "X",
+        "parsed_n_lines": 10,
+        "registered_exp": 10,
+        "text_redacted_in_outputs": false
+      },
+      "en:owen": {
+        "sha256": "b05e425572a63eea4230e6497d2c3e9e3c59b13b0c9b191801e31b9e4440bc39",
+        "tier": "local",
+        "file": "<ACQUISITIONS>/owen_norton/qingqing_hepan_cao.md",
+        "spec": "M",
+        "parsed_n_lines": 10,
+        "registered_exp": null,
+        "text_redacted_in_outputs": false
+      },
+      "en:pound_1915": {
+        "sha256": "2d4f09b3791ac86454c040557e82975f83955d42f7838aa2f137833506d54a6c",
+        "tier": "repo",
+        "file": "<LAB>/corpus/ensemble/qingqing_hepancao/pound_en_1915.md",
+        "spec": "M",
+        "parsed_n_lines": 9,
+        "registered_exp": 9,
+        "text_redacted_in_outputs": false
+      },
+      "en:waley_1918": {
+        "sha256": "09ac206f7f446b39be623c66cdd29f99ce1f1433506f99e070c52ca1468a4109",
+        "tier": "repo",
+        "file": "<LAB>/corpus/ensemble/qingqing_hepancao/waley_en_1918.md",
+        "spec": "M",
+        "parsed_n_lines": 16,
+        "registered_exp": 16,
+        "text_redacted_in_outputs": false
+      },
+      "en:watson": {
+        "sha256": "a3936729126add90da6ed2080e92e66d6271763cb25a456e6b2ba12541b4d104",
+        "tier": "local",
+        "file": "<ACQUISITIONS>/watson_chinese_lyricism/qingqing_hepan_cao.md",
+        "spec": "M",
+        "parsed_n_lines": 10,
+        "registered_exp": null,
+        "text_redacted_in_outputs": false
+      },
+      "en:xu_yuanchong": {
+        "sha256": "fbac94e3551f2ea3d910b46f124fa6d493efe4cffa24fad28eaab6d31fea7296",
+        "tier": "local",
+        "file": "<ACQUISITIONS>/xu_yuanchong/qingqing_hepan_cao.md",
+        "spec": "M",
+        "parsed_n_lines": 10,
+        "registered_exp": null,
+        "text_redacted_in_outputs": false
+      },
+      "zh:gushi19_02": {
+        "sha256": "f0f03216b8f56d542bb13ea176c6e3c6680a63429286ef16ad832cd5f367bff1",
+        "tier": "repo",
+        "file": "<LAB>/corpus/tang_en/zh_source/gushi19shou_02_qingqing_hepan_cao.txt",
+        "spec": "S",
+        "parsed_n_lines": 10,
+        "registered_exp": 10,
+        "text_redacted_in_outputs": false
+      }
+    },
+    "corpus_missing": [],
+    "inventory_size": 775,
+    "seats_missing": []
+  },
+  "supersedes_beside": "descriptive_scores_qingqing_56.json (originals kept; v2 = the corrected pipeline, manual SCORING_MANUAL_0726_59)",
+  "ruled_cuts": {
+    "cuts": {
+      "color": 0.014943544323258378,
+      "sound": 0.02417336407884733
+    },
+    "tiers": {
+      "color": "ADOPTED (flagship)",
+      "sound": "SUGGESTED boundary (her ruling 07-26 — lower confidence, declared)"
+    },
+    "line_cuts": {
+      "color": 0.045825570756125054,
+      "sound": 0.06521584551994863
+    },
+    "source_sha256": "210f106c90fe57fafcaa31358095b42beec33256dd9692cfa03f6dcba28202a8"
+  },
+  "scalar_readings": {
+    "de:bethge_1907": [
+      {
+        "line_no": 1,
+        "text": "Am Ufer dehnt sich heller grüner Rasen,",
+        "reading": {
+          "color": 0.14448830553974062,
+          "sound": -0.005737546758647752
+        },
+        "top_delta": {
+          "color": [
+            [
+              "grüner",
+              0.09187362403953461
+            ],
+            [
+              "Rasen,",
+              0.055772230511841325
+            ],
+            [
+              "heller",
+              0.033989599452850364
+            ],
+            [
+              "dehnt",
+              -0.017701334465233365
+            ],
+            [
+              "sich",
+              -0.009754993821120078
+            ],
+            [
+              "Am",
+              -0.0049950566263721186
+            ],
+            [
+              "Ufer",
+              -0.0002800167364937767
+            ]
+          ],
+          "sound": [
+            [
+              "grüner",
+              -0.01891766917669881
+            ],
+            [
+              "heller",
+              0.010104151240624384
+            ],
+            [
+              "Am",
+              0.007469451760191401
+            ],
+            [
+              "dehnt",
+              -0.004097841036575317
+            ],
+            [
+              "Rasen,",
+              -0.0038325823274024118
+            ],
+            [
+              "sich",
+              0.0025731313111324525
+            ],
+            [
+              "Ufer",
+              0.0020316694991194054
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 2,
+        "text": "Und junge Weiden nicken in die Flut.",
+        "reading": {
+          "color": 0.0011919930454176164,
+          "sound": 0.0596717498979103
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Und",
+              0.036037430354367635
+            ],
+            [
+              "Weiden",
+              0.030818874299629907
+            ],
+            [
+              "junge",
+              0.025182432779303918
+            ],
+            [
+              "nicken",
+              0.014715479517241614
+            ],
+            [
+              "in",
+              -0.010177413714657302
+            ],
+            [
+              "die",
+              -0.010118093589095921
+            ],
+            [
+              "Flut.",
+              -0.0007815565899964086
+            ]
+          ],
+          "sound": [
+            [
+              "junge",
+              -0.0727632587028878
+            ],
+            [
+              "nicken",
+              0.05045107553603396
+            ],
+            [
+              "Weiden",
+              -0.03458189022158628
+            ],
+            [
+              "die",
+              -0.026095100511962427
+            ],
+            [
+              "Flut.",
+              -0.024201972702120794
+            ],
+            [
+              "in",
+              -0.006249100361265303
+            ],
+            [
+              "Und",
+              -0.00460760087021847
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 3,
+        "text": "Das Fenster öffnet sich. In strahlendem",
+        "reading": {
+          "color": 0.048052575518663265,
+          "sound": -0.024962883345980787
+        },
+        "top_delta": {
+          "color": [
+            [
+              "öffnet",
+              0.05330441020925563
+            ],
+            [
+              "strahlendem",
+              0.03913642930672094
+            ],
+            [
+              "In",
+              0.013930590245690488
+            ],
+            [
+              "Fenster",
+              0.01274701193115698
+            ],
+            [
+              "Das",
+              0.01154006577812948
+            ],
+            [
+              "sich.",
+              -0.009664925139020203
+            ]
+          ],
+          "sound": [
+            [
+              "Fenster",
+              -0.07002703447064225
+            ],
+            [
+              "strahlendem",
+              0.0065250381223037855
+            ],
+            [
+              "Das",
+              0.006008056652010069
+            ],
+            [
+              "In",
+              0.005270851090361576
+            ],
+            [
+              "sich.",
+              0.0036404000903939963
+            ],
+            [
+              "öffnet",
+              0.0016813555495531797
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 4,
+        "text": "Gewand erscheint die allerschönste Frau",
+        "reading": {
+          "color": 0.03282659326916914,
+          "sound": -0.00738545020106687
+        },
+        "top_delta": {
+          "color": [
+            [
+              "allerschönste",
+              0.07205090097218518
+            ],
+            [
+              "die",
+              0.014856331505932262
+            ],
+            [
+              "Frau",
+              0.012886359754614725
+            ],
+            [
+              "erscheint",
+              0.00805770233975333
+            ],
+            [
+              "Gewand",
+              0.0033982738973514608
+            ]
+          ],
+          "sound": [
+            [
+              "Frau",
+              -0.06639305515404713
+            ],
+            [
+              "erscheint",
+              0.02697333861027944
+            ],
+            [
+              "Gewand",
+              -0.016093071990760363
+            ],
+            [
+              "allerschönste",
+              0.005901692885395493
+            ],
+            [
+              "die",
+              0.0014721447195615613
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 5,
+        "text": "Und blickt tiefatmend in das klare Wasser.",
+        "reading": {
+          "color": 0.052183085084423764,
+          "sound": -0.0035703746698645747
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Wasser.",
+              0.06183084999097004
+            ],
+            [
+              "klare",
+              0.04486089737274368
+            ],
+            [
+              "Und",
+              0.015972802344622124
+            ],
+            [
+              "blickt",
+              0.01557572145396744
+            ],
+            [
+              "in",
+              0.013005400208246518
+            ],
+            [
+              "tiefatmend",
+              0.011124269039202737
+            ],
+            [
+              "das",
+              0.004053750572685824
+            ]
+          ],
+          "sound": [
+            [
+              "klare",
+              -0.057708450195051005
+            ],
+            [
+              "Wasser.",
+              -0.036921331056635726
+            ],
+            [
+              "tiefatmend",
+              0.021697370395973248
+            ],
+            [
+              "blickt",
+              -0.011628903565908354
+            ],
+            [
+              "in",
+              0.009871800372158982
+            ],
+            [
+              "das",
+              -0.006404636649225385
+            ],
+            [
+              "Und",
+              0.002742103209288871
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 6,
+        "text": "Wie ihre Wangen glühn! Wie ihre Arme",
+        "reading": {
+          "color": -0.02618433735892109,
+          "sound": 0.05385564397617129
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Arme",
+              0.017568793011843428
+            ],
+            [
+              "Wie",
+              -0.013572141132880845
+            ],
+            [
+              "Wangen",
+              -0.009392509637598061
+            ],
+            [
+              "ihre",
+              0.0031396235914183737
+            ],
+            [
+              "glühn!",
+              0.0028528032555477055
+            ],
+            [
+              "Wie",
+              0.0023670014412386572
+            ],
+            [
+              "ihre",
+              0.00023727457397938398
+            ]
+          ],
+          "sound": [
+            [
+              "glühn!",
+              0.06835789556781612
+            ],
+            [
+              "Wangen",
+              0.042585328260196884
+            ],
+            [
+              "ihre",
+              -0.03751985771517266
+            ],
+            [
+              "Arme",
+              -0.03748156176849676
+            ],
+            [
+              "Wie",
+              0.029746567043121237
+            ],
+            [
+              "ihre",
+              -0.0196342141178419
+            ],
+            [
+              "Wie",
+              0.002782022571643554
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 7,
+        "text": "Weiß aus der Seide des Gewandes schimmern!",
+        "reading": {
+          "color": 0.0712269870675096,
+          "sound": 0.04786064228221864
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Weiß",
+              0.09901889688966611
+            ],
+            [
+              "aus",
+              -0.016120681723223118
+            ],
+            [
+              "Seide",
+              0.014378448233383329
+            ],
+            [
+              "der",
+              -0.012298460083912846
+            ],
+            [
+              "des",
+              -0.011528780429757843
+            ],
+            [
+              "Gewandes",
+              0.007620657031151015
+            ],
+            [
+              "schimmern!",
+              -0.007323075098423754
+            ]
+          ],
+          "sound": [
+            [
+              "schimmern!",
+              0.08069334179336209
+            ],
+            [
+              "Gewandes",
+              0.02457342867467684
+            ],
+            [
+              "aus",
+              0.02322015273627947
+            ],
+            [
+              "der",
+              0.021149960260739026
+            ],
+            [
+              "des",
+              0.016313126511450025
+            ],
+            [
+              "Weiß",
+              -0.012803820885359238
+            ],
+            [
+              "Seide",
+              0.005071287966795852
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 8,
+        "text": "Ja, sie ist herrlich! Einstmals jubelte",
+        "reading": {
+          "color": -0.007753966967334536,
+          "sound": 0.026516258113429298
+        },
+        "top_delta": {
+          "color": [
+            [
+              "herrlich!",
+              -0.01073876959624177
+            ],
+            [
+              "ist",
+              0.01005160655429271
+            ],
+            [
+              "Ja,",
+              -0.008983713147873572
+            ],
+            [
+              "jubelte",
+              0.008240693150983056
+            ],
+            [
+              "sie",
+              0.004579748934764073
+            ],
+            [
+              "Einstmals",
+              -0.0015147446235460917
+            ]
+          ],
+          "sound": [
+            [
+              "jubelte",
+              0.04879721438670155
+            ],
+            [
+              "sie",
+              -0.04353764058779229
+            ],
+            [
+              "herrlich!",
+              -0.03981816945549349
+            ],
+            [
+              "Ja,",
+              0.019759830494099524
+            ],
+            [
+              "Einstmals",
+              0.017467331379885452
+            ],
+            [
+              "ist",
+              -0.0030962860694233284
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 9,
+        "text": "Das Volk ihr zu, da sie als Sängerin",
+        "reading": {
+          "color": -0.018304873609594846,
+          "sound": 0.08423181111221778
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Sängerin",
+              -0.029047579039847185
+            ],
+            [
+              "als",
+              0.008888038672403308
+            ],
+            [
+              "zu,",
+              0.008622396517278513
+            ],
+            [
+              "da",
+              0.007794055815781409
+            ],
+            [
+              "Das",
+              -0.00621479753037215
+            ],
+            [
+              "sie",
+              0.005058078849864575
+            ],
+            [
+              "Volk",
+              -0.005001442698767556
+            ],
+            [
+              "ihr",
+              -0.00023526412356587867
+            ]
+          ],
+          "sound": [
+            [
+              "Sängerin",
+              0.07856541264671846
+            ],
+            [
+              "Volk",
+              0.037226663310117404
+            ],
+            [
+              "sie",
+              -0.02570732261309222
+            ],
+            [
+              "als",
+              -0.022321097406049623
+            ],
+            [
+              "da",
+              -0.01695031172236261
+            ],
+            [
+              "zu,",
+              -0.016243896712431843
+            ],
+            [
+              "Das",
+              -0.012883117677309458
+            ],
+            [
+              "ihr",
+              0.004720985586074505
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 10,
+        "text": "Die Herzen sich der ganzen Welt gewann.",
+        "reading": {
+          "color": 0.01023509177170952,
+          "sound": -0.015742097237613044
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Herzen",
+              0.025199844391769487
+            ],
+            [
+              "gewann.",
+              0.01655340818986971
+            ],
+            [
+              "Die",
+              0.014272788155076564
+            ],
+            [
+              "sich",
+              -0.008908690824790169
+            ],
+            [
+              "ganzen",
+              -0.008055277425261556
+            ],
+            [
+              "der",
+              -0.003491839651821838
+            ],
+            [
+              "Welt",
+              -0.0011120152984313882
+            ]
+          ],
+          "sound": [
+            [
+              "gewann.",
+              -0.03934139258718854
+            ],
+            [
+              "Herzen",
+              -0.033332734760559674
+            ],
+            [
+              "Die",
+              -0.017133348965058866
+            ],
+            [
+              "ganzen",
+              -0.008775281301055527
+            ],
+            [
+              "Welt",
+              0.005826543434394552
+            ],
+            [
+              "der",
+              0.002410589661720766
+            ],
+            [
+              "sich",
+              -0.001600289440923379
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 11,
+        "text": "Nun ist sie eines reichen Mannes Gattin",
+        "reading": {
+          "color": 0.035929039636333975,
+          "sound": 0.0016636966492165305
+        },
+        "top_delta": {
+          "color": [
+            [
+              "reichen",
+              0.03836473408708499
+            ],
+            [
+              "sie",
+              0.01816274436727702
+            ],
+            [
+              "ist",
+              0.014454265632316565
+            ],
+            [
+              "Nun",
+              0.013223306454899796
+            ],
+            [
+              "eines",
+              -0.005368945240824138
+            ],
+            [
+              "Mannes",
+              0.005061995656855927
+            ],
+            [
+              "Gattin",
+              0.0002382235902005786
+            ]
+          ],
+          "sound": [
+            [
+              "reichen",
+              0.02831410967555345
+            ],
+            [
+              "sie",
+              -0.027469278759586137
+            ],
+            [
+              "Nun",
+              0.016146693970453305
+            ],
+            [
+              "ist",
+              -0.011288769291264138
+            ],
+            [
+              "Gattin",
+              0.009304864525298672
+            ],
+            [
+              "eines",
+              -0.007055453955311545
+            ],
+            [
+              "Mannes",
+              -0.0020700638306687686
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 12,
+        "text": "Und trauert, daß sie nicht mehr singen darf.",
+        "reading": {
+          "color": 0.0027373637743509094,
+          "sound": 0.07975957884992967
+        },
+        "top_delta": {
+          "color": [
+            [
+              "trauert,",
+              -0.021741106129849544
+            ],
+            [
+              "mehr",
+              0.01468792353364546
+            ],
+            [
+              "darf.",
+              0.014155383396142116
+            ],
+            [
+              "sie",
+              0.008450519765914273
+            ],
+            [
+              "Und",
+              -0.007600458385393739
+            ],
+            [
+              "singen",
+              0.005406184512356613
+            ],
+            [
+              "nicht",
+              -0.004597087485494856
+            ],
+            [
+              "daß",
+              -0.000891881406913847
+            ]
+          ],
+          "sound": [
+            [
+              "singen",
+              0.091615971927479
+            ],
+            [
+              "sie",
+              -0.04831714061905297
+            ],
+            [
+              "darf.",
+              -0.03321580922099136
+            ],
+            [
+              "trauert,",
+              0.031137110025008186
+            ],
+            [
+              "nicht",
+              -0.017965765611403076
+            ],
+            [
+              "mehr",
+              0.017505208971633712
+            ],
+            [
+              "daß",
+              -0.009360866366177292
+            ],
+            [
+              "Und",
+              -0.0008130563038281219
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 13,
+        "text": "Hat man ein Kleinod, soll mans gut verwahren.",
+        "reading": {
+          "color": -0.020905248199728173,
+          "sound": -0.040071625555366475
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Kleinod,",
+              -0.03807362400510544
+            ],
+            [
+              "verwahren.",
+              -0.03026628185262801
+            ],
+            [
+              "ein",
+              0.007227048315188993
+            ],
+            [
+              "gut",
+              -0.0071327297652680755
+            ],
+            [
+              "Hat",
+              -0.006776581905217552
+            ],
+            [
+              "soll",
+              0.0033998129015829423
+            ],
+            [
+              "mans",
+              -0.0014955376670515233
+            ],
+            [
+              "man",
+              0.0006300437257152486
+            ]
+          ],
+          "sound": [
+            [
+              "Kleinod,",
+              0.043316704185004495
+            ],
+            [
+              "Hat",
+              0.02849865213296285
+            ],
+            [
+              "gut",
+              0.0055570203725012896
+            ],
+            [
+              "ein",
+              -0.005156515866339743
+            ],
+            [
+              "mans",
+              0.005141928426002175
+            ],
+            [
+              "verwahren.",
+              -0.003467980450469532
+            ],
+            [
+              "soll",
+              -0.0015107052318664715
+            ],
+            [
+              "man",
+              -0.0011671894132154678
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 14,
+        "text": "Herr Gatte, Euer Kleinod hat zwei Füße:",
+        "reading": {
+          "color": 0.014007527871974505,
+          "sound": -0.008175231863407285
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Kleinod",
+              -0.022485917452243286
+            ],
+            [
+              "Herr",
+              0.012641306765581763
+            ],
+            [
+              "hat",
+              0.00891722595148852
+            ],
+            [
+              "Euer",
+              -0.006230834540856267
+            ],
+            [
+              "Füße:",
+              -0.004702813764876496
+            ],
+            [
+              "Gatte,",
+              -0.0019411017097235098
+            ],
+            [
+              "zwei",
+              -0.0010732600924806754
+            ]
+          ],
+          "sound": [
+            [
+              "Euer",
+              -0.021391790967598995
+            ],
+            [
+              "Kleinod",
+              0.017109062793069136
+            ],
+            [
+              "Füße:",
+              0.007631730244066198
+            ],
+            [
+              "Gatte,",
+              0.0069915907959925555
+            ],
+            [
+              "hat",
+              0.0037697385615985263
+            ],
+            [
+              "zwei",
+              -0.0006861581937722665
+            ],
+            [
+              "Herr",
+              0.0004017084877274268
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 15,
+        "text": "Gebt acht, daß Euch das Kleinod nicht entwischt!",
+        "reading": {
+          "color": -0.013729351687773183,
+          "sound": -0.0033489095451310485
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Kleinod",
+              0.013418920158181379
+            ],
+            [
+              "acht,",
+              0.010817392209859049
+            ],
+            [
+              "Gebt",
+              -0.009239240192079074
+            ],
+            [
+              "entwischt!",
+              -0.008638880759792092
+            ],
+            [
+              "Euch",
+              -0.007814742616768103
+            ],
+            [
+              "daß",
+              0.005505943702342642
+            ],
+            [
+              "nicht",
+              -0.00352432837017623
+            ],
+            [
+              "das",
+              0.0010760251887811014
+            ]
+          ],
+          "sound": [
+            [
+              "nicht",
+              0.01945943602969643
+            ],
+            [
+              "Kleinod",
+              0.01579618102307612
+            ],
+            [
+              "entwischt!",
+              -0.010985281496933699
+            ],
+            [
+              "daß",
+              -0.00853349011409171
+            ],
+            [
+              "acht,",
+              0.007996276933373889
+            ],
+            [
+              "Euch",
+              -0.003970591001399418
+            ],
+            [
+              "das",
+              0.0008194554927296177
+            ],
+            [
+              "Gebt",
+              0.0007779897425168394
+            ]
+          ]
+        }
+      }
+    ],
+    "de:heilmann_1905": [
+      {
+        "line_no": 1,
+        "text": "Grüner Rasen wächst am Ufer.",
+        "reading": {
+          "color": 0.07886356366486011,
+          "sound": -0.028975992049514645
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Grüner",
+              0.11319915798663994
+            ],
+            [
+              "Rasen",
+              0.011189890429707763
+            ],
+            [
+              "am",
+              0.0035797778434144834
+            ],
+            [
+              "Ufer.",
+              -0.0024261148754692596
+            ],
+            [
+              "wächst",
+              -0.002154584151340691
+            ]
+          ],
+          "sound": [
+            [
+              "Ufer.",
+              -0.00999025699491276
+            ],
+            [
+              "am",
+              -0.005779227057921377
+            ],
+            [
+              "Grüner",
+              -0.005060725756753134
+            ],
+            [
+              "wächst",
+              -0.002717225021577282
+            ],
+            [
+              "Rasen",
+              -0.0021223024195950353
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 2,
+        "text": "Die Weidenschößlinge stehn lang und dünn.",
+        "reading": {
+          "color": 0.026682130311975662,
+          "sound": 0.025903343207312537
+        },
+        "top_delta": {
+          "color": [
+            [
+              "dünn.",
+              0.02817463794549228
+            ],
+            [
+              "lang",
+              0.015529031781319553
+            ],
+            [
+              "Weidenschößlinge",
+              0.009918361299554194
+            ],
+            [
+              "und",
+              0.009550695171362786
+            ],
+            [
+              "Die",
+              -0.001656253064935262
+            ],
+            [
+              "stehn",
+              0.0011303008652856564
+            ]
+          ],
+          "sound": [
+            [
+              "dünn.",
+              -0.06647612065173653
+            ],
+            [
+              "lang",
+              -0.032159978175975115
+            ],
+            [
+              "stehn",
+              0.016502168402402588
+            ],
+            [
+              "Weidenschößlinge",
+              0.004773475941483564
+            ],
+            [
+              "und",
+              -0.004345300608403588
+            ],
+            [
+              "Die",
+              0.0034650341806093526
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 3,
+        "text": "Eine Dame in schimmerndem Gewande",
+        "reading": {
+          "color": -0.007567502826248561,
+          "sound": -0.028850315563040314
+        },
+        "top_delta": {
+          "color": [
+            [
+              "schimmerndem",
+              0.033509654902177805
+            ],
+            [
+              "Gewande",
+              -0.02864697660750329
+            ],
+            [
+              "in",
+              0.012076004130848408
+            ],
+            [
+              "Dame",
+              0.004617213558145579
+            ],
+            [
+              "Eine",
+              0.0040823087849247534
+            ]
+          ],
+          "sound": [
+            [
+              "schimmerndem",
+              0.09010230904350734
+            ],
+            [
+              "Dame",
+              -0.03216725391801238
+            ],
+            [
+              "in",
+              -0.02203232630318182
+            ],
+            [
+              "Gewande",
+              0.02161163090376512
+            ],
+            [
+              "Eine",
+              -0.008319380152412726
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 4,
+        "text": "Öffnet das Fenster und blickt hernieder.",
+        "reading": {
+          "color": 0.0174798876726148,
+          "sound": -0.043297135855690005
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Öffnet",
+              0.03454055588581918
+            ],
+            [
+              "hernieder.",
+              0.01752839469350537
+            ],
+            [
+              "und",
+              0.0157568866377683
+            ],
+            [
+              "blickt",
+              -0.01265498204755507
+            ],
+            [
+              "Fenster",
+              0.00664571904145099
+            ],
+            [
+              "das",
+              0.004758677092191958
+            ]
+          ],
+          "sound": [
+            [
+              "Fenster",
+              -0.026541689034850748
+            ],
+            [
+              "hernieder.",
+              0.022601022456507497
+            ],
+            [
+              "Öffnet",
+              0.015165817254499621
+            ],
+            [
+              "und",
+              0.008172777255780424
+            ],
+            [
+              "das",
+              0.003990975529576175
+            ],
+            [
+              "blickt",
+              0.0007870786072103897
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 5,
+        "text": "Die Rosen ihrer Wangen glühn,",
+        "reading": {
+          "color": -0.007873469295692277,
+          "sound": 0.10611998573849725
+        },
+        "top_delta": {
+          "color": [
+            [
+              "ihrer",
+              -0.0287884450057449
+            ],
+            [
+              "glühn,",
+              0.02638866828904623
+            ],
+            [
+              "Wangen",
+              -0.008848847929955812
+            ],
+            [
+              "Die",
+              0.008404677769469751
+            ],
+            [
+              "Rosen",
+              0.006963414174874248
+            ]
+          ],
+          "sound": [
+            [
+              "Wangen",
+              0.058749331996076695
+            ],
+            [
+              "glühn,",
+              0.030771524996607277
+            ],
+            [
+              "Rosen",
+              0.016270999442637615
+            ],
+            [
+              "ihrer",
+              -0.01555770580986525
+            ],
+            [
+              "Die",
+              -0.004111714674568709
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 6,
+        "text": "Ihr rundlicher Arm ist blendend weiß;",
+        "reading": {
+          "color": 0.10393014662910766,
+          "sound": -0.02231930746355671
+        },
+        "top_delta": {
+          "color": [
+            [
+              "weiß;",
+              0.07703175950185749
+            ],
+            [
+              "rundlicher",
+              0.027120207168735894
+            ],
+            [
+              "blendend",
+              -0.009494156515267319
+            ],
+            [
+              "ist",
+              -0.007569421355090117
+            ],
+            [
+              "Ihr",
+              0.004710197885974293
+            ],
+            [
+              "Arm",
+              0.001696566648588832
+            ]
+          ],
+          "sound": [
+            [
+              "weiß;",
+              -0.04910562291495588
+            ],
+            [
+              "Ihr",
+              -0.045457823507191734
+            ],
+            [
+              "Arm",
+              0.032806326725936995
+            ],
+            [
+              "blendend",
+              0.023754331944878353
+            ],
+            [
+              "rundlicher",
+              0.01847421318088458
+            ],
+            [
+              "ist",
+              -0.0025498151048426697
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 7,
+        "text": "Eine Sängerin ehemals,",
+        "reading": {
+          "color": -0.020176634612766187,
+          "sound": 0.07914783578112798
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Sängerin",
+              -0.012433244466371233
+            ],
+            [
+              "ehemals,",
+              -0.008002926482095819
+            ],
+            [
+              "Eine",
+              -0.005500123497871722
+            ]
+          ],
+          "sound": [
+            [
+              "Sängerin",
+              0.12502750508398397
+            ],
+            [
+              "ehemals,",
+              0.03137872069870536
+            ],
+            [
+              "Eine",
+              -0.005152109314543338
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 8,
+        "text": "Jetzt das muntere Weib eines Lebemannes.",
+        "reading": {
+          "color": 0.02493636687634881,
+          "sound": 0.03308672591920341
+        },
+        "top_delta": {
+          "color": [
+            [
+              "muntere",
+              0.04009761176281192
+            ],
+            [
+              "Weib",
+              0.03960296505116277
+            ],
+            [
+              "Jetzt",
+              0.024246263686165774
+            ],
+            [
+              "das",
+              0.013244357178498865
+            ],
+            [
+              "Lebemannes.",
+              -0.011809940575096534
+            ],
+            [
+              "eines",
+              0.0008342949682095153
+            ]
+          ],
+          "sound": [
+            [
+              "Weib",
+              -0.03868751699608739
+            ],
+            [
+              "Jetzt",
+              0.020958162711222868
+            ],
+            [
+              "muntere",
+              0.015077817496276385
+            ],
+            [
+              "eines",
+              0.014181296764606673
+            ],
+            [
+              "Lebemannes.",
+              0.0021752111181283923
+            ],
+            [
+              "das",
+              0.0010539293792140511
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 9,
+        "text": "Aber wenn er nicht gut auf sein Eigentum achtet,",
+        "reading": {
+          "color": -0.009488045390316932,
+          "sound": -0.0475413719523005
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Aber",
+              -0.021470266499410952
+            ],
+            [
+              "sein",
+              -0.01570944095719582
+            ],
+            [
+              "nicht",
+              -0.014924091019310876
+            ],
+            [
+              "wenn",
+              -0.009863505709144332
+            ],
+            [
+              "achtet,",
+              0.005584378478092539
+            ],
+            [
+              "gut",
+              0.0021628429274848215
+            ],
+            [
+              "er",
+              0.0015900719191055644
+            ],
+            [
+              "auf",
+              -0.0015577966192724356
+            ],
+            [
+              "Eigentum",
+              -0.0011605152378261277
+            ]
+          ],
+          "sound": [
+            [
+              "wenn",
+              -0.03538608449590664
+            ],
+            [
+              "achtet,",
+              -0.022236444452522222
+            ],
+            [
+              "gut",
+              0.01969462201214882
+            ],
+            [
+              "Eigentum",
+              0.01195973014821547
+            ],
+            [
+              "auf",
+              -0.011952228086740783
+            ],
+            [
+              "Aber",
+              -0.00295330370647294
+            ],
+            [
+              "sein",
+              -0.0010385606046061369
+            ],
+            [
+              "nicht",
+              -0.0004061305468503404
+            ],
+            [
+              "er",
+              -0.0002950313380364056
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 10,
+        "text": "Ist ihm eines Tages der Vogel entwischt!",
+        "reading": {
+          "color": -0.02361905923327252,
+          "sound": -0.02441293045998494
+        },
+        "top_delta": {
+          "color": [
+            [
+              "entwischt!",
+              -0.03746445154068706
+            ],
+            [
+              "eines",
+              0.032264762907146735
+            ],
+            [
+              "Ist",
+              0.017202936565611716
+            ],
+            [
+              "Tages",
+              -0.017170944264912058
+            ],
+            [
+              "ihm",
+              -0.01593069237029987
+            ],
+            [
+              "der",
+              0.002675321820417454
+            ],
+            [
+              "Vogel",
+              0.002506719987842212
+            ]
+          ],
+          "sound": [
+            [
+              "Vogel",
+              0.06418424151870503
+            ],
+            [
+              "eines",
+              -0.013326079375447358
+            ],
+            [
+              "entwischt!",
+              0.011653945420835074
+            ],
+            [
+              "Tages",
+              -0.010286912650683763
+            ],
+            [
+              "der",
+              -0.009075161213798762
+            ],
+            [
+              "ihm",
+              -0.003965774877697427
+            ],
+            [
+              "Ist",
+              0.002713470162266432
+            ]
+          ]
+        }
+      }
+    ],
+    "en:birrell": [
+      {
+        "line_no": 1,
+        "text": "Green, green riverside grass,",
+        "reading": {
+          "color": 0.13331940812840057,
+          "sound": -0.019323751394529763
+        },
+        "top_delta": {
+          "color": [
+            [
+              "green",
+              0.03597516824173366
+            ],
+            [
+              "riverside",
+              0.026086813794620578
+            ],
+            [
+              "Green,",
+              0.023477747796670084
+            ],
+            [
+              "grass,",
+              0.0025535240454699626
+            ]
+          ],
+          "sound": [
+            [
+              "Green,",
+              0.039895880464280484
+            ],
+            [
+              "grass,",
+              0.022560320827561167
+            ],
+            [
+              "green",
+              0.018875172369790534
+            ],
+            [
+              "riverside",
+              0.01238435489964259
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 2,
+        "text": "Lush, lush willow in the garden,",
+        "reading": {
+          "color": 0.00826879286268382,
+          "sound": 0.022638828094239817
+        },
+        "top_delta": {
+          "color": [
+            [
+              "lush",
+              0.03218625667414364
+            ],
+            [
+              "willow",
+              0.013733021123780411
+            ],
+            [
+              "Lush,",
+              0.006767539850102883
+            ],
+            [
+              "garden,",
+              0.005487268733620439
+            ],
+            [
+              "the",
+              -0.003281898718799185
+            ],
+            [
+              "in",
+              -0.0016128489824719615
+            ]
+          ],
+          "sound": [
+            [
+              "Lush,",
+              0.05194086624139416
+            ],
+            [
+              "garden,",
+              -0.04996909616169564
+            ],
+            [
+              "lush",
+              0.03396650413239846
+            ],
+            [
+              "in",
+              0.0052953825089189395
+            ],
+            [
+              "the",
+              0.0018303400251959388
+            ],
+            [
+              "willow",
+              -0.0007252345692097401
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 3,
+        "text": "Sleek, sleek a girl upstairs,",
+        "reading": {
+          "color": 0.025364235285899768,
+          "sound": 0.033085957492258136
+        },
+        "top_delta": {
+          "color": [
+            [
+              "upstairs,",
+              0.03452190293474554
+            ],
+            [
+              "Sleek,",
+              0.014852523626130813
+            ],
+            [
+              "sleek",
+              0.009744578883601994
+            ],
+            [
+              "a",
+              -0.008895492587906083
+            ],
+            [
+              "girl",
+              0.004612736487611877
+            ]
+          ],
+          "sound": [
+            [
+              "Sleek,",
+              0.05744212594949394
+            ],
+            [
+              "sleek",
+              0.050368389376108255
+            ],
+            [
+              "girl",
+              -0.032377564402602935
+            ],
+            [
+              "upstairs,",
+              0.014030800745792157
+            ],
+            [
+              "a",
+              0.005822244578130152
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 4,
+        "text": "White, white faces her window.",
+        "reading": {
+          "color": 0.14316111849175447,
+          "sound": -0.06963232783391489
+        },
+        "top_delta": {
+          "color": [
+            [
+              "white",
+              0.0960884641289335
+            ],
+            [
+              "White,",
+              0.07983092174916989
+            ],
+            [
+              "faces",
+              0.024295441381510005
+            ],
+            [
+              "window.",
+              -0.006739732546280408
+            ],
+            [
+              "her",
+              0.0035903225270021988
+            ]
+          ],
+          "sound": [
+            [
+              "window.",
+              -0.034335181446000534
+            ],
+            [
+              "white",
+              0.022712191241531357
+            ],
+            [
+              "faces",
+              0.020074973216615014
+            ],
+            [
+              "White,",
+              -0.004309233440763879
+            ],
+            [
+              "her",
+              -0.002994942775669182
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 5,
+        "text": "Fair, fair her rouge and powder face,",
+        "reading": {
+          "color": 0.09820253214421157,
+          "sound": -0.015516840736124885
+        },
+        "top_delta": {
+          "color": [
+            [
+              "rouge",
+              0.0871739092581944
+            ],
+            [
+              "face,",
+              0.05307420507369384
+            ],
+            [
+              "powder",
+              0.021517373081676505
+            ],
+            [
+              "and",
+              -0.019114943081943864
+            ],
+            [
+              "Fair,",
+              0.009533141315530042
+            ],
+            [
+              "her",
+              0.004231375745207086
+            ],
+            [
+              "fair",
+              0.0019548351425033583
+            ]
+          ],
+          "sound": [
+            [
+              "powder",
+              0.027197305081177507
+            ],
+            [
+              "face,",
+              -0.026551362540875874
+            ],
+            [
+              "her",
+              -0.02555467664853826
+            ],
+            [
+              "rouge",
+              0.024038612538399895
+            ],
+            [
+              "Fair,",
+              0.022190427515680525
+            ],
+            [
+              "and",
+              0.01140342882257227
+            ],
+            [
+              "fair",
+              0.00035172320779411174
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 6,
+        "text": "Slim, slim she shows her white hand.",
+        "reading": {
+          "color": 0.13385932089296304,
+          "sound": -0.06608659349466316
+        },
+        "top_delta": {
+          "color": [
+            [
+              "white",
+              0.11883198094095387
+            ],
+            [
+              "Slim,",
+              0.037984189947349756
+            ],
+            [
+              "slim",
+              0.018808742090922717
+            ],
+            [
+              "her",
+              -0.01564308383279467
+            ],
+            [
+              "hand.",
+              0.005294521825887966
+            ],
+            [
+              "she",
+              0.0029004910723244848
+            ],
+            [
+              "shows",
+              0.0013019219570323814
+            ]
+          ],
+          "sound": [
+            [
+              "hand.",
+              -0.036610893895907416
+            ],
+            [
+              "shows",
+              -0.016475404576982974
+            ],
+            [
+              "white",
+              0.006633183356023489
+            ],
+            [
+              "Slim,",
+              -0.005650717416137277
+            ],
+            [
+              "her",
+              -0.004026198031432615
+            ],
+            [
+              "she",
+              -0.003946863435537823
+            ],
+            [
+              "slim",
+              0.001032871172957986
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 7,
+        "text": "Once I was a singing-house girl,",
+        "reading": {
+          "color": 0.009258814431232242,
+          "sound": 0.10636057019601386
+        },
+        "top_delta": {
+          "color": [
+            [
+              "girl,",
+              0.02110385406702143
+            ],
+            [
+              "Once",
+              0.014948425030559855
+            ],
+            [
+              "singing-house",
+              0.00867145996046486
+            ],
+            [
+              "a",
+              0.006439423681055347
+            ],
+            [
+              "was",
+              0.00569124192429564
+            ],
+            [
+              "I",
+              0.0028706575391926753
+            ]
+          ],
+          "sound": [
+            [
+              "singing-house",
+              0.16751680335878635
+            ],
+            [
+              "girl,",
+              -0.017874226237035162
+            ],
+            [
+              "Once",
+              -0.014722853199272842
+            ],
+            [
+              "was",
+              0.0060613927829067105
+            ],
+            [
+              "a",
+              -0.002367259319422277
+            ],
+            [
+              "I",
+              0.0017778299167813816
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 8,
+        "text": "Now I am a playboy's wife.",
+        "reading": {
+          "color": -7.80435558224539e-05,
+          "sound": -0.007073380436402953
+        },
+        "top_delta": {
+          "color": [
+            [
+              "playboy's",
+              -0.024650937614373827
+            ],
+            [
+              "a",
+              -0.009791890587803845
+            ],
+            [
+              "Now",
+              0.006161147529091911
+            ],
+            [
+              "I",
+              -0.0050859026449003066
+            ],
+            [
+              "wife.",
+              0.00475431252477454
+            ],
+            [
+              "am",
+              0.0008626247230108797
+            ]
+          ],
+          "sound": [
+            [
+              "playboy's",
+              0.028765674652809492
+            ],
+            [
+              "wife.",
+              -0.01131709297147087
+            ],
+            [
+              "Now",
+              0.011030704025798432
+            ],
+            [
+              "a",
+              -0.002498001114876013
+            ],
+            [
+              "am",
+              -0.0023255184426729247
+            ],
+            [
+              "I",
+              5.4201234630220016e-05
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 9,
+        "text": "A playboy roves, never comes home,",
+        "reading": {
+          "color": 0.017487628923374774,
+          "sound": 0.08819577679817027
+        },
+        "top_delta": {
+          "color": [
+            [
+              "never",
+              0.025615726402903365
+            ],
+            [
+              "roves,",
+              -0.01164442894291198
+            ],
+            [
+              "playboy",
+              -0.009587755146788866
+            ],
+            [
+              "comes",
+              0.0084418883608327
+            ],
+            [
+              "home,",
+              0.004652402463736898
+            ],
+            [
+              "A",
+              0.004209098699095786
+            ]
+          ],
+          "sound": [
+            [
+              "playboy",
+              0.04380083311011475
+            ],
+            [
+              "home,",
+              0.03510515374074768
+            ],
+            [
+              "roves,",
+              0.029432859838420644
+            ],
+            [
+              "A",
+              0.0218669538738865
+            ],
+            [
+              "comes",
+              0.0054216887202872405
+            ],
+            [
+              "never",
+              -0.0010300960309475998
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 10,
+        "text": "My empty bed is hard to keep alone.",
+        "reading": {
+          "color": 0.0033075963638776462,
+          "sound": -0.02978921726961358
+        },
+        "top_delta": {
+          "color": [
+            [
+              "empty",
+              0.011602838512564183
+            ],
+            [
+              "is",
+              0.010882045742312985
+            ],
+            [
+              "hard",
+              -0.007804304633850161
+            ],
+            [
+              "My",
+              0.0076872298793812
+            ],
+            [
+              "bed",
+              0.006089035856017909
+            ],
+            [
+              "keep",
+              -0.005146473271552491
+            ],
+            [
+              "to",
+              0.0039197144302556
+            ],
+            [
+              "alone.",
+              -0.0019897663724019474
+            ]
+          ],
+          "sound": [
+            [
+              "My",
+              -0.03985321965724199
+            ],
+            [
+              "hard",
+              0.03323840475036665
+            ],
+            [
+              "bed",
+              0.012192120617321639
+            ],
+            [
+              "empty",
+              -0.007731507828102807
+            ],
+            [
+              "keep",
+              0.00636680902850547
+            ],
+            [
+              "alone.",
+              0.006161204782935775
+            ],
+            [
+              "to",
+              0.00507142172822448
+            ],
+            [
+              "is",
+              0.0040476976109416266
+            ]
+          ]
+        }
+      }
+    ],
+    "en:giles_1898": [
+      {
+        "line_no": 1,
+        "text": "Green grows the grass upon the bank,",
+        "reading": {
+          "color": 0.1090602380032525,
+          "sound": 0.030672674722737468
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Green",
+              0.10526385908605643
+            ],
+            [
+              "bank,",
+              0.03298891188194132
+            ],
+            [
+              "upon",
+              0.015837375368697906
+            ],
+            [
+              "grows",
+              -0.013315546845515808
+            ],
+            [
+              "grass",
+              0.0064924750041917695
+            ],
+            [
+              "the",
+              -0.00521136018767257
+            ],
+            [
+              "the",
+              0.004271719692498441
+            ]
+          ],
+          "sound": [
+            [
+              "bank,",
+              0.025764929571408943
+            ],
+            [
+              "grass",
+              0.022645884700491833
+            ],
+            [
+              "upon",
+              0.02072681365682907
+            ],
+            [
+              "grows",
+              0.01932204239538837
+            ],
+            [
+              "Green",
+              0.009867978152593236
+            ],
+            [
+              "the",
+              0.007532518436927028
+            ],
+            [
+              "the",
+              0.006863297591164302
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 2,
+        "text": "The willow-shoots are long and lank;",
+        "reading": {
+          "color": 0.013365410788216672,
+          "sound": -0.023592479520934174
+        },
+        "top_delta": {
+          "color": [
+            [
+              "lank;",
+              0.013229782090447303
+            ],
+            [
+              "long",
+              0.013083046432285457
+            ],
+            [
+              "are",
+              0.012936252493882352
+            ],
+            [
+              "and",
+              0.01035326522708816
+            ],
+            [
+              "The",
+              -0.009144718964548626
+            ],
+            [
+              "willow-shoots",
+              -0.0027293938131935976
+            ]
+          ],
+          "sound": [
+            [
+              "lank;",
+              -0.05795909269171316
+            ],
+            [
+              "long",
+              -0.02133594866414154
+            ],
+            [
+              "and",
+              -0.018906507070470414
+            ],
+            [
+              "willow-shoots",
+              0.00961188393336988
+            ],
+            [
+              "are",
+              0.008870155091935939
+            ],
+            [
+              "The",
+              -1.3504234127312276e-05
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 3,
+        "text": "A lady in a glistening gown",
+        "reading": {
+          "color": 0.0021384209893384413,
+          "sound": -0.024616692062300348
+        },
+        "top_delta": {
+          "color": [
+            [
+              "glistening",
+              0.02980233355194429
+            ],
+            [
+              "gown",
+              0.021243336624700515
+            ],
+            [
+              "lady",
+              0.019731737699186812
+            ],
+            [
+              "A",
+              0.014887708870296917
+            ],
+            [
+              "in",
+              0.008574582587394734
+            ],
+            [
+              "a",
+              0.004904660935017447
+            ]
+          ],
+          "sound": [
+            [
+              "glistening",
+              0.05790555166400855
+            ],
+            [
+              "lady",
+              -0.05647538314251616
+            ],
+            [
+              "gown",
+              0.024623509472183468
+            ],
+            [
+              "in",
+              -0.018369756953523067
+            ],
+            [
+              "a",
+              0.008042090098534238
+            ],
+            [
+              "A",
+              -0.0041262328038079825
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 4,
+        "text": "Opens the casement and looks down.",
+        "reading": {
+          "color": -0.02258564887063235,
+          "sound": -0.03343844691597462
+        },
+        "top_delta": {
+          "color": [
+            [
+              "casement",
+              -0.04498527605375945
+            ],
+            [
+              "Opens",
+              0.02256554151422676
+            ],
+            [
+              "down.",
+              0.012361781287679827
+            ],
+            [
+              "and",
+              0.010145494110855344
+            ],
+            [
+              "looks",
+              -0.0052187363148696875
+            ],
+            [
+              "the",
+              0.0033923389680071622
+            ]
+          ],
+          "sound": [
+            [
+              "Opens",
+              -0.07920625476527077
+            ],
+            [
+              "down.",
+              0.04627197097161594
+            ],
+            [
+              "casement",
+              -0.02253725823829376
+            ],
+            [
+              "looks",
+              0.022341400262543325
+            ],
+            [
+              "the",
+              -0.009415592286430716
+            ],
+            [
+              "and",
+              -0.0084390058864946
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 5,
+        "text": "The roses on her cheek blush bright,",
+        "reading": {
+          "color": 0.09104697881528803,
+          "sound": 0.026840342900330744
+        },
+        "top_delta": {
+          "color": [
+            [
+              "bright,",
+              0.06558593122426076
+            ],
+            [
+              "blush",
+              0.03758070250148639
+            ],
+            [
+              "roses",
+              0.03386455008210283
+            ],
+            [
+              "her",
+              -0.014286680725420428
+            ],
+            [
+              "cheek",
+              -0.01014218261564552
+            ],
+            [
+              "on",
+              -0.006343429104256101
+            ],
+            [
+              "The",
+              0.002207006194890504
+            ]
+          ],
+          "sound": [
+            [
+              "her",
+              -0.03801721750922593
+            ],
+            [
+              "cheek",
+              0.025664018448193757
+            ],
+            [
+              "bright,",
+              -0.023588978215509718
+            ],
+            [
+              "on",
+              0.013521971873981515
+            ],
+            [
+              "blush",
+              0.011872497215199333
+            ],
+            [
+              "The",
+              -0.00688627608984968
+            ],
+            [
+              "roses",
+              -0.005568124104849359
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 6,
+        "text": "Her rounded arm is dazzling white;",
+        "reading": {
+          "color": 0.13479315327856345,
+          "sound": -0.012460821431633726
+        },
+        "top_delta": {
+          "color": [
+            [
+              "white;",
+              0.11022243290537977
+            ],
+            [
+              "rounded",
+              0.04065238832593117
+            ],
+            [
+              "arm",
+              0.01738897865492374
+            ],
+            [
+              "Her",
+              -0.012549951430516598
+            ],
+            [
+              "is",
+              -0.00849269423220922
+            ],
+            [
+              "dazzling",
+              -0.002389375318291531
+            ]
+          ],
+          "sound": [
+            [
+              "Her",
+              -0.048875026269225005
+            ],
+            [
+              "white;",
+              -0.04609043668708702
+            ],
+            [
+              "dazzling",
+              0.02923504949512539
+            ],
+            [
+              "rounded",
+              0.020599117919812025
+            ],
+            [
+              "arm",
+              0.014810831870635758
+            ],
+            [
+              "is",
+              -0.0020442765349609274
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 7,
+        "text": "A singing-girl in early life,",
+        "reading": {
+          "color": -0.011003196686698809,
+          "sound": 0.07240672123985918
+        },
+        "top_delta": {
+          "color": [
+            [
+              "life,",
+              0.036161778512860863
+            ],
+            [
+              "A",
+              0.021020745445261564
+            ],
+            [
+              "singing-girl",
+              -0.009914121439345835
+            ],
+            [
+              "early",
+              0.0007753391594144052
+            ],
+            [
+              "in",
+              0.0001440821845581225
+            ]
+          ],
+          "sound": [
+            [
+              "singing-girl",
+              0.12121144399094094
+            ],
+            [
+              "life,",
+              -0.03908059008311483
+            ],
+            [
+              "A",
+              0.017692055894174406
+            ],
+            [
+              "in",
+              0.009410647007813466
+            ],
+            [
+              "early",
+              0.006557560226104986
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 8,
+        "text": "And now a careless roué's wife....",
+        "reading": {
+          "color": 0.049756750734552914,
+          "sound": -0.016795798037008897
+        },
+        "top_delta": {
+          "color": [
+            [
+              "wife....",
+              0.03696152703718822
+            ],
+            [
+              "And",
+              0.014814631290780346
+            ],
+            [
+              "now",
+              -0.01374683906074866
+            ],
+            [
+              "roué's",
+              0.010491150925332732
+            ],
+            [
+              "careless",
+              0.005562419063296582
+            ],
+            [
+              "a",
+              0.003858329404764972
+            ]
+          ],
+          "sound": [
+            [
+              "wife....",
+              -0.046746499802398284
+            ],
+            [
+              "careless",
+              0.010349292710114873
+            ],
+            [
+              "roué's",
+              -0.006017209578274523
+            ],
+            [
+              "a",
+              0.0032378966408169486
+            ],
+            [
+              "And",
+              0.0031225531608809302
+            ],
+            [
+              "now",
+              -0.002046188727991888
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 9,
+        "text": "Ah, if he does not mind his own,",
+        "reading": {
+          "color": -0.05193862410037966,
+          "sound": -0.02357811577487505
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Ah,",
+              -0.03435604771962064
+            ],
+            [
+              "own,",
+              -0.016912238245893975
+            ],
+            [
+              "not",
+              -0.015533082415051642
+            ],
+            [
+              "mind",
+              -0.013909269145773347
+            ],
+            [
+              "his",
+              -0.007582360479831421
+            ],
+            [
+              "if",
+              0.0070367433915074565
+            ],
+            [
+              "he",
+              0.0016835477570377871
+            ],
+            [
+              "does",
+              -0.0010948224122732456
+            ]
+          ],
+          "sound": [
+            [
+              "Ah,",
+              0.037821105155786655
+            ],
+            [
+              "own,",
+              -0.025306795984759267
+            ],
+            [
+              "his",
+              0.01331825374902456
+            ],
+            [
+              "he",
+              0.007270993185232753
+            ],
+            [
+              "does",
+              0.004186402492212967
+            ],
+            [
+              "not",
+              -0.002571911605224044
+            ],
+            [
+              "if",
+              0.0022300185377304334
+            ],
+            [
+              "mind",
+              0.0016499049717561623
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 10,
+        "text": "He'll find some day the bird has flown!",
+        "reading": {
+          "color": 0.008089095594401935,
+          "sound": 0.009892718757144184
+        },
+        "top_delta": {
+          "color": [
+            [
+              "He'll",
+              0.018305038896131623
+            ],
+            [
+              "flown!",
+              -0.016200046467138945
+            ],
+            [
+              "some",
+              0.014703850172340115
+            ],
+            [
+              "bird",
+              0.01388652614074002
+            ],
+            [
+              "day",
+              -0.002713126091437229
+            ],
+            [
+              "has",
+              0.002176370089571826
+            ],
+            [
+              "the",
+              -0.0002633434775215146
+            ],
+            [
+              "find",
+              -0.00017957625006686725
+            ]
+          ],
+          "sound": [
+            [
+              "bird",
+              0.022218523384364385
+            ],
+            [
+              "He'll",
+              0.019152114937763275
+            ],
+            [
+              "flown!",
+              -0.014816088009379091
+            ],
+            [
+              "find",
+              0.008097845746595975
+            ],
+            [
+              "the",
+              -0.005900110705202277
+            ],
+            [
+              "some",
+              -0.003936001221157734
+            ],
+            [
+              "day",
+              -0.0025826035030862247
+            ],
+            [
+              "has",
+              0.0006188194144246192
+            ]
+          ]
+        }
+      }
+    ],
+    "en:owen": [
+      {
+        "line_no": 1,
+        "text": "Green, green is the grass by the river,",
+        "reading": {
+          "color": 0.12257317171215387,
+          "sound": 0.029284822433574713
+        },
+        "top_delta": {
+          "color": [
+            [
+              "river,",
+              0.027791914174267518
+            ],
+            [
+              "green",
+              0.024401587910414524
+            ],
+            [
+              "Green,",
+              0.015395842773324037
+            ],
+            [
+              "grass",
+              -0.008938078970381791
+            ],
+            [
+              "the",
+              0.006526811800925694
+            ],
+            [
+              "is",
+              -0.005661773215928756
+            ],
+            [
+              "by",
+              0.0033913372345664716
+            ],
+            [
+              "the",
+              0.0016930602809569206
+            ]
+          ],
+          "sound": [
+            [
+              "green",
+              0.020014939735910158
+            ],
+            [
+              "is",
+              0.018120437114462686
+            ],
+            [
+              "by",
+              0.01635888656898719
+            ],
+            [
+              "river,",
+              -0.01599797161672644
+            ],
+            [
+              "Green,",
+              0.015923406792994945
+            ],
+            [
+              "grass",
+              0.007142787174255389
+            ],
+            [
+              "the",
+              0.004058488073266087
+            ],
+            [
+              "the",
+              0.002654226384199855
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 2,
+        "text": "in garden the willows are all dense and full.",
+        "reading": {
+          "color": 0.012937863995186979,
+          "sound": -0.04875886026298677
+        },
+        "top_delta": {
+          "color": [
+            [
+              "dense",
+              0.021042239115602997
+            ],
+            [
+              "in",
+              0.01281056868628212
+            ],
+            [
+              "full.",
+              0.009381472200114451
+            ],
+            [
+              "garden",
+              0.008085916767762193
+            ],
+            [
+              "and",
+              0.006041601748257944
+            ],
+            [
+              "willows",
+              -0.005656866038323407
+            ],
+            [
+              "the",
+              -0.0035015344328904636
+            ],
+            [
+              "all",
+              0.0014532388610512814
+            ],
+            [
+              "are",
+              8.459217377774358e-06
+            ]
+          ],
+          "sound": [
+            [
+              "all",
+              -0.04268518958877703
+            ],
+            [
+              "full.",
+              -0.026862574958536216
+            ],
+            [
+              "garden",
+              -0.026238495105747016
+            ],
+            [
+              "in",
+              -0.025543539402665325
+            ],
+            [
+              "and",
+              -0.023366503423086347
+            ],
+            [
+              "willows",
+              0.014513581839531109
+            ],
+            [
+              "dense",
+              -0.009329610519109771
+            ],
+            [
+              "the",
+              0.007846418663625308
+            ],
+            [
+              "are",
+              0.0012338835281179503
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 3,
+        "text": "High in the tower a woman so lovely,",
+        "reading": {
+          "color": 0.0181403341860759,
+          "sound": -0.04660703771493584
+        },
+        "top_delta": {
+          "color": [
+            [
+              "High",
+              0.0159386385865223
+            ],
+            [
+              "so",
+              0.014018783105468963
+            ],
+            [
+              "tower",
+              -0.013845459439324512
+            ],
+            [
+              "in",
+              -0.012846658325908773
+            ],
+            [
+              "lovely,",
+              0.010899531259659347
+            ],
+            [
+              "the",
+              -0.006741194994319171
+            ],
+            [
+              "woman",
+              0.006480066705474567
+            ],
+            [
+              "a",
+              -0.004305116841419342
+            ]
+          ],
+          "sound": [
+            [
+              "woman",
+              -0.06166856872336338
+            ],
+            [
+              "High",
+              0.02969613498373927
+            ],
+            [
+              "lovely,",
+              -0.02183213364566881
+            ],
+            [
+              "a",
+              -0.009926079428228818
+            ],
+            [
+              "tower",
+              0.008366190596656532
+            ],
+            [
+              "in",
+              -0.0034399402010016483
+            ],
+            [
+              "the",
+              -0.0029168390964137703
+            ],
+            [
+              "so",
+              0.0006428417136904105
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 4,
+        "text": "she glows in the window, white and so pure.",
+        "reading": {
+          "color": 0.12362544606914613,
+          "sound": -0.06594718962994098
+        },
+        "top_delta": {
+          "color": [
+            [
+              "white",
+              0.0827300458971163
+            ],
+            [
+              "window,",
+              -0.016705301383700882
+            ],
+            [
+              "she",
+              0.01227443325248545
+            ],
+            [
+              "so",
+              -0.011781209404029741
+            ],
+            [
+              "the",
+              0.004616252073351146
+            ],
+            [
+              "in",
+              -0.0037458996282220547
+            ],
+            [
+              "pure.",
+              0.0027084150504104315
+            ],
+            [
+              "glows",
+              -0.0008066227561280004
+            ],
+            [
+              "and",
+              -0.00014476103923104222
+            ]
+          ],
+          "sound": [
+            [
+              "pure.",
+              -0.029680423170237745
+            ],
+            [
+              "window,",
+              -0.029298053605222044
+            ],
+            [
+              "she",
+              -0.024964228977882946
+            ],
+            [
+              "glows",
+              0.020916565543949828
+            ],
+            [
+              "so",
+              -0.01933424647394688
+            ],
+            [
+              "white",
+              -0.018545372560289666
+            ],
+            [
+              "and",
+              -0.014659671097138074
+            ],
+            [
+              "in",
+              0.002396232093276024
+            ],
+            [
+              "the",
+              -0.002365741076776229
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 5,
+        "text": "Rouge on her cheeks, bright in her beauty,",
+        "reading": {
+          "color": 0.06642037906461833,
+          "sound": -0.000571671588515503
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Rouge",
+              0.07044786243476779
+            ],
+            [
+              "bright",
+              0.022696150701375727
+            ],
+            [
+              "her",
+              -0.013066320826500347
+            ],
+            [
+              "beauty,",
+              0.011415670346840441
+            ],
+            [
+              "in",
+              -0.009527694155631455
+            ],
+            [
+              "cheeks,",
+              0.0010180351379786429
+            ],
+            [
+              "her",
+              -0.0007441324669695409
+            ],
+            [
+              "on",
+              0.0005572717350251222
+            ]
+          ],
+          "sound": [
+            [
+              "cheeks,",
+              0.049894823282439715
+            ],
+            [
+              "beauty,",
+              -0.032064538472901506
+            ],
+            [
+              "bright",
+              -0.013873278485699572
+            ],
+            [
+              "in",
+              0.013642722115122274
+            ],
+            [
+              "on",
+              0.011395178710044085
+            ],
+            [
+              "her",
+              -0.0071516570506545175
+            ],
+            [
+              "her",
+              -0.006492046493768083
+            ],
+            [
+              "Rouge",
+              -0.0026925320699527806
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 6,
+        "text": "and she puts out a pale and delicate hand.",
+        "reading": {
+          "color": 0.07396457720684713,
+          "sound": -0.03163546460930538
+        },
+        "top_delta": {
+          "color": [
+            [
+              "pale",
+              0.04789861510933441
+            ],
+            [
+              "and",
+              0.010409076985195928
+            ],
+            [
+              "out",
+              0.008650666469003088
+            ],
+            [
+              "puts",
+              -0.008617415553981544
+            ],
+            [
+              "hand.",
+              0.00745856411096657
+            ],
+            [
+              "she",
+              0.005947722352049989
+            ],
+            [
+              "a",
+              -0.0019501984066015998
+            ],
+            [
+              "and",
+              -0.0010129084847799452
+            ],
+            [
+              "delicate",
+              -2.8328024104268268e-05
+            ]
+          ],
+          "sound": [
+            [
+              "hand.",
+              -0.02689933758627691
+            ],
+            [
+              "and",
+              -0.02040098718224946
+            ],
+            [
+              "out",
+              0.014420145071854781
+            ],
+            [
+              "delicate",
+              0.011709823072571048
+            ],
+            [
+              "puts",
+              -0.009424997704349142
+            ],
+            [
+              "and",
+              -0.009414531055022792
+            ],
+            [
+              "she",
+              -0.0067925248771499545
+            ],
+            [
+              "a",
+              0.005782538662821739
+            ],
+            [
+              "pale",
+              0.00113518632435744
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 7,
+        "text": "Once long ago I sang in the bar room,",
+        "reading": {
+          "color": -0.04212451906271384,
+          "sound": 0.11529143419750024
+        },
+        "top_delta": {
+          "color": [
+            [
+              "ago",
+              -0.017915604893273054
+            ],
+            [
+              "Once",
+              0.015326768881157866
+            ],
+            [
+              "I",
+              0.008240297225093535
+            ],
+            [
+              "sang",
+              -0.007321765415530229
+            ],
+            [
+              "long",
+              -0.007220937286674604
+            ],
+            [
+              "room,",
+              -0.005653649848232356
+            ],
+            [
+              "in",
+              0.004801604014745664
+            ],
+            [
+              "bar",
+              -0.0034799581430820237
+            ],
+            [
+              "the",
+              0.0025207281558704067
+            ]
+          ],
+          "sound": [
+            [
+              "sang",
+              0.1149253472371503
+            ],
+            [
+              "ago",
+              -0.033326327114721305
+            ],
+            [
+              "bar",
+              0.017606528108572675
+            ],
+            [
+              "Once",
+              -0.015930253974924702
+            ],
+            [
+              "long",
+              -0.015902149847905805
+            ],
+            [
+              "I",
+              -0.013883302602511943
+            ],
+            [
+              "room,",
+              0.009266693038308502
+            ],
+            [
+              "the",
+              0.0024831281996817306
+            ],
+            [
+              "in",
+              0.0009717273322020492
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 8,
+        "text": "now I'm the wife of a traveling man.",
+        "reading": {
+          "color": 0.013003541149359914,
+          "sound": -0.06615794987510637
+        },
+        "top_delta": {
+          "color": [
+            [
+              "I'm",
+              0.026196736152128107
+            ],
+            [
+              "man.",
+              0.011877783624354613
+            ],
+            [
+              "now",
+              -0.005620567594384739
+            ],
+            [
+              "a",
+              -0.0038403204695001414
+            ],
+            [
+              "wife",
+              0.0016455211039040143
+            ],
+            [
+              "traveling",
+              0.0012985992552906299
+            ],
+            [
+              "of",
+              -0.0012893338721202859
+            ],
+            [
+              "the",
+              -0.00042050579288540474
+            ]
+          ],
+          "sound": [
+            [
+              "traveling",
+              -0.02995425743810659
+            ],
+            [
+              "now",
+              0.009845648201493251
+            ],
+            [
+              "of",
+              -0.008208211798884382
+            ],
+            [
+              "wife",
+              -0.005337580048344712
+            ],
+            [
+              "I'm",
+              0.0038526459624184245
+            ],
+            [
+              "a",
+              -0.0033786220271613265
+            ],
+            [
+              "man.",
+              0.0025427796332445074
+            ],
+            [
+              "the",
+              -9.253924879565334e-05
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 9,
+        "text": "He travels for pleasure and never comes home now,",
+        "reading": {
+          "color": 0.011294676872757422,
+          "sound": 0.05651514621698564
+        },
+        "top_delta": {
+          "color": [
+            [
+              "now,",
+              -0.01835337464002607
+            ],
+            [
+              "for",
+              -0.01826797741035741
+            ],
+            [
+              "travels",
+              0.011942852523263658
+            ],
+            [
+              "never",
+              0.011036545462305529
+            ],
+            [
+              "and",
+              -0.008492400732953768
+            ],
+            [
+              "pleasure",
+              0.008441043275895555
+            ],
+            [
+              "comes",
+              0.00530135790559828
+            ],
+            [
+              "He",
+              0.0035722483493972786
+            ],
+            [
+              "home",
+              -0.002771378094055265
+            ]
+          ],
+          "sound": [
+            [
+              "never",
+              0.025885157658470097
+            ],
+            [
+              "pleasure",
+              0.02400204958355881
+            ],
+            [
+              "travels",
+              -0.015445381528832902
+            ],
+            [
+              "comes",
+              0.00959776387870577
+            ],
+            [
+              "and",
+              -0.008746743885837932
+            ],
+            [
+              "now,",
+              0.008146421752286248
+            ],
+            [
+              "He",
+              -0.005698761494235406
+            ],
+            [
+              "home",
+              0.004625853876531888
+            ],
+            [
+              "for",
+              8.601016514039883e-05
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 10,
+        "text": "A lonely bed can't be kept empty for long.",
+        "reading": {
+          "color": 0.007700576629909046,
+          "sound": -0.0032833753341986703
+        },
+        "top_delta": {
+          "color": [
+            [
+              "long.",
+              -0.026670863115873866
+            ],
+            [
+              "can't",
+              0.015874772799501276
+            ],
+            [
+              "bed",
+              -0.011519191619378272
+            ],
+            [
+              "empty",
+              0.008591104616399708
+            ],
+            [
+              "lonely",
+              0.00593773505657744
+            ],
+            [
+              "for",
+              -0.0030467422853410024
+            ],
+            [
+              "kept",
+              0.00299808941514329
+            ],
+            [
+              "be",
+              0.001227077093331478
+            ],
+            [
+              "A",
+              0.00019997994067829858
+            ]
+          ],
+          "sound": [
+            [
+              "kept",
+              0.02733596063480678
+            ],
+            [
+              "empty",
+              0.024555459288298987
+            ],
+            [
+              "A",
+              -0.015475736925844514
+            ],
+            [
+              "lonely",
+              0.010332258339102757
+            ],
+            [
+              "long.",
+              0.008268319226729343
+            ],
+            [
+              "can't",
+              -0.007901313914095386
+            ],
+            [
+              "bed",
+              -0.0060444840610245805
+            ],
+            [
+              "for",
+              -0.0035466062477217224
+            ],
+            [
+              "be",
+              0.003372878350417984
+            ]
+          ]
+        }
+      }
+    ],
+    "en:pound_1915": [
+      {
+        "line_no": 1,
+        "text": "Blue, blue is the grass about the river",
+        "reading": {
+          "color": 0.13806202558392763,
+          "sound": 0.04409097542084489
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Blue,",
+              0.04335189134137182
+            ],
+            [
+              "is",
+              -0.028710889253822314
+            ],
+            [
+              "grass",
+              0.02675455006983174
+            ],
+            [
+              "river",
+              -0.02365869076573182
+            ],
+            [
+              "blue",
+              0.01987542266842074
+            ],
+            [
+              "about",
+              -0.019156995712435038
+            ],
+            [
+              "the",
+              -0.008390752822628994
+            ],
+            [
+              "the",
+              -0.0036279902169820966
+            ]
+          ],
+          "sound": [
+            [
+              "Blue,",
+              0.041137378903706036
+            ],
+            [
+              "about",
+              -0.026108186725700186
+            ],
+            [
+              "grass",
+              0.0253819010498147
+            ],
+            [
+              "is",
+              0.021074932719134326
+            ],
+            [
+              "blue",
+              0.01169942444700639
+            ],
+            [
+              "the",
+              0.005219564925157565
+            ],
+            [
+              "river",
+              -0.0031375745292930857
+            ],
+            [
+              "the",
+              -0.0015340608778636883
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 2,
+        "text": "And the willows have overfilled the close garden.",
+        "reading": {
+          "color": -0.03249365519138585,
+          "sound": 0.0302349447440544
+        },
+        "top_delta": {
+          "color": [
+            [
+              "garden.",
+              0.023814044570372395
+            ],
+            [
+              "overfilled",
+              -0.012379492133773966
+            ],
+            [
+              "And",
+              0.010932661218897743
+            ],
+            [
+              "the",
+              0.010209787620339736
+            ],
+            [
+              "the",
+              0.00505321874154592
+            ],
+            [
+              "willows",
+              -0.002561017894031896
+            ],
+            [
+              "close",
+              0.0017772201207452848
+            ],
+            [
+              "have",
+              0.00177392721031433
+            ]
+          ],
+          "sound": [
+            [
+              "garden.",
+              -0.07293923034818879
+            ],
+            [
+              "overfilled",
+              0.02509647639911369
+            ],
+            [
+              "willows",
+              0.02424238905580001
+            ],
+            [
+              "have",
+              -0.010874031335382381
+            ],
+            [
+              "And",
+              0.004300496121666726
+            ],
+            [
+              "the",
+              0.003883402843835357
+            ],
+            [
+              "close",
+              0.0029972395071859864
+            ],
+            [
+              "the",
+              0.0021458874022488583
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 3,
+        "text": "And within, the mistress, in the midmost of her youth,",
+        "reading": {
+          "color": -0.020036129410508603,
+          "sound": -0.04527512206960067
+        },
+        "top_delta": {
+          "color": [
+            [
+              "youth,",
+              0.02677507643361064
+            ],
+            [
+              "midmost",
+              0.01781688602829033
+            ],
+            [
+              "within,",
+              -0.014029847837545363
+            ],
+            [
+              "And",
+              0.013836882819867776
+            ],
+            [
+              "mistress,",
+              -0.004129536953110354
+            ],
+            [
+              "the",
+              0.0029891783135786963
+            ],
+            [
+              "in",
+              0.0024839936922778083
+            ],
+            [
+              "her",
+              -0.0021543236713591
+            ],
+            [
+              "of",
+              0.0020996071567895014
+            ],
+            [
+              "the",
+              -8.821392186215277e-05
+            ]
+          ],
+          "sound": [
+            [
+              "youth,",
+              -0.03660412291317215
+            ],
+            [
+              "mistress,",
+              -0.025570857271307076
+            ],
+            [
+              "her",
+              -0.011197000988826734
+            ],
+            [
+              "And",
+              -0.008415829636207961
+            ],
+            [
+              "the",
+              0.004228593065881317
+            ],
+            [
+              "in",
+              0.0033766856716589827
+            ],
+            [
+              "of",
+              0.0029466852361415344
+            ],
+            [
+              "the",
+              0.0026055791134894507
+            ],
+            [
+              "midmost",
+              -0.0018539244331736149
+            ],
+            [
+              "within,",
+              -0.001135132872163741
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 4,
+        "text": "White, white of face, hesitates, passing the door.",
+        "reading": {
+          "color": 0.13939311178312894,
+          "sound": -0.04013258274886205
+        },
+        "top_delta": {
+          "color": [
+            [
+              "white",
+              0.055555646805579964
+            ],
+            [
+              "White,",
+              0.04028737601541718
+            ],
+            [
+              "door.",
+              -0.03662444280461666
+            ],
+            [
+              "face,",
+              -0.02525154153726658
+            ],
+            [
+              "hesitates,",
+              -0.01895834163609425
+            ],
+            [
+              "the",
+              0.008346431415617528
+            ],
+            [
+              "of",
+              0.005343446972209315
+            ],
+            [
+              "passing",
+              -0.0006563184047325699
+            ]
+          ],
+          "sound": [
+            [
+              "hesitates,",
+              0.03649533411056486
+            ],
+            [
+              "passing",
+              -0.024741263709334653
+            ],
+            [
+              "White,",
+              0.01899660516625875
+            ],
+            [
+              "door.",
+              -0.017706833239172645
+            ],
+            [
+              "face,",
+              -0.016935896670774102
+            ],
+            [
+              "the",
+              -0.005613823260985605
+            ],
+            [
+              "of",
+              0.005076394305047187
+            ],
+            [
+              "white",
+              0.001714606178089731
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 5,
+        "text": "Slender, she puts forth a slender hand,",
+        "reading": {
+          "color": 0.044157811122942536,
+          "sound": 0.002507721735459389
+        },
+        "top_delta": {
+          "color": [
+            [
+              "hand,",
+              0.041635056316753905
+            ],
+            [
+              "slender",
+              0.022521358598843636
+            ],
+            [
+              "she",
+              0.01564244364699499
+            ],
+            [
+              "puts",
+              -0.002719490625021505
+            ],
+            [
+              "forth",
+              -0.0024157152254019668
+            ],
+            [
+              "Slender,",
+              -0.0012503152870866757
+            ],
+            [
+              "a",
+              0.0005411378123949956
+            ]
+          ],
+          "sound": [
+            [
+              "slender",
+              0.04915054957136121
+            ],
+            [
+              "hand,",
+              -0.02949471405136109
+            ],
+            [
+              "Slender,",
+              0.02934001584933214
+            ],
+            [
+              "forth",
+              0.020172187354330625
+            ],
+            [
+              "she",
+              -0.019446524384377332
+            ],
+            [
+              "puts",
+              0.008423625271844745
+            ],
+            [
+              "a",
+              0.006977137925980537
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 6,
+        "text": "And she was a courtezan in the old days,",
+        "reading": {
+          "color": 0.006588881443840599,
+          "sound": -0.0034522168997673224
+        },
+        "top_delta": {
+          "color": [
+            [
+              "she",
+              0.017032093136783066
+            ],
+            [
+              "And",
+              0.012287290855434762
+            ],
+            [
+              "was",
+              0.007338566912226731
+            ],
+            [
+              "days,",
+              0.0051385083597317305
+            ],
+            [
+              "courtezan",
+              -0.00425488729645636
+            ],
+            [
+              "a",
+              0.0014615744134115673
+            ],
+            [
+              "the",
+              0.0014243590682449809
+            ],
+            [
+              "old",
+              0.0013728533571106902
+            ],
+            [
+              "in",
+              -0.0008611435783346224
+            ]
+          ],
+          "sound": [
+            [
+              "old",
+              0.03436636093843841
+            ],
+            [
+              "she",
+              -0.03093024990133645
+            ],
+            [
+              "days,",
+              -0.026928719274337827
+            ],
+            [
+              "courtezan",
+              0.0104710086406663
+            ],
+            [
+              "And",
+              -0.0058622956896811265
+            ],
+            [
+              "in",
+              0.005785389349903511
+            ],
+            [
+              "a",
+              -0.0047300871951517585
+            ],
+            [
+              "was",
+              0.004700851729404156
+            ],
+            [
+              "the",
+              -0.0011240739349530435
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 7,
+        "text": "And she has married a sot,",
+        "reading": {
+          "color": 0.02907327268711639,
+          "sound": -0.06187610369403978
+        },
+        "top_delta": {
+          "color": [
+            [
+              "sot,",
+              -0.018975556520229565
+            ],
+            [
+              "And",
+              0.016404993488317553
+            ],
+            [
+              "a",
+              0.013066515918229826
+            ],
+            [
+              "married",
+              -0.010484962706647637
+            ],
+            [
+              "she",
+              0.009819461257465523
+            ],
+            [
+              "has",
+              -0.0013580374044876269
+            ]
+          ],
+          "sound": [
+            [
+              "she",
+              -0.011478207518386775
+            ],
+            [
+              "And",
+              0.011055987656036805
+            ],
+            [
+              "married",
+              0.007690413180755938
+            ],
+            [
+              "a",
+              0.0005634832865140799
+            ],
+            [
+              "has",
+              -0.00023083188188916665
+            ],
+            [
+              "sot,",
+              -5.751679770560347e-05
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 8,
+        "text": "Who now goes drunkenly out",
+        "reading": {
+          "color": -0.029866128103799086,
+          "sound": 0.010474106681143352
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Who",
+              -0.026521134411232963
+            ],
+            [
+              "now",
+              -0.017100368427271598
+            ],
+            [
+              "drunkenly",
+              -0.016734330250854447
+            ],
+            [
+              "out",
+              -0.01672212474163723
+            ],
+            [
+              "goes",
+              0.0013548460775742663
+            ]
+          ],
+          "sound": [
+            [
+              "drunkenly",
+              0.0569144441303646
+            ],
+            [
+              "now",
+              0.022161624626994017
+            ],
+            [
+              "out",
+              0.010711631432753135
+            ],
+            [
+              "goes",
+              -0.006179816762390893
+            ],
+            [
+              "Who",
+              0.0034919090882373684
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 9,
+        "text": "And leaves her too much alone.",
+        "reading": {
+          "color": 0.013027946902754273,
+          "sound": -0.007793975852740007
+        },
+        "top_delta": {
+          "color": [
+            [
+              "And",
+              -0.02658162795028135
+            ],
+            [
+              "her",
+              -0.02124177195799256
+            ],
+            [
+              "alone.",
+              0.01781989765613249
+            ],
+            [
+              "leaves",
+              -0.004540970599088846
+            ],
+            [
+              "much",
+              0.0033873496951474513
+            ],
+            [
+              "too",
+              -0.0011103549826703696
+            ]
+          ],
+          "sound": [
+            [
+              "leaves",
+              -0.01612977758566484
+            ],
+            [
+              "much",
+              0.013848773036789793
+            ],
+            [
+              "her",
+              -0.010970321188508207
+            ],
+            [
+              "And",
+              0.004136819588420182
+            ],
+            [
+              "alone.",
+              0.004119346850099423
+            ],
+            [
+              "too",
+              -0.0002446758307144926
+            ]
+          ]
+        }
+      }
+    ],
+    "en:waley_1918": [
+      {
+        "line_no": 1,
+        "text": "Green, green,",
+        "reading": {
+          "color": 0.11784792104892972,
+          "sound": -0.025866305921362683
+        },
+        "top_delta": {
+          "color": [
+            [
+              "green,",
+              0.04029659818131537
+            ],
+            [
+              "Green,",
+              0.03491034980771704
+            ]
+          ],
+          "sound": [
+            [
+              "Green,",
+              0.017221055454388418
+            ],
+            [
+              "green,",
+              0.01447250494520164
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 2,
+        "text": "The grass by the river-bank.",
+        "reading": {
+          "color": -0.01603229305843797,
+          "sound": 0.028997956013624353
+        },
+        "top_delta": {
+          "color": [
+            [
+              "the",
+              0.013778083456321595
+            ],
+            [
+              "by",
+              -0.011546971358061469
+            ],
+            [
+              "river-bank.",
+              0.007388066840304994
+            ],
+            [
+              "The",
+              0.005680446261844021
+            ],
+            [
+              "grass",
+              -0.002310135102712864
+            ]
+          ],
+          "sound": [
+            [
+              "grass",
+              0.06467701244813898
+            ],
+            [
+              "river-bank.",
+              0.0283941411849706
+            ],
+            [
+              "The",
+              0.021043588397128957
+            ],
+            [
+              "by",
+              0.010741766771695308
+            ],
+            [
+              "the",
+              0.010471679657239736
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 3,
+        "text": "Thick, thick,",
+        "reading": {
+          "color": 0.04754994633308935,
+          "sound": 0.03253956647358112
+        },
+        "top_delta": {
+          "color": [
+            [
+              "thick,",
+              0.011161655413187664
+            ],
+            [
+              "Thick,",
+              0.0001770635754811331
+            ]
+          ],
+          "sound": [
+            [
+              "Thick,",
+              0.038371374112197265
+            ],
+            [
+              "thick,",
+              0.03718965039120345
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 4,
+        "text": "The willow trees in the garden.",
+        "reading": {
+          "color": -0.06059020532624108,
+          "sound": -0.02029698015189691
+        },
+        "top_delta": {
+          "color": [
+            [
+              "trees",
+              -0.023608886511071583
+            ],
+            [
+              "garden.",
+              -0.02251897598006552
+            ],
+            [
+              "in",
+              -0.01841559804515152
+            ],
+            [
+              "willow",
+              -0.0151426414086938
+            ],
+            [
+              "the",
+              0.011578053471924886
+            ],
+            [
+              "The",
+              0.002161201571738318
+            ]
+          ],
+          "sound": [
+            [
+              "garden.",
+              -0.02926916994512293
+            ],
+            [
+              "willow",
+              -0.02150088426582907
+            ],
+            [
+              "in",
+              0.009832879898611781
+            ],
+            [
+              "the",
+              0.009535205386802772
+            ],
+            [
+              "The",
+              -0.00633915126826343
+            ],
+            [
+              "trees",
+              0.0020872524347880436
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 5,
+        "text": "Sad, sad,",
+        "reading": {
+          "color": 0.03407021247026884,
+          "sound": 0.03971796123408942
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Sad,",
+              0.022621783265060126
+            ],
+            [
+              "sad,",
+              0.021909263047049373
+            ]
+          ],
+          "sound": [
+            [
+              "sad,",
+              0.04093663164493011
+            ],
+            [
+              "Sad,",
+              0.029043547201931738
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 6,
+        "text": "The lady in the tower.",
+        "reading": {
+          "color": -0.0342276282976636,
+          "sound": -0.0616520136285652
+        },
+        "top_delta": {
+          "color": [
+            [
+              "tower.",
+              -0.03322437449304238
+            ],
+            [
+              "in",
+              -0.025806606024434887
+            ],
+            [
+              "The",
+              0.010078397186715556
+            ],
+            [
+              "the",
+              0.006295735883844758
+            ],
+            [
+              "lady",
+              -0.004211509710127348
+            ]
+          ],
+          "sound": [
+            [
+              "lady",
+              -0.05249727868219735
+            ],
+            [
+              "tower.",
+              0.024358947033010316
+            ],
+            [
+              "in",
+              -0.023331712737924525
+            ],
+            [
+              "The",
+              -0.010769346284621992
+            ],
+            [
+              "the",
+              0.005134836686534604
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 7,
+        "text": "White, white,",
+        "reading": {
+          "color": 0.1574477810781286,
+          "sound": -0.050363293278389586
+        },
+        "top_delta": {
+          "color": [
+            [
+              "White,",
+              0.062255815933508624
+            ],
+            [
+              "white,",
+              0.055252297521580146
+            ]
+          ],
+          "sound": [
+            [
+              "white,",
+              0.045491581333669574
+            ],
+            [
+              "White,",
+              0.009998999533398875
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 8,
+        "text": "Sitting at the casement window.",
+        "reading": {
+          "color": -0.024075306515979535,
+          "sound": -0.09236417303358573
+        },
+        "top_delta": {
+          "color": [
+            [
+              "at",
+              0.02147850308272442
+            ],
+            [
+              "Sitting",
+              0.013651090090761715
+            ],
+            [
+              "the",
+              0.01056197029237041
+            ],
+            [
+              "window.",
+              0.0021944863881666297
+            ],
+            [
+              "casement",
+              -0.0009496376860747835
+            ]
+          ],
+          "sound": [
+            [
+              "Sitting",
+              -0.05358716286682198
+            ],
+            [
+              "window.",
+              -0.03570388827959146
+            ],
+            [
+              "casement",
+              -0.020209038023288495
+            ],
+            [
+              "at",
+              -0.015382213858746649
+            ],
+            [
+              "the",
+              0.00793170039378692
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 9,
+        "text": "Fair, fair,",
+        "reading": {
+          "color": 0.03008344611244091,
+          "sound": -0.05584720198694722
+        },
+        "top_delta": {
+          "color": [
+            [
+              "fair,",
+              0.028755012446530986
+            ],
+            [
+              "Fair,",
+              0.007807324996738672
+            ]
+          ],
+          "sound": [
+            [
+              "fair,",
+              0.008680302792340625
+            ],
+            [
+              "Fair,",
+              0.0001283853322337561
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 10,
+        "text": "Her red-powdered face.",
+        "reading": {
+          "color": 0.12881602659069696,
+          "sound": -0.022511276390693495
+        },
+        "top_delta": {
+          "color": [
+            [
+              "red-powdered",
+              0.15473333917168167
+            ],
+            [
+              "face.",
+              -0.046550120324450495
+            ],
+            [
+              "Her",
+              0.002907513912650983
+            ]
+          ],
+          "sound": [
+            [
+              "Her",
+              -0.05886709194574978
+            ],
+            [
+              "red-powdered",
+              0.03406692749780895
+            ],
+            [
+              "face.",
+              0.03170028470451771
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 11,
+        "text": "Small, small,",
+        "reading": {
+          "color": 0.02725802780345229,
+          "sound": 0.004051110550397082
+        },
+        "top_delta": {
+          "color": [
+            [
+              "small,",
+              0.01601880140172441
+            ],
+            [
+              "Small,",
+              -0.004338245088969437
+            ]
+          ],
+          "sound": [
+            [
+              "small,",
+              0.027295155162500258
+            ],
+            [
+              "Small,",
+              0.023425817630154923
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 12,
+        "text": "She puts out her pale hand.",
+        "reading": {
+          "color": 0.0804476609651107,
+          "sound": -0.05054655327474456
+        },
+        "top_delta": {
+          "color": [
+            [
+              "pale",
+              0.0841002492571545
+            ],
+            [
+              "hand.",
+              0.03664860057656947
+            ],
+            [
+              "She",
+              0.028580465113280974
+            ],
+            [
+              "puts",
+              0.005736789450209043
+            ],
+            [
+              "out",
+              -0.003328740587698678
+            ],
+            [
+              "her",
+              0.0032681351857891533
+            ]
+          ],
+          "sound": [
+            [
+              "pale",
+              0.028661276354989045
+            ],
+            [
+              "out",
+              0.023693737534405686
+            ],
+            [
+              "her",
+              -0.01059520789041337
+            ],
+            [
+              "puts",
+              -0.00858797014930937
+            ],
+            [
+              "hand.",
+              -0.004902114703099501
+            ],
+            [
+              "She",
+              -0.001179894715755761
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 13,
+        "text": "Once she was a dancing-house girl.",
+        "reading": {
+          "color": -0.01944566507233866,
+          "sound": 0.03254109472100446
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Once",
+              0.028231634021354524
+            ],
+            [
+              "girl.",
+              -0.00909917423134875
+            ],
+            [
+              "dancing-house",
+              -0.0077197531883009245
+            ],
+            [
+              "was",
+              0.004698053195519983
+            ],
+            [
+              "she",
+              0.004352549693026758
+            ],
+            [
+              "a",
+              -0.0004397409025149214
+            ]
+          ],
+          "sound": [
+            [
+              "dancing-house",
+              0.07327411157149318
+            ],
+            [
+              "girl.",
+              -0.020057542389877198
+            ],
+            [
+              "a",
+              -0.017887540566605242
+            ],
+            [
+              "was",
+              -0.005359919430191325
+            ],
+            [
+              "Once",
+              -0.0038908525157674984
+            ],
+            [
+              "she",
+              -0.003866594396449423
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 14,
+        "text": "Now she is a wandering man’s wife.",
+        "reading": {
+          "color": 0.01842857400226872,
+          "sound": -0.030049516401584302
+        },
+        "top_delta": {
+          "color": [
+            [
+              "man’s",
+              0.020828616606560463
+            ],
+            [
+              "wife.",
+              0.015643770094278267
+            ],
+            [
+              "she",
+              0.013515622075661305
+            ],
+            [
+              "Now",
+              -0.012701414498294806
+            ],
+            [
+              "a",
+              0.008885212293535508
+            ],
+            [
+              "wandering",
+              -0.002000205099833282
+            ],
+            [
+              "is",
+              0.0013023490369190663
+            ]
+          ],
+          "sound": [
+            [
+              "Now",
+              0.040693874659984114
+            ],
+            [
+              "wandering",
+              -0.023368643396105643
+            ],
+            [
+              "wife.",
+              0.012605003849241302
+            ],
+            [
+              "a",
+              0.004066867089774471
+            ],
+            [
+              "man’s",
+              0.0038378271191382464
+            ],
+            [
+              "she",
+              0.0030143215867316393
+            ],
+            [
+              "is",
+              -0.001124218072807253
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 15,
+        "text": "The wandering man went, but did not return.",
+        "reading": {
+          "color": -0.0072966886504512345,
+          "sound": -0.0072771097307699276
+        },
+        "top_delta": {
+          "color": [
+            [
+              "wandering",
+              -0.013018013529033774
+            ],
+            [
+              "return.",
+              -0.010574490533802206
+            ],
+            [
+              "went,",
+              -0.008152402148957728
+            ],
+            [
+              "did",
+              -0.00553712054600095
+            ],
+            [
+              "The",
+              -0.005227868605473119
+            ],
+            [
+              "man",
+              0.004502056824643196
+            ],
+            [
+              "but",
+              -0.0038638525882171365
+            ],
+            [
+              "not",
+              -0.0036077142972839025
+            ]
+          ],
+          "sound": [
+            [
+              "return.",
+              0.009578984451449488
+            ],
+            [
+              "went,",
+              -0.009311116526673999
+            ],
+            [
+              "not",
+              0.007933610734782041
+            ],
+            [
+              "The",
+              0.006046472188944236
+            ],
+            [
+              "wandering",
+              0.004929684039119149
+            ],
+            [
+              "did",
+              -0.0035980763685076137
+            ],
+            [
+              "but",
+              -0.0034906506835132092
+            ],
+            [
+              "man",
+              -0.0027799893468526335
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 16,
+        "text": "It is hard alone to keep an empty bed.",
+        "reading": {
+          "color": 0.0016660267319068486,
+          "sound": -0.02203215467054325
+        },
+        "top_delta": {
+          "color": [
+            [
+              "keep",
+              -0.022558352598513166
+            ],
+            [
+              "empty",
+              0.02042598305012887
+            ],
+            [
+              "bed.",
+              -0.013763525456797807
+            ],
+            [
+              "hard",
+              -0.011955853773356818
+            ],
+            [
+              "alone",
+              -0.006826499239530562
+            ],
+            [
+              "an",
+              0.006621885267683439
+            ],
+            [
+              "to",
+              0.004822552183170306
+            ],
+            [
+              "is",
+              0.00406565490502505
+            ],
+            [
+              "It",
+              -0.0018675724079651596
+            ]
+          ],
+          "sound": [
+            [
+              "hard",
+              0.047387911918688526
+            ],
+            [
+              "keep",
+              0.03746854604519982
+            ],
+            [
+              "alone",
+              -0.01707421330746908
+            ],
+            [
+              "is",
+              0.013065575904847623
+            ],
+            [
+              "to",
+              0.009951714338364677
+            ],
+            [
+              "It",
+              -0.004015505917786655
+            ],
+            [
+              "bed.",
+              -0.00317148745391619
+            ],
+            [
+              "empty",
+              -0.00302583599911534
+            ],
+            [
+              "an",
+              0.002954881619593737
+            ]
+          ]
+        }
+      }
+    ],
+    "en:watson": [
+      {
+        "line_no": 1,
+        "text": "Green green, river bank grasses,",
+        "reading": {
+          "color": 0.12196445267360242,
+          "sound": -0.013968118294917002
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Green",
+              0.03058809456962261
+            ],
+            [
+              "green,",
+              0.00923370786778896
+            ],
+            [
+              "grasses,",
+              0.0037779987658941444
+            ],
+            [
+              "river",
+              0.002345969561478922
+            ],
+            [
+              "bank",
+              0.001105526632977527
+            ]
+          ],
+          "sound": [
+            [
+              "green,",
+              0.03657423684239603
+            ],
+            [
+              "Green",
+              0.032591935558100825
+            ],
+            [
+              "grasses,",
+              0.014916107826780323
+            ],
+            [
+              "bank",
+              0.012481119079598035
+            ],
+            [
+              "river",
+              -0.009488264861801647
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 2,
+        "text": "thick thick, willows in the garden;",
+        "reading": {
+          "color": 0.00824185920103589,
+          "sound": 0.004361220358059954
+        },
+        "top_delta": {
+          "color": [
+            [
+              "thick",
+              0.01412704920811799
+            ],
+            [
+              "in",
+              -0.008600883656060761
+            ],
+            [
+              "willows",
+              0.005117576134762759
+            ],
+            [
+              "garden;",
+              -0.0017963593885665947
+            ],
+            [
+              "the",
+              0.0015483243013011266
+            ],
+            [
+              "thick,",
+              0.0007755803527155943
+            ]
+          ],
+          "sound": [
+            [
+              "garden;",
+              -0.07401926306067037
+            ],
+            [
+              "thick,",
+              0.034632898787169096
+            ],
+            [
+              "thick",
+              0.026786596604452997
+            ],
+            [
+              "willows",
+              0.0135456896675208
+            ],
+            [
+              "the",
+              0.007632431666577576
+            ],
+            [
+              "in",
+              -0.006332836369395424
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 3,
+        "text": "plump plump, that lady upstairs,",
+        "reading": {
+          "color": 0.02991511609612691,
+          "sound": 0.011932937440895396
+        },
+        "top_delta": {
+          "color": [
+            [
+              "upstairs,",
+              0.019029858487407368
+            ],
+            [
+              "that",
+              0.018855719512387435
+            ],
+            [
+              "plump,",
+              0.01364640075245523
+            ],
+            [
+              "lady",
+              0.007168071568809928
+            ],
+            [
+              "plump",
+              0.003122303671718677
+            ]
+          ],
+          "sound": [
+            [
+              "lady",
+              -0.07498608674080241
+            ],
+            [
+              "plump,",
+              0.049838206484844716
+            ],
+            [
+              "plump",
+              0.0478526608328364
+            ],
+            [
+              "that",
+              0.009632283438188446
+            ],
+            [
+              "upstairs,",
+              0.004218106857335188
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 4,
+        "text": "bright bright, before the window;",
+        "reading": {
+          "color": 0.02915136355600317,
+          "sound": 0.03506117569315645
+        },
+        "top_delta": {
+          "color": [
+            [
+              "bright",
+              0.0116910077479523
+            ],
+            [
+              "window;",
+              0.011231983385028187
+            ],
+            [
+              "bright,",
+              0.010995970227956217
+            ],
+            [
+              "the",
+              0.0059321227587123306
+            ],
+            [
+              "before",
+              0.0026773420010366804
+            ]
+          ],
+          "sound": [
+            [
+              "bright,",
+              0.05055293690001178
+            ],
+            [
+              "before",
+              0.05001725444550214
+            ],
+            [
+              "bright",
+              0.032709804932228116
+            ],
+            [
+              "window;",
+              -0.01658748235614088
+            ],
+            [
+              "the",
+              0.006298675367515751
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 5,
+        "text": "lovely lovely, her red face-powder;",
+        "reading": {
+          "color": 0.10551732730899334,
+          "sound": -0.043835231333490085
+        },
+        "top_delta": {
+          "color": [
+            [
+              "red",
+              0.13254713403478535
+            ],
+            [
+              "lovely,",
+              0.021324088066782043
+            ],
+            [
+              "face-powder;",
+              -0.00996524311855597
+            ],
+            [
+              "lovely",
+              0.007050314968766042
+            ],
+            [
+              "her",
+              0.0016808716419171171
+            ]
+          ],
+          "sound": [
+            [
+              "her",
+              -0.024505286385303356
+            ],
+            [
+              "lovely",
+              0.003886150027511373
+            ],
+            [
+              "face-powder;",
+              -0.003406071589294034
+            ],
+            [
+              "red",
+              -0.002980135847159615
+            ],
+            [
+              "lovely,",
+              0.0012280670965265361
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 6,
+        "text": "slim slim, she puts out a white hand.",
+        "reading": {
+          "color": 0.14730085616492322,
+          "sound": -0.035013616982706365
+        },
+        "top_delta": {
+          "color": [
+            [
+              "white",
+              0.13272550733392582
+            ],
+            [
+              "slim,",
+              0.03445548925888306
+            ],
+            [
+              "slim",
+              0.027732959866944448
+            ],
+            [
+              "she",
+              0.008961006628077167
+            ],
+            [
+              "hand.",
+              0.0044123677876033995
+            ],
+            [
+              "a",
+              0.0012264775363180491
+            ],
+            [
+              "puts",
+              -0.0010194335176198221
+            ],
+            [
+              "out",
+              -0.0006773790428311333
+            ]
+          ],
+          "sound": [
+            [
+              "slim,",
+              0.018787648539028375
+            ],
+            [
+              "slim",
+              0.018643526485847224
+            ],
+            [
+              "out",
+              0.014960740204077831
+            ],
+            [
+              "hand.",
+              -0.013252909997268449
+            ],
+            [
+              "puts",
+              -0.00905969319892238
+            ],
+            [
+              "a",
+              0.00790093151640265
+            ],
+            [
+              "she",
+              -0.007236470640007531
+            ],
+            [
+              "white",
+              0.000532931737071092
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 7,
+        "text": "Once I was a singing-house girl,",
+        "reading": {
+          "color": 0.009258814431232242,
+          "sound": 0.10636057019601386
+        },
+        "top_delta": {
+          "color": [
+            [
+              "girl,",
+              0.02110385406702143
+            ],
+            [
+              "Once",
+              0.014948425030559855
+            ],
+            [
+              "singing-house",
+              0.00867145996046486
+            ],
+            [
+              "a",
+              0.006439423681055347
+            ],
+            [
+              "was",
+              0.00569124192429564
+            ],
+            [
+              "I",
+              0.0028706575391926753
+            ]
+          ],
+          "sound": [
+            [
+              "singing-house",
+              0.16751680335878635
+            ],
+            [
+              "girl,",
+              -0.017874226237035162
+            ],
+            [
+              "Once",
+              -0.014722853199272842
+            ],
+            [
+              "was",
+              0.0060613927829067105
+            ],
+            [
+              "a",
+              -0.002367259319422277
+            ],
+            [
+              "I",
+              0.0017778299167813816
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 8,
+        "text": "now the wife of a wanderer,",
+        "reading": {
+          "color": -0.0010678055304080983,
+          "sound": -0.07158518146954149
+        },
+        "top_delta": {
+          "color": [
+            [
+              "now",
+              -0.019162606628903407
+            ],
+            [
+              "wife",
+              0.01189565830807528
+            ],
+            [
+              "the",
+              0.005647874147428304
+            ],
+            [
+              "wanderer,",
+              -0.00214895831700307
+            ],
+            [
+              "a",
+              0.0011286444267412559
+            ],
+            [
+              "of",
+              0.0009259358142492602
+            ]
+          ],
+          "sound": [
+            [
+              "wife",
+              -0.03862216147013747
+            ],
+            [
+              "now",
+              0.032465026176326905
+            ],
+            [
+              "of",
+              0.015463254708572613
+            ],
+            [
+              "the",
+              0.009601962733898364
+            ],
+            [
+              "wanderer,",
+              0.007607566188858522
+            ],
+            [
+              "a",
+              0.006287553957579947
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 9,
+        "text": "a wanderer who never comes home—",
+        "reading": {
+          "color": -0.0015199186523617066,
+          "sound": 0.04376112313061109
+        },
+        "top_delta": {
+          "color": [
+            [
+              "who",
+              -0.02291879343796635
+            ],
+            [
+              "home—",
+              -0.01778997620315849
+            ],
+            [
+              "wanderer",
+              -0.008604244944820667
+            ],
+            [
+              "never",
+              0.002771402923670086
+            ],
+            [
+              "a",
+              0.0024590492172571303
+            ],
+            [
+              "comes",
+              -0.0019815229137634853
+            ]
+          ],
+          "sound": [
+            [
+              "never",
+              0.03678198255115102
+            ],
+            [
+              "home—",
+              0.03492290104644063
+            ],
+            [
+              "wanderer",
+              0.02383017407128267
+            ],
+            [
+              "who",
+              0.006920581754946475
+            ],
+            [
+              "comes",
+              0.004723544762741248
+            ],
+            [
+              "a",
+              0.0018823915671376465
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 10,
+        "text": "It's hard sleeping in an empty bed alone.",
+        "reading": {
+          "color": 0.011444832765091291,
+          "sound": -0.048898048725573004
+        },
+        "top_delta": {
+          "color": [
+            [
+              "It's",
+              0.023285007499058562
+            ],
+            [
+              "hard",
+              -0.013132558482703775
+            ],
+            [
+              "empty",
+              0.007740846469114899
+            ],
+            [
+              "alone.",
+              0.006577937812165362
+            ],
+            [
+              "an",
+              0.003045351449306642
+            ],
+            [
+              "sleeping",
+              -0.0021255373983880936
+            ],
+            [
+              "in",
+              -0.0010526697743791572
+            ],
+            [
+              "bed",
+              0.000946753775072251
+            ]
+          ],
+          "sound": [
+            [
+              "bed",
+              -0.016589210191531728
+            ],
+            [
+              "in",
+              -0.009638324400624967
+            ],
+            [
+              "It's",
+              -0.008352253517076288
+            ],
+            [
+              "hard",
+              -0.00560691587763168
+            ],
+            [
+              "alone.",
+              0.005321386121046295
+            ],
+            [
+              "empty",
+              -0.004076095136046551
+            ],
+            [
+              "an",
+              -0.0017908327270888258
+            ],
+            [
+              "sleeping",
+              -0.0014137841384627148
+            ]
+          ]
+        }
+      }
+    ],
+    "en:xu_yuanchong": [
+      {
+        "line_no": 1,
+        "text": "Green, green riverside grass she sees;",
+        "reading": {
+          "color": 0.14660989660918966,
+          "sound": -0.05089187753173677
+        },
+        "top_delta": {
+          "color": [
+            [
+              "green",
+              0.035935711437665
+            ],
+            [
+              "riverside",
+              0.029369883043156964
+            ],
+            [
+              "Green,",
+              0.028374853142645304
+            ],
+            [
+              "grass",
+              0.012221013317300189
+            ],
+            [
+              "she",
+              0.01082081772834853
+            ],
+            [
+              "sees;",
+              0.007638730346456679
+            ]
+          ],
+          "sound": [
+            [
+              "she",
+              -0.023624302308471096
+            ],
+            [
+              "sees;",
+              -0.014914210438833758
+            ],
+            [
+              "Green,",
+              -0.012779920795467428
+            ],
+            [
+              "riverside",
+              0.0112704612632014
+            ],
+            [
+              "grass",
+              0.002157412121534273
+            ],
+            [
+              "green",
+              0.0015925173235300308
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 2,
+        "text": "Lush, lush the gardents willow trees.",
+        "reading": {
+          "color": 0.005610142715395495,
+          "sound": 0.0027918344091943
+        },
+        "top_delta": {
+          "color": [
+            [
+              "lush",
+              0.02656986467699424
+            ],
+            [
+              "the",
+              -0.011774363641387748
+            ],
+            [
+              "trees.",
+              0.004817625637384092
+            ],
+            [
+              "willow",
+              -0.0020836014495055934
+            ],
+            [
+              "gardents",
+              -0.001989393947090093
+            ],
+            [
+              "Lush,",
+              -0.0017989240092033988
+            ]
+          ],
+          "sound": [
+            [
+              "trees.",
+              -0.059298622777023455
+            ],
+            [
+              "gardents",
+              -0.02362774415817985
+            ],
+            [
+              "Lush,",
+              -0.013994548674036312
+            ],
+            [
+              "the",
+              0.011498946765977507
+            ],
+            [
+              "willow",
+              0.009535199480194729
+            ],
+            [
+              "lush",
+              0.008298622646365987
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 3,
+        "text": "Fair, fair, she waits in painted bower,",
+        "reading": {
+          "color": 0.05588204229930078,
+          "sound": 0.024930431372860377
+        },
+        "top_delta": {
+          "color": [
+            [
+              "painted",
+              0.047542221025122726
+            ],
+            [
+              "bower,",
+              0.024423856610235474
+            ],
+            [
+              "fair,",
+              0.01706646104074211
+            ],
+            [
+              "Fair,",
+              0.006888855297195351
+            ],
+            [
+              "she",
+              0.006171742806708597
+            ],
+            [
+              "in",
+              0.00563613892492329
+            ],
+            [
+              "waits",
+              -0.00396121779028754
+            ]
+          ],
+          "sound": [
+            [
+              "she",
+              -0.02999516721333724
+            ],
+            [
+              "painted",
+              0.028507743106468423
+            ],
+            [
+              "bower,",
+              0.0198547840799289
+            ],
+            [
+              "Fair,",
+              0.01914327186738425
+            ],
+            [
+              "fair,",
+              0.0155067718259378
+            ],
+            [
+              "waits",
+              0.005080174649759742
+            ],
+            [
+              "in",
+              -0.0002846459442789953
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 4,
+        "text": "Bright, bright like a window-framed flower.",
+        "reading": {
+          "color": 0.057416002745904,
+          "sound": 0.0341915027649663
+        },
+        "top_delta": {
+          "color": [
+            [
+              "flower.",
+              0.024647727408098216
+            ],
+            [
+              "window-framed",
+              0.02010698732032524
+            ],
+            [
+              "Bright,",
+              0.016944545130138357
+            ],
+            [
+              "bright",
+              0.01170125975548332
+            ],
+            [
+              "a",
+              -0.004559766396219647
+            ],
+            [
+              "like",
+              -0.000757803444990747
+            ]
+          ],
+          "sound": [
+            [
+              "flower.",
+              -0.020965650933217957
+            ],
+            [
+              "like",
+              0.011096823212374048
+            ],
+            [
+              "bright",
+              0.008164371975460643
+            ],
+            [
+              "Bright,",
+              0.006153045719821389
+            ],
+            [
+              "a",
+              0.0039516002598632555
+            ],
+            [
+              "window-framed",
+              -0.0034118755940748813
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 5,
+        "text": "In rosy, rosy dress she stands;",
+        "reading": {
+          "color": 0.12946699463869152,
+          "sound": -0.032294239116583565
+        },
+        "top_delta": {
+          "color": [
+            [
+              "rosy",
+              0.07536526993791831
+            ],
+            [
+              "rosy,",
+              0.0613593363981276
+            ],
+            [
+              "dress",
+              0.038529769169561925
+            ],
+            [
+              "stands;",
+              0.010842583722281751
+            ],
+            [
+              "In",
+              0.010422026916305144
+            ],
+            [
+              "she",
+              0.007972323698896
+            ]
+          ],
+          "sound": [
+            [
+              "she",
+              -0.02005936203643624
+            ],
+            [
+              "stands;",
+              -0.01691884741343995
+            ],
+            [
+              "dress",
+              -0.012150629631881765
+            ],
+            [
+              "rosy,",
+              -0.006220285518841965
+            ],
+            [
+              "rosy",
+              0.004472681970693948
+            ],
+            [
+              "In",
+              -0.0019108186329719057
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 6,
+        "text": "She puts forth slender, slender hands.",
+        "reading": {
+          "color": 0.049633303494486,
+          "sound": -0.02964926626004049
+        },
+        "top_delta": {
+          "color": [
+            [
+              "slender,",
+              0.03419914058267984
+            ],
+            [
+              "slender",
+              0.03325587076714555
+            ],
+            [
+              "hands.",
+              0.027710311721455008
+            ],
+            [
+              "She",
+              0.007524861429619785
+            ],
+            [
+              "puts",
+              -0.00590169090015627
+            ],
+            [
+              "forth",
+              -0.0009866367556917027
+            ]
+          ],
+          "sound": [
+            [
+              "hands.",
+              -0.03868459086586598
+            ],
+            [
+              "slender",
+              0.028203589468640496
+            ],
+            [
+              "She",
+              -0.02205265799714974
+            ],
+            [
+              "forth",
+              0.011243386588545241
+            ],
+            [
+              "puts",
+              0.004922061728072573
+            ],
+            [
+              "slender,",
+              0.000935586692170226
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 7,
+        "text": "A singing girl in early life,",
+        "reading": {
+          "color": -0.0012148020738705842,
+          "sound": 0.08427361356766089
+        },
+        "top_delta": {
+          "color": [
+            [
+              "life,",
+              0.03599229600270652
+            ],
+            [
+              "girl",
+              0.016938713990319626
+            ],
+            [
+              "A",
+              0.01061996826140953
+            ],
+            [
+              "early",
+              -0.0015146383093186406
+            ],
+            [
+              "singing",
+              0.001203820408432206
+            ],
+            [
+              "in",
+              0.0008004614121802645
+            ]
+          ],
+          "sound": [
+            [
+              "singing",
+              0.1512722633656997
+            ],
+            [
+              "life,",
+              -0.038583714123329116
+            ],
+            [
+              "girl",
+              -0.03463493260085808
+            ],
+            [
+              "in",
+              0.011307913025667068
+            ],
+            [
+              "early",
+              0.008953107774372498
+            ],
+            [
+              "A",
+              0.008719687204777685
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 8,
+        "text": "Now she is a deserted wife.",
+        "reading": {
+          "color": 0.007367432271773911,
+          "sound": -0.011839664560585949
+        },
+        "top_delta": {
+          "color": [
+            [
+              "Now",
+              -0.04010087600227108
+            ],
+            [
+              "is",
+              -0.007127636217946607
+            ],
+            [
+              "wife.",
+              0.006748448068713487
+            ],
+            [
+              "deserted",
+              0.006307442058659194
+            ],
+            [
+              "she",
+              0.0029529048300100252
+            ],
+            [
+              "a",
+              0.00038891488075331986
+            ]
+          ],
+          "sound": [
+            [
+              "Now",
+              0.050375103163596224
+            ],
+            [
+              "deserted",
+              0.027144090080894388
+            ],
+            [
+              "wife.",
+              0.01631810928398314
+            ],
+            [
+              "she",
+              0.011626556554237711
+            ],
+            [
+              "a",
+              -0.00285940799794652
+            ],
+            [
+              "is",
+              -0.00015853383438465575
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 9,
+        "text": "Her husband's gone far, far away.",
+        "reading": {
+          "color": -0.005495875828970728,
+          "sound": -0.0939147915657284
+        },
+        "top_delta": {
+          "color": [
+            [
+              "husband's",
+              -0.008683257726143015
+            ],
+            [
+              "away.",
+              -0.008157851572660836
+            ],
+            [
+              "far",
+              -0.00343398616420646
+            ],
+            [
+              "Her",
+              0.0016597873842435695
+            ],
+            [
+              "far,",
+              -0.0010133178096084052
+            ],
+            [
+              "gone",
+              0.000380143123422598
+            ]
+          ],
+          "sound": [
+            [
+              "husband's",
+              -0.028577872153605313
+            ],
+            [
+              "gone",
+              -0.025799391253540943
+            ],
+            [
+              "away.",
+              -0.02309360381633993
+            ],
+            [
+              "Her",
+              -0.017960107860069047
+            ],
+            [
+              "far,",
+              -0.00785019411851412
+            ],
+            [
+              "far",
+              0.0070246233532825775
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 10,
+        "text": "How to keep lonely bed each day!",
+        "reading": {
+          "color": 0.007855884950425506,
+          "sound": -0.06445411873005154
+        },
+        "top_delta": {
+          "color": [
+            [
+              "day!",
+              -0.01568067925432275
+            ],
+            [
+              "How",
+              0.014002496959874948
+            ],
+            [
+              "bed",
+              -0.0061996335647988045
+            ],
+            [
+              "lonely",
+              0.005837577166634298
+            ],
+            [
+              "each",
+              0.004623019840895829
+            ],
+            [
+              "keep",
+              0.002814356634968644
+            ],
+            [
+              "to",
+              0.0016950833258980638
+            ]
+          ],
+          "sound": [
+            [
+              "day!",
+              -0.03321968474620192
+            ],
+            [
+              "lonely",
+              0.01070477792040922
+            ],
+            [
+              "bed",
+              0.009052852693843191
+            ],
+            [
+              "each",
+              -0.0007285159440792582
+            ],
+            [
+              "to",
+              0.000630922299383635
+            ],
+            [
+              "keep",
+              -0.0005567261711378474
+            ],
+            [
+              "How",
+              0.000510639337771443
+            ]
+          ]
+        }
+      }
+    ],
+    "zh:gushi19_02": [
+      {
+        "line_no": 1,
+        "text": "青青河畔草，",
+        "reading": {
+          "color": 0.10597769561857977,
+          "sound": -0.004904695657754435
+        },
+        "top_delta": {
+          "color": [
+            [
+              "青青",
+              0.12151084972011554
+            ],
+            [
+              "草",
+              0.04049182947472013
+            ],
+            [
+              "，",
+              0.01092609449414296
+            ],
+            [
+              "河畔",
+              0.009586308981480357
+            ]
+          ],
+          "sound": [
+            [
+              "草",
+              0.02751906336973141
+            ],
+            [
+              "青青",
+              0.016987396478175897
+            ],
+            [
+              "，",
+              0.01377294509987876
+            ],
+            [
+              "河畔",
+              -0.0014768944174276058
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 2,
+        "text": "鬱鬱園中柳。",
+        "reading": {
+          "color": 0.016940123657045635,
+          "sound": 0.006663959102384591
+        },
+        "top_delta": {
+          "color": [
+            [
+              "中柳",
+              0.022906463172730096
+            ],
+            [
+              "鬱鬱園",
+              0.004980039075376329
+            ],
+            [
+              "。",
+              -0.0006457138253770332
+            ]
+          ],
+          "sound": [
+            [
+              "。",
+              0.03078755529116094
+            ],
+            [
+              "鬱鬱園",
+              0.030473299407313748
+            ],
+            [
+              "中柳",
+              -0.010891026849186247
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 3,
+        "text": "盈盈樓上女，",
+        "reading": {
+          "color": 0.009545807284608437,
+          "sound": -0.05596164818846776
+        },
+        "top_delta": {
+          "color": [
+            [
+              "樓上",
+              -0.009366384754640255
+            ],
+            [
+              "盈盈",
+              0.0076107351000727986
+            ],
+            [
+              "女",
+              0.0003355732323010417
+            ],
+            [
+              "，",
+              0.000164857171944411
+            ]
+          ],
+          "sound": [
+            [
+              "女",
+              -0.050536459997843675
+            ],
+            [
+              "盈盈",
+              0.030178595661908794
+            ],
+            [
+              "，",
+              0.01995359294336374
+            ],
+            [
+              "樓上",
+              0.005298391058514491
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 4,
+        "text": "皎皎當窗牖。",
+        "reading": {
+          "color": 0.012697599327888116,
+          "sound": 0.022851239377054546
+        },
+        "top_delta": {
+          "color": [
+            [
+              "皎皎當",
+              0.06436112268766024
+            ],
+            [
+              "窗牖",
+              -0.045931497338830084
+            ],
+            [
+              "。",
+              0.012283320667261424
+            ]
+          ],
+          "sound": [
+            [
+              "皎皎當",
+              0.05311378053396422
+            ],
+            [
+              "。",
+              0.04030314635989028
+            ],
+            [
+              "窗牖",
+              -0.023656684685878785
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 5,
+        "text": "娥娥紅粉妝，",
+        "reading": {
+          "color": 0.1494032077101808,
+          "sound": -0.014970120777904695
+        },
+        "top_delta": {
+          "color": [
+            [
+              "紅粉",
+              0.1276050446384606
+            ],
+            [
+              "妝",
+              0.031792360833500316
+            ],
+            [
+              "，",
+              0.01705377041387826
+            ],
+            [
+              "娥",
+              0.011184308729436682
+            ],
+            [
+              "娥",
+              0.011184308729436682
+            ]
+          ],
+          "sound": [
+            [
+              "娥",
+              0.016237693623552134
+            ],
+            [
+              "娥",
+              0.016237693623552134
+            ],
+            [
+              "，",
+              0.013477921057357851
+            ],
+            [
+              "妝",
+              -0.012694281693607517
+            ],
+            [
+              "紅粉",
+              0.006650828983539192
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 6,
+        "text": "纖纖出素手。",
+        "reading": {
+          "color": -0.0033030172356175885,
+          "sound": -0.012863887817874042
+        },
+        "top_delta": {
+          "color": [
+            [
+              "纖纖出",
+              -0.014281434877663608
+            ],
+            [
+              "。",
+              0.011049030771365324
+            ],
+            [
+              "素手",
+              0.008349283304534267
+            ]
+          ],
+          "sound": [
+            [
+              "。",
+              0.04810102501409118
+            ],
+            [
+              "素手",
+              -0.034161232317896015
+            ],
+            [
+              "纖纖出",
+              0.006323673376522914
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 7,
+        "text": "昔為倡家女，",
+        "reading": {
+          "color": 0.016391703478760775,
+          "sound": -0.05030932032403796
+        },
+        "top_delta": {
+          "color": [
+            [
+              "，",
+              0.013696384156848821
+            ],
+            [
+              "倡家",
+              0.013608583074823466
+            ],
+            [
+              "女",
+              -0.008386757286760797
+            ],
+            [
+              "昔為",
+              -0.002164931118403386
+            ]
+          ],
+          "sound": [
+            [
+              "昔為",
+              0.04868251048434192
+            ],
+            [
+              "倡家",
+              0.04241589703850853
+            ],
+            [
+              "女",
+              -0.04056058753576971
+            ],
+            [
+              "，",
+              0.021521328428381913
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 8,
+        "text": "今為蕩子婦。",
+        "reading": {
+          "color": 0.0074602269019760775,
+          "sound": -0.04336103343359608
+        },
+        "top_delta": {
+          "color": [
+            [
+              "子婦",
+              0.019713124966822475
+            ],
+            [
+              "今為",
+              0.01332518287441361
+            ],
+            [
+              "。",
+              0.00839523512629091
+            ],
+            [
+              "蕩",
+              -0.008374074050294455
+            ]
+          ],
+          "sound": [
+            [
+              "子婦",
+              -0.05352349247174014
+            ],
+            [
+              "今為",
+              0.023220432573811303
+            ],
+            [
+              "。",
+              0.020745684417166746
+            ],
+            [
+              "蕩",
+              0.0037651764666734033
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 9,
+        "text": "蕩子行不歸，",
+        "reading": {
+          "color": 0.022767286383265386,
+          "sound": -0.034790290359812785
+        },
+        "top_delta": {
+          "color": [
+            [
+              "歸",
+              0.028305590576898406
+            ],
+            [
+              "，",
+              0.016953744254210503
+            ],
+            [
+              "子行",
+              0.00791117031841545
+            ],
+            [
+              "蕩",
+              -0.006439682761928595
+            ],
+            [
+              "不",
+              0.0012566595720263016
+            ]
+          ],
+          "sound": [
+            [
+              "蕩",
+              -0.03156962029014594
+            ],
+            [
+              "歸",
+              0.0294487516219274
+            ],
+            [
+              "不",
+              -0.004823694591066317
+            ],
+            [
+              "，",
+              -0.0047595818210923735
+            ],
+            [
+              "子行",
+              -0.0012283464925999243
+            ]
+          ]
+        }
+      },
+      {
+        "line_no": 10,
+        "text": "空床難獨守。",
+        "reading": {
+          "color": -0.01898898402654365,
+          "sound": -0.01756700649869666
+        },
+        "top_delta": {
+          "color": [
+            [
+              "空床",
+              -0.04009263448832024
+            ],
+            [
+              "。",
+              -0.009992623430328265
+            ],
+            [
+              "難獨守",
+              -0.0057009433431139435
+            ]
+          ],
+          "sound": [
+            [
+              "。",
+              0.06426880306360491
+            ],
+            [
+              "難獨守",
+              -0.009239013206453824
+            ],
+            [
+              "空床",
+              0.006686382924937163
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "booleans": {
+    "de:bethge_1907": [
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "grün"
+          ],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "weiß"
+          ],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      }
+    ],
+    "de:heilmann_1905": [
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "grün"
+          ],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "weiß"
+          ],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "de"
+        },
+        "sound": {
+          "fires": null,
+          "receipts": [],
+          "coverage": "uncovered"
+        }
+      }
+    ],
+    "en:birrell": [
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "green",
+            "grass"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "white"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "rouge"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "white"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      }
+    ],
+    "en:giles_1898": [
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "green",
+            "grass"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "blush",
+            "rose"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "white"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": true,
+          "receipts": [
+            "round[wn]"
+          ],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      }
+    ],
+    "en:owen": [
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "green",
+            "grass"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "white"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "rouge"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "pale"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      }
+    ],
+    "en:pound_1915": [
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "blue",
+            "grass"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": true,
+          "receipts": [
+            "close[wn]"
+          ],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "white"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "leaf"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      }
+    ],
+    "en:waley_1918": [
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "green"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "grass"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "white"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "red"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "pale"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      }
+    ],
+    "en:watson": [
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "green",
+            "grass"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": true,
+          "receipts": [
+            "plump[wn]"
+          ],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "red"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "white"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      }
+    ],
+    "en:xu_yuanchong": [
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "green",
+            "grass"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "rose"
+          ],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "en"
+        }
+      }
+    ],
+    "zh:gushi19_02": [
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "青"
+          ],
+          "coverage": "zh"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "紅"
+          ],
+          "coverage": "zh"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        }
+      },
+      {
+        "color": {
+          "fires": true,
+          "receipts": [
+            "素"
+          ],
+          "coverage": "zh"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        }
+      },
+      {
+        "color": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        },
+        "sound": {
+          "fires": false,
+          "receipts": [],
+          "coverage": "zh"
+        }
+      }
+    ]
+  },
+  "transitions": {
+    "de:bethge_1907": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    },
+    "de:heilmann_1905": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    },
+    "en:birrell": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    },
+    "en:giles_1898": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    },
+    "en:owen": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    },
+    "en:pound_1915": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    },
+    "en:waley_1918": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    },
+    "en:watson": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    },
+    "en:xu_yuanchong": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    }
+  }
+}

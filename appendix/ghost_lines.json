@@ -1,0 +1,1300 @@
+[
+ {
+  "board": "sonnet18",
+  "lang": "en",
+  "rid": "en:shakespeare_1609",
+  "line_no": 2,
+  "text": "Thou art more louely and more temperate:",
+  "reading": 0.04533405908533156,
+  "z": 1.6731953639899828,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "temperate",
+  "top_trig_delta": 0.025674346243182333,
+  "n_trigs": 2,
+  "trigs": [
+   [
+    "temperate",
+    0.02567
+   ],
+   [
+    "Thou",
+    0.02459
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "sonnet18",
+  "lang": "en",
+  "rid": "en:shakespeare_1609",
+  "line_no": 3,
+  "text": "Rough windes do shake the darling buds of Maie,",
+  "reading": -0.020659806613829445,
+  "z": -0.8770335579777783,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "Rough",
+  "top_trig_delta": 0.02355188778311067,
+  "n_trigs": 3,
+  "trigs": [
+   [
+    "Rough",
+    0.02355
+   ],
+   [
+    "Maie",
+    0.01656
+   ],
+   [
+    "buds",
+    0.01522
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "sonnet18",
+  "lang": "en",
+  "rid": "en:shakespeare_1609",
+  "line_no": 4,
+  "text": "And Sommers lease hath all too short a date:",
+  "reading": -0.0014787350223254888,
+  "z": -0.13581127907724916,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "date",
+  "top_trig_delta": 0.022821798856663196,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "date",
+    0.02282
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "sonnet18",
+  "lang": "en",
+  "rid": "en:shakespeare_1609",
+  "line_no": 5,
+  "text": "Sometime too hot the eye of heauen shines,",
+  "reading": 0.035956434517032704,
+  "z": 1.3108118433389837,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "shines",
+  "top_trig_delta": 0.023959570586493187,
+  "n_trigs": 2,
+  "trigs": [
+   [
+    "shines",
+    0.02396
+   ],
+   [
+    "eye",
+    0.02026
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "sonnet18",
+  "lang": "en",
+  "rid": "en:shakespeare_1609",
+  "line_no": 8,
+  "text": "By chance, or natures changing course vntrim'd:",
+  "reading": 0.01791303376343935,
+  "z": 0.6135530607995382,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "vntrim'd",
+  "top_trig_delta": 0.02499706693007061,
+  "n_trigs": 2,
+  "trigs": [
+   [
+    "vntrim'd",
+    0.025
+   ],
+   [
+    "changing",
+    0.01956
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "sonnet18",
+  "lang": "en",
+  "rid": "en:shakespeare_1609",
+  "line_no": 9,
+  "text": "But thy eternall Sommer shall not fade,",
+  "reading": 0.012221753097228678,
+  "z": 0.39362248991632776,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "thy",
+  "top_trig_delta": 0.01519093816883339,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "thy",
+    0.01519
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "sonnet18",
+  "lang": "en",
+  "rid": "en:shakespeare_1609",
+  "line_no": 12,
+  "text": "When in eternall lines to time thou grow'st,",
+  "reading": 0.04562997649829689,
+  "z": 1.6846306259959736,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "When",
+  "top_trig_delta": 0.028167831847663635,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "When",
+    0.02817
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "sonnet18",
+  "lang": "en",
+  "rid": "en:shakespeare_1609",
+  "line_no": 13,
+  "text": "So long as men can breath or eyes can see,",
+  "reading": -0.005980049023653259,
+  "z": -0.30975746379348185,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "long",
+  "top_trig_delta": 0.017839409099394472,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "long",
+    0.01784
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "sonnet18",
+  "lang": "en",
+  "rid": "en:shakespeare_1609",
+  "line_no": 14,
+  "text": "So long liues this, and this giues life to thee,",
+  "reading": 0.0016919029965698044,
+  "z": -0.01328697032198649,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "this",
+  "top_trig_delta": 0.016895906443208684,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "this",
+    0.0169
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "qingqing",
+  "lang": "zh",
+  "rid": "zh:gushi19_02",
+  "line_no": 2,
+  "text": "鬱鬱園中柳。",
+  "reading": 0.016940123657045635,
+  "z": 0.5171743115505683,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "中柳",
+  "top_trig_delta": 0.022906463172730096,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "中柳",
+    0.02291
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "qingqing",
+  "lang": "zh",
+  "rid": "zh:gushi19_02",
+  "line_no": 4,
+  "text": "皎皎當窗牖。",
+  "reading": 0.012697599327888116,
+  "z": 0.3696311133830638,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "皎皎當",
+  "top_trig_delta": 0.06436112268766024,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "皎皎當",
+    0.06436
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "qingqing",
+  "lang": "zh",
+  "rid": "zh:gushi19_02",
+  "line_no": 8,
+  "text": "今為蕩子婦。",
+  "reading": 0.0074602269019760775,
+  "z": 0.1874898649752287,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "子婦",
+  "top_trig_delta": 0.019713124966822475,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "子婦",
+    0.01971
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "qingqing",
+  "lang": "zh",
+  "rid": "zh:gushi19_02",
+  "line_no": 9,
+  "text": "蕩子行不歸，",
+  "reading": 0.022767286383265386,
+  "z": 0.7198268264601687,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "歸",
+  "top_trig_delta": 0.028305590576898406,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "歸",
+    0.02831
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "tiaotiao",
+  "lang": "zh",
+  "rid": "zh:gushi19_10",
+  "line_no": 2,
+  "text": "皎皎河汉女。",
+  "reading": 0.04036325962479824,
+  "z": 1.3317658433051551,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "女",
+  "top_trig_delta": 0.017584551330176296,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "女",
+    0.01758
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "tiaotiao",
+  "lang": "zh",
+  "rid": "zh:gushi19_10",
+  "line_no": 5,
+  "text": "终日不成章，",
+  "reading": -0.016725984946979147,
+  "z": -0.6536393238962187,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "不成",
+  "top_trig_delta": 0.018647723002377298,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "不成",
+    0.01865
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "tiaotiao",
+  "lang": "zh",
+  "rid": "zh:gushi19_10",
+  "line_no": 7,
+  "text": "河汉清且浅，",
+  "reading": 0.024105168070387952,
+  "z": 0.7663546310342437,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "清且",
+  "top_trig_delta": 0.05190081705276157,
+  "n_trigs": 2,
+  "trigs": [
+   [
+    "清且",
+    0.0519
+   ],
+   [
+    "浅",
+    0.01865
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "tiaotiao",
+  "lang": "zh",
+  "rid": "zh:gushi19_10",
+  "line_no": 8,
+  "text": "相去复几许？",
+  "reading": 0.004333972736163771,
+  "z": 0.0787674388624648,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "几许",
+  "top_trig_delta": 0.017720567747645584,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "几许",
+    0.01772
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "tiaotiao",
+  "lang": "zh",
+  "rid": "zh:gushi19_10",
+  "line_no": 10,
+  "text": "脉脉不得语。",
+  "reading": -0.0168940591907907,
+  "z": -0.6594844786997188,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "脉脉",
+  "top_trig_delta": 0.017211066290463685,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "脉脉",
+    0.01721
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "xibei",
+  "lang": "zh",
+  "rid": "zh:gushi19_05",
+  "line_no": 2,
+  "text": "上与浮云齐。",
+  "reading": -0.01667972363804275,
+  "z": -0.6520304842190998,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "齐",
+  "top_trig_delta": 0.01653811864873171,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "齐",
+    0.01654
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "xibei",
+  "lang": "zh",
+  "rid": "zh:gushi19_05",
+  "line_no": 7,
+  "text": "谁能为此曲？",
+  "reading": 0.02633283929878378,
+  "z": 0.8438268414454737,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "谁",
+  "top_trig_delta": 0.02246260454693013,
+  "n_trigs": 2,
+  "trigs": [
+   [
+    "谁",
+    0.02246
+   ],
+   [
+    "能",
+    0.02164
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "xibei",
+  "lang": "zh",
+  "rid": "zh:gushi19_05",
+  "line_no": 8,
+  "text": "无乃杞梁妻。",
+  "reading": 0.01366839867995264,
+  "z": 0.4033928151600303,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "无乃杞",
+  "top_trig_delta": 0.024141797756285513,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "无乃杞",
+    0.02414
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "xibei",
+  "lang": "zh",
+  "rid": "zh:gushi19_05",
+  "line_no": 9,
+  "text": "清商随风发，",
+  "reading": 0.01658354580510714,
+  "z": 0.5047735254645278,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "清商",
+  "top_trig_delta": 0.05456449087669899,
+  "n_trigs": 2,
+  "trigs": [
+   [
+    "清商",
+    0.05456
+   ],
+   [
+    "发",
+    0.01549
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "xibei",
+  "lang": "zh",
+  "rid": "zh:gushi19_05",
+  "line_no": 10,
+  "text": "中曲正徘徊。",
+  "reading": 0.01915591728079916,
+  "z": 0.5942334519026709,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "正",
+  "top_trig_delta": 0.03672627076276323,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "正",
+    0.03673
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "xibei",
+  "lang": "zh",
+  "rid": "zh:gushi19_05",
+  "line_no": 11,
+  "text": "一弹再三叹，",
+  "reading": 0.02557612271609478,
+  "z": 0.8175103430463966,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "再三",
+  "top_trig_delta": 0.04125898234573417,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "再三",
+    0.04126
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "xibei",
+  "lang": "zh",
+  "rid": "zh:gushi19_05",
+  "line_no": 16,
+  "text": "奋翅起高飞。",
+  "reading": 0.019026598331228838,
+  "z": 0.5897360984586055,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "起高飞",
+  "top_trig_delta": 0.025882976164323467,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "起高飞",
+    0.02588
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "albatros",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 2,
+  "text": "Prennent des albatros, vastes oiseaux des mers,",
+  "reading": 0.009397923092641685,
+  "z": 0.500947786639446,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "albatros",
+  "top_trig_delta": 0.03157135291593452,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "albatros",
+    0.03157
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "albatros",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 4,
+  "text": "Le navire glissant sur les gouffres amers.",
+  "reading": -0.028582094167962455,
+  "z": -0.9706373636852202,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "amers",
+  "top_trig_delta": 0.04959197312898636,
+  "n_trigs": 3,
+  "trigs": [
+   [
+    "amers",
+    0.04959
+   ],
+   [
+    "glissant",
+    0.01875
+   ],
+   [
+    "sur",
+    0.01614
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "correspondances",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 1,
+  "text": "La Nature est un temple où de vivants piliers",
+  "reading": -0.031397433417845635,
+  "z": -1.0797213434218944,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "Nature",
+  "top_trig_delta": 0.015098295370821677,
+  "n_trigs": 2,
+  "trigs": [
+   [
+    "Nature",
+    0.0151
+   ],
+   [
+    "est",
+    0.01498
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "correspondances",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 5,
+  "text": "Comme de longs échos qui de loin se confondent",
+  "reading": 0.001849177975017365,
+  "z": 0.2084618421897969,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "longs",
+  "top_trig_delta": 0.01521396489269988,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "longs",
+    0.01521
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "correspondances",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 6,
+  "text": "Dans une ténébreuse et profonde unité,",
+  "reading": -0.021019922310916806,
+  "z": -0.6776311827592649,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "unité",
+  "top_trig_delta": 0.027690770901649644,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "unité",
+    0.02769
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "correspondances",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 8,
+  "text": "Les parfums, les couleurs et les sons se répondent.",
+  "reading": 0.014627034491623891,
+  "z": 0.7035565066759584,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "couleurs",
+  "top_trig_delta": 0.03027283930371047,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "couleurs",
+    0.03027
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "correspondances",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 11,
+  "text": "— Et d’autres, corrompus, riches et triomphants,",
+  "reading": 0.0003747831893186203,
+  "z": 0.1513344992119681,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "Et",
+  "top_trig_delta": 0.017280101198422916,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "Et",
+    0.01728
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 8,
+  "text": "De ces ciels brouillés",
+  "reading": 0.03624078639703046,
+  "z": 1.541009426419361,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "ces",
+  "top_trig_delta": 0.02813372661363462,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "ces",
+    0.02813
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 10,
+  "text": "Si mystérieux",
+  "reading": 0.009032002334003766,
+  "z": 0.48676971107638783,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "Si",
+  "top_trig_delta": 0.0266760983778092,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "Si",
+    0.02668
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 15,
+  "text": "Des meubles luisants,",
+  "reading": -0.001869358423630809,
+  "z": 0.06438231458861929,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "meubles",
+  "top_trig_delta": 0.024935050088698014,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "meubles",
+    0.02494
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 17,
+  "text": "Décoreraient notre chambre ;",
+  "reading": 0.0097054361989356,
+  "z": 0.5128627817708921,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "notre",
+  "top_trig_delta": 0.03072950613459225,
+  "n_trigs": 2,
+  "trigs": [
+   [
+    "notre",
+    0.03073
+   ],
+   [
+    "Décoreraient",
+    0.0171
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 18,
+  "text": "Les plus rares fleurs",
+  "reading": 0.022030157996633867,
+  "z": 0.9904001524078583,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "plus",
+  "top_trig_delta": 0.01608642644216391,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "plus",
+    0.01609
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 19,
+  "text": "Mêlant leurs odeurs",
+  "reading": -0.003322657905751992,
+  "z": 0.008072336575985764,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "leurs",
+  "top_trig_delta": 0.06127368750888422,
+  "n_trigs": 2,
+  "trigs": [
+   [
+    "leurs",
+    0.06127
+   ],
+   [
+    "odeurs",
+    0.03773
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 21,
+  "text": "Les riches plafonds,",
+  "reading": 0.01706126475447213,
+  "z": 0.7978739231926194,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "riches",
+  "top_trig_delta": 0.03691459933598269,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "riches",
+    0.03691
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 22,
+  "text": "Les miroirs profonds,",
+  "reading": -0.05573100388704798,
+  "z": -2.022557169723659,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "profonds",
+  "top_trig_delta": 0.02135375284505002,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "profonds",
+    0.02135
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 23,
+  "text": "La splendeur orientale,",
+  "reading": -0.001621414800494039,
+  "z": 0.07398921264298743,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "splendeur",
+  "top_trig_delta": 0.01941395478115527,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "splendeur",
+    0.01941
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 24,
+  "text": "Tout y parlerait",
+  "reading": 0.0030007984720122234,
+  "z": 0.2530828756811384,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "parlerait",
+  "top_trig_delta": 0.01685027571927436,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "parlerait",
+    0.01685
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 29,
+  "text": "Vois sur ces canaux",
+  "reading": 0.020900043065603217,
+  "z": 0.9466123800313052,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "ces",
+  "top_trig_delta": 0.07444731257307008,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "ces",
+    0.07445
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 30,
+  "text": "Dormir ces vaisseaux",
+  "reading": -0.015082357918096631,
+  "z": -0.4475725303469602,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "ces",
+  "top_trig_delta": 0.026880314487617726,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "ces",
+    0.02688
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 33,
+  "text": "Ton moindre désir",
+  "reading": -0.0031877311907029977,
+  "z": 0.01330024758207543,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "Ton",
+  "top_trig_delta": 0.022834633839010823,
+  "n_trigs": 2,
+  "trigs": [
+   [
+    "Ton",
+    0.02283
+   ],
+   [
+    "moindre",
+    0.02133
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 37,
+  "text": "Les canaux, la ville entière,",
+  "reading": -0.03831444366755733,
+  "z": -1.3477298990335231,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "entière",
+  "top_trig_delta": 0.023035640358572668,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "entière",
+    0.02304
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 39,
+  "text": "Le monde s'endort",
+  "reading": -0.025901909316903622,
+  "z": -0.8667901168585461,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "Le",
+  "top_trig_delta": 0.017638717767200898,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "Le",
+    0.01764
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "invitation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 40,
+  "text": "Dans une chaude lumière.",
+  "reading": -0.0049609684478919575,
+  "z": -0.05540613550818349,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "chaude",
+  "top_trig_delta": 0.02674884267689505,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "chaude",
+    0.02675
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "elevation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 3,
+  "text": "Par delà le soleil, par delà les éthers,",
+  "reading": -0.02495992740957864,
+  "z": -0.8302918030957499,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "delà",
+  "top_trig_delta": 0.03156552117300351,
+  "n_trigs": 2,
+  "trigs": [
+   [
+    "delà",
+    0.03157
+   ],
+   [
+    "delà",
+    0.0301
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "elevation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 4,
+  "text": "Par delà les confins des sphères étoilées,",
+  "reading": 0.046985806984533134,
+  "z": 1.95733921974211,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "étoilées",
+  "top_trig_delta": 0.06843000282861543,
+  "n_trigs": 3,
+  "trigs": [
+   [
+    "étoilées",
+    0.06843
+   ],
+   [
+    "sphères",
+    0.02576
+   ],
+   [
+    "delà",
+    0.02496
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "elevation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 6,
+  "text": "Et, comme un bon nageur qui se pâme dans l'onde,",
+  "reading": -0.01607737721307782,
+  "z": -0.4861258466536296,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "nageur",
+  "top_trig_delta": 0.016858012563279626,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "nageur",
+    0.01686
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "elevation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 9,
+  "text": "Envole-toi bien loin de ces miasmes morbides ;",
+  "reading": 0.006462099935785388,
+  "z": 0.3871955012740999,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "ces",
+  "top_trig_delta": 0.023708775537648417,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "ces",
+    0.02371
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "elevation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 10,
+  "text": "Va te purifier dans l'air supérieur,",
+  "reading": 0.000628002676132524,
+  "z": 0.16114581746417694,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "supérieur",
+  "top_trig_delta": 0.019985612080993972,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "supérieur",
+    0.01999
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "elevation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 11,
+  "text": "Et bois, comme une pure et divine liqueur,",
+  "reading": -0.015210564074748745,
+  "z": -0.4525400445799026,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "pure",
+  "top_trig_delta": 0.032094890474172785,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "pure",
+    0.03209
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "elevation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 16,
+  "text": "S'élancer vers les champs lumineux et sereins ;",
+  "reading": 0.046389254161263806,
+  "z": 1.9342250049674368,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "lumineux",
+  "top_trig_delta": 0.030688674299298894,
+  "n_trigs": 3,
+  "trigs": [
+   [
+    "lumineux",
+    0.03069
+   ],
+   [
+    "sereins",
+    0.02656
+   ],
+   [
+    "S'élancer",
+    0.02472
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "elevation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 18,
+  "text": "Vers les cieux le matin prennent un libre essor,",
+  "reading": -0.01784906298780354,
+  "z": -0.5547721155386152,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "matin",
+  "top_trig_delta": 0.019146298516159822,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "matin",
+    0.01915
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "elevation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 19,
+  "text": "— Qui plane sur la vie, et comprend sans effort",
+  "reading": -0.04564919462659959,
+  "z": -1.63192436157402,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "sans",
+  "top_trig_delta": 0.017025643137356793,
+  "n_trigs": 1,
+  "trigs": [
+   [
+    "sans",
+    0.01703
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ },
+ {
+  "board": "elevation",
+  "lang": "fr",
+  "rid": "fr:baudelaire_1861",
+  "line_no": 20,
+  "text": "Le langage des fleurs et des choses muettes !",
+  "reading": -0.002573358479403147,
+  "z": 0.0371049170878834,
+  "cut": 0.014943544323258378,
+  "top_trig_token": "muettes",
+  "top_trig_delta": 0.02656301203848801,
+  "n_trigs": 2,
+  "trigs": [
+   [
+    "muettes",
+    0.02656
+   ],
+   [
+    "choses",
+    0.01703
+   ]
+  ],
+  "source_leg": "meter (token)",
+  "two_state_star": false
+ }
+]

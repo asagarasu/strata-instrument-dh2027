@@ -1,0 +1,31 @@
+{
+ "field": "sound",
+ "gate": true,
+ "n_rows": 955,
+ "committed": {
+  "GHOST-CARRY": 422,
+  "UNHEARD": 177,
+  "STIRRED": 170,
+  "ECHO": 13,
+  "DEFORMATION": 7,
+  "RENDERED": 94,
+  "INVENTION": 39,
+  "SURVIVAL": 15,
+  "REVIVAL": 8,
+  "LATENT-ECHO": 2,
+  "GHOST-GROUNDED": 4,
+  "LATENT-INVENTION": 4
+ },
+ "committed_sum": 955,
+ "both_text_total": 954,
+ "n_stated": 35,
+ "n_ghost": 697,
+ "n_absent": 213,
+ "both_text_stated": 35,
+ "both_text_ghost": 696,
+ "both_text_absent": 213,
+ "self_contained": true,
+ "mt_removed": true,
+ "n_latent": 10,
+ "both_text_latent": 10
+}

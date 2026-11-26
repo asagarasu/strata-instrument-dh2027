@@ -1,0 +1,303 @@
+{
+ "board": "invitation",
+ "rid": "zh:guo_hongan",
+ "source_lines": 42,
+ "seat_lines": 41,
+ "map": [
+  {
+   "src": 1,
+   "seat": [
+    1
+   ],
+   "note": "src 'Mon enfant, ma sœur,' → seat [zh]. 'Mon enfant' → [zh]; 'ma sœur' → [zh]. Near-literal."
+  },
+  {
+   "src": 2,
+   "seat": [
+    2
+   ],
+   "note": "src 'Songe à la douceur' → seat [zh]. 'Songe' → [zh] (think/dream); 'douceur' → [zh] (sweetness). Near-literal."
+  },
+  {
+   "src": 3,
+   "seat": [
+    3
+   ],
+   "note": "src 'D'aller là-bas vivre ensemble !' → seat [zh]. 'là-bas' → [zh]; 'vivre ensemble' → [zh]. Near-literal."
+  },
+  {
+   "src": 4,
+   "seat": [
+    4
+   ],
+   "note": "src 'Aimer à loisir,' → seat [zh]. 'Aimer' → [zh]; 'à loisir' (at leisure/freely) → [zh] (to one's heart's content). Near-literal."
+  },
+  {
+   "src": 5,
+   "seat": [
+    5
+   ],
+   "note": "src 'Aimer et mourir' → seat [zh]. 'Aimer' → [zh]; 'mourir' → [zh]. Near-literal; [zh] (are both here) carries into the next line."
+  },
+  {
+   "src": 6,
+   "seat": [
+    6
+   ],
+   "note": "src 'Au pays qui te ressemble !' → seat [zh]. 'pays' → [zh]; 'qui te ressemble' → [zh]. Near-literal."
+  },
+  {
+   "src": 7,
+   "seat": [
+    7
+   ],
+   "note": "src 'Les soleils mouillés' → seat [zh]. 'Les soleils' → [zh]; 'mouillés' → [zh]. Near-literal."
+  },
+  {
+   "src": 8,
+   "seat": [
+    8
+   ],
+   "note": "src 'De ces ciels brouillés' → seat [zh]. 'ciels' → [zh]; 'brouillés' → [zh]. 'Brouillés' (clouded/confused) → [zh] (dim/darkened) — slight semantic narrowing."
+  },
+  {
+   "src": 9,
+   "seat": [
+    9
+   ],
+   "note": "src 'Pour mon esprit ont les charmes' → seat [zh]. This is the softest mapping in the poem: Baudelaire says the cloudy suns have charm for his spirit; Guo shifts to 'I love your eyes full of feeling'. Guo is weaving src L10–L12 imagery forward, integrating the 'yeux' (eyes) of L11 into this line. Assigned to src L9 as the structurally corresponding line in the tercet."
+  },
+  {
+   "src": 10,
+   "seat": [
+    10
+   ],
+   "note": "src 'Si mystérieux' → seat [zh]. 'mystérieux' → [zh] (charm/mystery); [zh] (various kinds of) expands. Near-semantic."
+  },
+  {
+   "src": 11,
+   "seat": [
+    11
+   ],
+   "note": "src 'De tes traîtres yeux,' → seat [zh]. 'De tes traîtres yeux' (of your treacherous eyes) → [zh] (so mysterious). Guo abstracts: the 'yeux/traîtres' (eyes/treacherous) collapses to an adjective [zh]. The [zh] content from src L11 was anticipated in seat L9."
+  },
+  {
+   "src": 12,
+   "seat": [
+    12
+   ],
+   "note": "src 'Brillant à travers leurs larmes.' → seat [zh]. 'Brillant' → [zh] (illuminating); 'larmes' → [zh] (sparkling pearly tears). [zh] enriches 'leurs larmes' with the shining imagery."
+  },
+  {
+   "src": 13,
+   "seat": [
+    13
+   ],
+   "note": "src 'Là, tout n'est qu'ordre et beauté,' → seat [zh]. Refrain line 1: 'Là' → [zh]; 'ordre' → [zh]; 'beauté' → [zh]. Seat L13 lacks terminal punctuation (see file FLAG L14 note — faint ink, transcribed as-seen)."
+  },
+  {
+   "src": 14,
+   "seat": [
+    14
+   ],
+   "note": "src 'Luxe, calme et volupté.' → seat [zh]. Refrain line 2: 'Luxe' → [zh]; 'calme' → [zh]; 'volupté' → [zh]. Seat L14 also lacks terminal punctuation per FLAG L14."
+  },
+  {
+   "src": 15,
+   "seat": [
+    15
+   ],
+   "note": "src 'Des meubles luisants,' → seat [zh]. 'meubles' → [zh]; 'luisants' → [zh]. Near-literal."
+  },
+  {
+   "src": 16,
+   "seat": [
+    16
+   ],
+   "note": "src 'Polis par les ans,' → seat [zh]. 'Polis' (polished) → [zh] (rubbed smooth); 'par les ans' → [zh] (by the years). Near-literal."
+  },
+  {
+   "src": 17,
+   "seat": [
+    17
+   ],
+   "note": "src 'Décoreraient notre chambre ;' → seat [zh]. 'Décoreraient' → [zh]; 'notre chambre' → [zh]. Near-literal."
+  },
+  {
+   "src": 18,
+   "seat": [
+    18
+   ],
+   "note": "src 'Les plus rares fleurs' → seat [zh]. 'plus rares' → [zh]; 'fleurs' → [zh]. Near-literal."
+  },
+  {
+   "src": 19,
+   "seat": [
+    19
+   ],
+   "note": "src 'Mêlant leurs odeurs' → seat [zh]. 'Mêlant leurs odeurs' (mingling their scents) → [zh] (spreading their fragrance). Slight shift: 'mêlant' (mixing) → [zh] (diffuse/spread)."
+  },
+  {
+   "src": 20,
+   "seat": [
+    20
+   ],
+   "note": "src 'Aux vagues senteurs de l'ambre,' → seat [zh]. 'vagues senteurs' (vague scents) → [zh] (subtle fragrance); 'ambre' → [zh] (amber). Near-literal."
+  },
+  {
+   "src": 21,
+   "seat": [
+    21
+   ],
+   "note": "src 'Les riches plafonds,' → seat [zh]. 'riches plafonds' (rich ceilings) → [zh] (splendid ceilings). Near-literal."
+  },
+  {
+   "src": 22,
+   "seat": [
+    22
+   ],
+   "note": "src 'Les miroirs profonds,' → seat [zh]. 'miroirs profonds' → [zh]. 'profonds' → [zh]; 'miroirs' → [zh]. Near-literal."
+  },
+  {
+   "src": 23,
+   "seat": [
+    23
+   ],
+   "note": "src 'La splendeur orientale,' → seat [zh]. 'splendeur orientale' → [zh]. Near-literal; [zh] enriches 'splendeur'."
+  },
+  {
+   "src": 24,
+   "seat": [
+    24
+   ],
+   "note": "src 'Tout y parlerait' → seat [zh]. 'Tout' → [zh]; 'y parlerait' (would speak there) → [zh] (towards/to the soul). Near-semantic."
+  },
+  {
+   "src": 25,
+   "seat": [
+    25
+   ],
+   "note": "src 'À l'âme en secret' → seat [zh]. 'en secret' → [zh]; 'parlerait / À l'âme' (would speak to the soul) split across two lines; this line renders the manner of speaking."
+  },
+  {
+   "src": 26,
+   "seat": [
+    26
+   ],
+   "note": "src 'Sa douce langue natale.' → seat [zh]. 'douce' → [zh]; 'langue natale' → [zh]. Near-literal."
+  },
+  {
+   "src": 27,
+   "seat": [
+    27
+   ],
+   "note": "src 'Là, tout n'est qu'ordre et beauté,' → seat [zh]. Refrain repetition 2: same structure as src L13/seat L13 but now with terminal comma."
+  },
+  {
+   "src": 28,
+   "seat": [
+    28
+   ],
+   "note": "src 'Luxe, calme et volupté.' → seat [zh]. Refrain repetition 2: same as src L14/seat L14 but with terminal period."
+  },
+  {
+   "src": 29,
+   "seat": [
+    29
+   ],
+   "note": "src 'Vois sur ces canaux' → seat [zh] (first half). FUSION: src L29 ('Vois sur ces canaux' — Look on these canals) and src L30 ('Dormir ces vaisseaux' — the sleeping vessels) are merged by Guo into ONE seat line [zh]. [zh] → 'ces canaux'; [zh] → 'Vois'. This fusion is explicitly documented in the file header: 'Guo fuses ... into ONE printed line'. This is the single merge accounting for 42→41."
+  },
+  {
+   "src": 30,
+   "seat": [],
+   "note": "src 'Dormir ces vaisseaux' — FUSED into seat L29 (see src L29 note). [zh] renders 'Dormir ces vaisseaux' (the vessels sleeping / boats enter dream). Seat=[] here prevents double-counting seat L29; the fusion content is documented under src L29."
+  },
+  {
+   "src": 31,
+   "seat": [
+    30
+   ],
+   "note": "src 'Dont l'humeur est vagabonde ;' → seat [zh]. 'humeur vagabonde' → [zh] (wandering) + [zh] (inclination/love). Near-semantic."
+  },
+  {
+   "src": 32,
+   "seat": [
+    31
+   ],
+   "note": "src 'C'est pour assouvir' → seat [zh]. 'pour assouvir' → [zh]. Near-literal."
+  },
+  {
+   "src": 33,
+   "seat": [
+    32
+   ],
+   "note": "src 'Ton moindre désir' → seat [zh]. 'moindre désir' → [zh] (smallest wish). Near-literal."
+  },
+  {
+   "src": 34,
+   "seat": [
+    33
+   ],
+   "note": "src 'Qu'ils viennent du bout du monde.' → seat [zh]. 'bout du monde' → [zh] (ends of the earth/sky and sea corners). Near-literal, idiomatic Chinese equivalent."
+  },
+  {
+   "src": 35,
+   "seat": [
+    34
+   ],
+   "note": "src '— Les soleils couchants' → seat '——[zh]'. 'soleils couchants' → [zh] (the westward-setting sun). Em-dash preserved as '——'. Near-literal."
+  },
+  {
+   "src": 36,
+   "seat": [
+    35
+   ],
+   "note": "src 'Revêtent les champs,' → seat [zh]. 'Revêtent' (clothe/cover) → '[zh]…[zh]' (spread across, continued into seat L36); Guo splits the covering action; [zh] (gold dress, purple robe) renders the d'hyacinthe et d'or imagery forward — structurally this line renders src L36, but the coloring is from src L38. Soft spot: Guo redistributes the color description across stanza lines."
+  },
+  {
+   "src": 37,
+   "seat": [
+    36
+   ],
+   "note": "src 'Les canaux, la ville entière,' → seat [zh]. 'la ville entière' → [zh] (cover) completes the verb from seat L35. Near-literal for the city; canal element migrates to seat L37."
+  },
+  {
+   "src": 38,
+   "seat": [
+    37
+   ],
+   "note": "src 'D'hyacinthe et d'or ;' → seat [zh]. Soft spot: src L38 'D'hyacinthe et d'or' (hyacinth and gold, the colors) is semantically distant from [zh] (fields and canals). Guo places the color imagery in seat L35 ([zh]) and uses this seat line to carry the fields-and-canals content from src L37 instead. The stanza is redistributed: Guo effectively interleaves src L37 (canals) and L38 (colors) across seat L35–L37. The monotonic assignment here is the best structural fit: src L38 position → seat L37 position, accepting that Guo has transposed the color/landscape pairing."
+  },
+  {
+   "src": 39,
+   "seat": [
+    38
+   ],
+   "note": "src 'Le monde s'endort' → seat [zh]. 'monde' → [zh]; 's'endort' → [zh]. Near-literal."
+  },
+  {
+   "src": 40,
+   "seat": [
+    39
+   ],
+   "note": "src 'Dans une chaude lumière.' → seat [zh]. 'chaude lumière' → [zh]. Near-literal."
+  },
+  {
+   "src": 41,
+   "seat": [
+    40
+   ],
+   "note": "src 'Là, tout n'est qu'ordre et beauté,' → seat [zh]. Refrain repetition 3: identical to seat L27."
+  },
+  {
+   "src": 42,
+   "seat": [
+    41
+   ],
+   "note": "src 'Luxe, calme et volupté.' → seat [zh]. Refrain repetition 3: identical to seat L28."
+  }
+ ],
+ "seat_lines_unmapped": [],
+ "confidence": "High confidence overall. The single merge (src L29+L30 → seat L29) is documented in the file header and the text is unambiguous: '看那运河上，船儿入梦乡' contains both canal (src L29) and sleeping-boats (src L30) content in one printed line. Stanza 3 lines src L35–L38 / seat L34–L37 carry the softest mapping: Guo redistributes the color imagery ('d'hyacinthe et d'or') and the landscape nouns (champs, canaux) across a different sequence than Baudelaire, creating a non-trivial content-to-line reordering within the stanza while preserving overall monotonic order. The stanza-3 reassignment is a judgment; chair spot-check recommended at seat L35–L37 vs src L36–L38.",
+ "provenance": "line alignment, #60 commission, 2026-07-28; chair-verified and PI-approved — used as law by the census of record (aligned_via_file)."
+}

@@ -1,0 +1,3083 @@
+{
+  "what": "deterministic LATENT rows — e7 corpus-breadth, board xibei",
+  "registration": "caesitas_proto/corpus_breadth_scoring_registration_56.md §C/§D",
+  "law": "methodology_amendment_0721_53.md §2/§4; rubric_compare 8-cell",
+  "source_lang": "zh",
+  "flags": [
+    "L-F1 folder name",
+    "L-F2 check1=scalar (applied at run)",
+    "L-F3 realized-gate layering",
+    "L-F5 consider/star exhibit",
+    "L-F6 referent trigger thin"
+  ],
+  "manifest": {
+    "axes": {
+      "color_salience_axis_48.npz": {
+        "sha256": "581d378126a16b893968fb4dda6520ecea0e5ecfe2c66c7983e683f7ed12b686",
+        "key": "axis",
+        "field": "color",
+        "credential": "AUC .879 [.830-.926] (R1-gamma, RULERS A3)"
+      },
+      "sound_salience_axis_v3_49.npz": {
+        "sha256": "80443b38810f5fd28374b370c945f703bda3e9f9c6e87378820f726d2e53ddb8",
+        "key": "axis",
+        "field": "sound",
+        "credential": ".815 [.786-.843] (R1-gamma, RULERS A5, realized)"
+      }
+    },
+    "boolean_lexicons": {
+      "trait_labelers.py": "02f177611b7cdefde9fa8efb701bc128e8503d20f747b1a4bb6358328d1bbc1b"
+    },
+    "comparator": {
+      "rubric_compare.py": "0bcc7a1a6aee9145f5e3854e9a0e806a2ceaa544e08e6eba551f9e31a8f325e8"
+    },
+    "model": {
+      "LaBSE/model.safetensors": {
+        "sha256": "77d8e1f2dbab6eb5d3c261ce9d3dbf1e3c69e02938c95f934f94f42c22dfa31f"
+      }
+    },
+    "latent_carriers": {
+      "sound_amended": "9a487608afe4a31e09c743b3b93a33063885c1f260f9dd464ebd187b516f8aa6",
+      "written_labeler": "5378419bd78805cfa12e6bbf3a95cd2566a83e0b9c89105af653060fc70a0d2c",
+      "etym_chains": "311326f6bea392d6027dd4fdba86db01c45b8cbe9ce1b658d4e2c98ab34bf335",
+      "rubric_compare": "0bcc7a1a6aee9145f5e3854e9a0e806a2ceaa544e08e6eba551f9e31a8f325e8"
+    },
+    "seed": 48,
+    "board": "xibei",
+    "source_lang": "zh",
+    "source_rid": "zh:gushi19_05",
+    "certificate_drift": 0.0,
+    "n_inventory": 847,
+    "corpus_present": {
+      "en:birrell": {
+        "sha256": "a775688c0bb91fb1d5c350ac1846c77d0060d4cb3b2b85e8ed5150deb2e2d260",
+        "tier": "local",
+        "file": "<ACQUISITIONS>/birrell_jade_terrace/xibei_you_gaolou.md",
+        "spec": "M",
+        "parsed_n_lines": 16,
+        "registered_exp": 16,
+        "text_redacted_in_outputs": false
+      },
+      "en:owen": {
+        "sha256": "cec58a52d5dc1b8c04b8091b120ed817945a3b890b306355b9aa92c34bd2c0ff",
+        "tier": "local",
+        "file": "<ACQUISITIONS>/owen_norton/xibei_you_gaolou.md",
+        "spec": "M",
+        "parsed_n_lines": 16,
+        "registered_exp": 16,
+        "text_redacted_in_outputs": false
+      },
+      "en:waley_1918": {
+        "sha256": "ad0f8ab737305cdbe5fc97b474f3fe6478417f600cf7630667f09c69e0a5e8df",
+        "tier": "repo",
+        "file": "<LAB>/corpus/ensemble/xibei_you_gaolou/waley_en_1918.md",
+        "spec": "M",
+        "parsed_n_lines": 16,
+        "registered_exp": 16,
+        "text_redacted_in_outputs": false
+      },
+      "en:watson": {
+        "sha256": "1bb87e0da954a5223d020880bd1bcc9870a98df7067abf00bc3c9331eba0ca87",
+        "tier": "local",
+        "file": "<ACQUISITIONS>/watson_columbia/xibei_you_gaolou.md",
+        "spec": "M",
+        "parsed_n_lines": 16,
+        "registered_exp": 16,
+        "text_redacted_in_outputs": false
+      },
+      "en:xu_yuanchong": {
+        "sha256": "27a39651f1d768bc0cde5ab4c6d0294c0b313588663a397467bbe37ed2217ab6",
+        "tier": "local",
+        "file": "<ACQUISITIONS>/xu_yuanchong/xibei_you_gaolou.md",
+        "spec": "M",
+        "parsed_n_lines": 16,
+        "registered_exp": 16,
+        "text_redacted_in_outputs": false
+      },
+      "zh:gushi19_05": {
+        "sha256": "b4a2ea98cbdeb8f763a46d6c5c57b2108201bc33799250ac6bd736f6a2747007",
+        "tier": "repo",
+        "file": "<LAB>/corpus/tang_en/zh_source/gushi19shou_05_xibei_you_gaolou.txt",
+        "spec": "S",
+        "parsed_n_lines": 16,
+        "registered_exp": 16,
+        "text_redacted_in_outputs": false
+      }
+    },
+    "corpus_missing": [],
+    "inventory_size": 847,
+    "seats_missing": []
+  },
+  "supersedes_beside": "latent_scores_xibei_56.json (originals kept)",
+  "written_row": {
+    "en:birrell": [
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.027615831974531903,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.0240045919025897
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.01654929125109027,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.009668642488330199
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.021908923327798906,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.026911746462460348
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.05331112554971479,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": -0.003948942194195936
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": true,
+          "fires_bool": true,
+          "scalar_check1": -0.018602018416640498,
+          "carriers": [
+            "sound"
+          ],
+          "fires": [
+            {
+              "word": "sound",
+              "carriers": [
+                "sound"
+              ],
+              "etymon_terms": [
+                "brown",
+                "red",
+                "yellow"
+              ],
+              "citation": "Skeat s.v. SOUND",
+              "sensor": "skeat_etym_chain",
+              "entry_head": "SOUND. 575   Sour, q.v. Hence also we find A.S. stire, sorrel, Cockayne’s® SOT, "
+            }
+          ],
+          "check1_rule": "per-word: the fired word itself must trigger (her walk 07-26; attribution never migrates)",
+          "check1_cut": 0.014943544323258378,
+          "check1_tier": "ADOPTED (flagship)",
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.40368728500827544
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.007185143655914562,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.18070196415741116
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.01502764929604082,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.1063374025777457
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.008665731643215692,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": -0.01807565579234445
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.0036306120224202003,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.09625906354640712
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.05673182393745062,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.1533340179710495
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.01681863280639897,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.164623278305565
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.007996923192987074,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.12493032801520321
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.03110315190780117,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.12795360235172543
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.009553265013570324,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": -0.0022225706651127046
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": true,
+          "fires_bool": true,
+          "scalar_check1": 0.016163494438990553,
+          "carriers": [
+            "wild"
+          ],
+          "fires": [
+            {
+              "word": "wild",
+              "carriers": [
+                "wild"
+              ],
+              "etymon_terms": [
+                "red"
+              ],
+              "citation": "Skeat s.v. WILD",
+              "sensor": "skeat_etym_chain",
+              "entry_head": "WILD, self-willed, violent, untamed, uncivilised, savage, desert. (E.) In Barbou"
+            }
+          ],
+          "check1_rule": "per-word: the fired word itself must trigger (her walk 07-26; attribution never migrates)",
+          "check1_cut": 0.014943544323258378,
+          "check1_tier": "ADOPTED (flagship)",
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.026979298669319193
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": false,
+          "carrier_present": true,
+          "fires_bool": false,
+          "scalar_check1": 0.0014800075750687966,
+          "carriers": [
+            "sky"
+          ],
+          "fires": [
+            {
+              "word": "sky",
+              "carriers": [
+                "sky"
+              ],
+              "etymon_terms": [
+                "blue"
+              ],
+              "citation": "Skeat s.v. SKY",
+              "sensor": "skeat_etym_chain",
+              "entry_head": "SKY, the clouds, the heavens. (Scand.) M.E. shie, skye, in the sense of ‘ cloud "
+            }
+          ],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.09816500047054533
+        }
+      }
+    ],
+    "en:owen": [
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.0017500162585788077,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.040398064262415934
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.0029658281017182,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.05585407118096172
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.025480691520165896,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": -0.05252334006500919
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": true,
+          "fires_bool": true,
+          "scalar_check1": -0.0272820324994891,
+          "carriers": [
+            "around"
+          ],
+          "fires": [
+            {
+              "word": "around",
+              "carriers": [
+                "around"
+              ],
+              "etymon_terms": [
+                "black"
+              ],
+              "citation": "Skeat s.v. AROUND",
+              "sensor": "skeat_etym_chain",
+              "entry_head": "AROUND, prep. and adv., on all sides of, on every side. (Hybrid ; E. and F.) Spe"
+            }
+          ],
+          "check1_rule": "per-word: the fired word itself must trigger (her walk 07-26; attribution never migrates)",
+          "check1_cut": 0.014943544323258378,
+          "check1_tier": "ADOPTED (flagship)",
+          "fires_three_check": false,
+          "check1_line_ghost_candidates": [
+            "three"
+          ]
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.024459624610541675
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": true,
+          "fires_bool": true,
+          "scalar_check1": -0.02208771859171369,
+          "carriers": [
+            "sound"
+          ],
+          "fires": [
+            {
+              "word": "sound",
+              "carriers": [
+                "sound"
+              ],
+              "etymon_terms": [
+                "brown",
+                "red",
+                "yellow"
+              ],
+              "citation": "Skeat s.v. SOUND",
+              "sensor": "skeat_etym_chain",
+              "entry_head": "SOUND. 575   Sour, q.v. Hence also we find A.S. stire, sorrel, Cockayne’s® SOT, "
+            }
+          ],
+          "check1_rule": "per-word: the fired word itself must trigger (her walk 07-26; attribution never migrates)",
+          "check1_cut": 0.014943544323258378,
+          "check1_tier": "ADOPTED (flagship)",
+          "check1_trigger_token": "sound",
+          "check1_trigger_delta": 0.019041707896173377,
+          "fires_three_check": true
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.36501540465257315
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.027743549634278795,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.13778660617855565
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.01465672063942668,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.10281179539382759
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.051129886978770564,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.012480044017875258
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.006592780926659343,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.2663116719869543
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.012750306102567492,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.08623489469277396
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.023530679887869645,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.13067914896463606
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.01417386898473672,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.07042601614515989
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.030124731950508698,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.12532100061729023
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": true,
+          "fires_bool": true,
+          "scalar_check1": 0.008629930559272785,
+          "carriers": [
+            "sound"
+          ],
+          "fires": [
+            {
+              "word": "sound",
+              "carriers": [
+                "sound"
+              ],
+              "etymon_terms": [
+                "brown",
+                "red",
+                "yellow"
+              ],
+              "citation": "Skeat s.v. SOUND",
+              "sensor": "skeat_etym_chain",
+              "entry_head": "SOUND. 575   Sour, q.v. Hence also we find A.S. stire, sorrel, Cockayne’s® SOT, "
+            }
+          ],
+          "check1_rule": "per-word: the fired word itself must trigger (her walk 07-26; attribution never migrates)",
+          "check1_cut": 0.014943544323258378,
+          "check1_tier": "ADOPTED (flagship)",
+          "fires_three_check": false,
+          "check1_line_ghost_candidates": [
+            "hurts",
+            "few",
+            "that"
+          ]
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.13133539488634866
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": false,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.06759724699684191,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.010122077344744806
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.0013463960441665486,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.1159678440770987
+        }
+      }
+    ],
+    "en:waley_1918": [
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.028393106358088966,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.0291491351585176
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.006945495709731804,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": -0.0002068230729036025
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.009845370756373302,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.01615036520421856
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.05140935358972487,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": -0.02130382122777994
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.009326016773264036,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.4036023946257969
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.015253034051036864,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.275968505377715
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.02304186439932452,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.11212857647235223
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.04211717348011071,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.025622371960476793
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.04055652570569036,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.13946587267964566
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.012348826764407933,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": -0.05432463286012839
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.0002777037633884096,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.09260541576918482
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.007274422689577538,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.019307020003474513
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.007854521467641942,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.000537701341642138
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.0124481180166581,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.062196433627376244
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": true,
+          "fires_bool": true,
+          "scalar_check1": 0.05420365360033971,
+          "carriers": [
+            "wild"
+          ],
+          "fires": [
+            {
+              "word": "wild",
+              "carriers": [
+                "wild"
+              ],
+              "etymon_terms": [
+                "red"
+              ],
+              "citation": "Skeat s.v. WILD",
+              "sensor": "skeat_etym_chain",
+              "entry_head": "WILD, self-willed, violent, untamed, uncivilised, savage, desert. (E.) In Barbou"
+            }
+          ],
+          "check1_rule": "per-word: the fired word itself must trigger (her walk 07-26; attribution never migrates)",
+          "check1_cut": 0.014943544323258378,
+          "check1_tier": "ADOPTED (flagship)",
+          "fires_three_check": false,
+          "check1_line_ghost_candidates": [
+            "become",
+            "two"
+          ]
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": -0.02443726456484879
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.0072630513776195844,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.12054735974397143
+        }
+      }
+    ],
+    "en:watson": [
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.01009802542713676,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.02144070471528816
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": false,
+          "carrier_present": true,
+          "fires_bool": false,
+          "scalar_check1": -0.003988668790490278,
+          "carriers": [
+            "sky"
+          ],
+          "fires": [
+            {
+              "word": "sky",
+              "carriers": [
+                "sky"
+              ],
+              "etymon_terms": [
+                "blue"
+              ],
+              "citation": "Skeat s.v. SKY",
+              "sensor": "skeat_etym_chain",
+              "entry_head": "SKY, the clouds, the heavens. (Scand.) M.E. shie, skye, in the sense of ‘ cloud "
+            }
+          ],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.08269838766721035
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.019771528768035444,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": -0.024430916901551736
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.00868385199023659,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.01045564700524847
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": true,
+          "fires_bool": true,
+          "scalar_check1": -0.021546197251837894,
+          "carriers": [
+            "sound"
+          ],
+          "fires": [
+            {
+              "word": "sound",
+              "carriers": [
+                "sound"
+              ],
+              "etymon_terms": [
+                "brown",
+                "red",
+                "yellow"
+              ],
+              "citation": "Skeat s.v. SOUND",
+              "sensor": "skeat_etym_chain",
+              "entry_head": "SOUND. 575   Sour, q.v. Hence also we find A.S. stire, sorrel, Cockayne’s® SOT, "
+            }
+          ],
+          "check1_rule": "per-word: the fired word itself must trigger (her walk 07-26; attribution never migrates)",
+          "check1_cut": 0.014943544323258378,
+          "check1_tier": "ADOPTED (flagship)",
+          "check1_trigger_token": "sound",
+          "check1_trigger_delta": 0.019226988596294105,
+          "fires_three_check": true
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.24670977520307136
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.002297401664242948,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.09856119236165538
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.005813585783597886,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.16913449470584613
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.013053596275548163,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": -0.025064163033843637
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.013882552917716855,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.06779254811744638
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.024145792688047257,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.05237591612488542
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.009943806672059846,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.09065016641774026
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.03605100609517399,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.1039249441208162
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.0386239718362124,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.11587818154658416
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.012999720607330775,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.07454318550233024
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.022501546073967767,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.010048020042775233
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": false,
+          "carrier_present": true,
+          "fires_bool": false,
+          "scalar_check1": 0.01972429672186076,
+          "carriers": [
+            "sky"
+          ],
+          "fires": [
+            {
+              "word": "sky",
+              "carriers": [
+                "sky"
+              ],
+              "etymon_terms": [
+                "blue"
+              ],
+              "citation": "Skeat s.v. SKY",
+              "sensor": "skeat_etym_chain",
+              "entry_head": "SKY, the clouds, the heavens. (Scand.) M.E. shie, skye, in the sense of ‘ cloud "
+            }
+          ],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.06453345442798226
+        }
+      }
+    ],
+    "en:xu_yuanchong": [
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.012852007993907826,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.024517048687837703
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.019065673864560262,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.047750512213971426
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.031401484530823774,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.0033958258423070313
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.02615071535145335,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": -0.044583698169051736
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.019146801663514554,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.24745680855923657
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": true,
+          "fires_bool": true,
+          "scalar_check1": 0.01930379149571699,
+          "carriers": [
+            "sound"
+          ],
+          "fires": [
+            {
+              "word": "sound",
+              "carriers": [
+                "sound"
+              ],
+              "etymon_terms": [
+                "brown",
+                "red",
+                "yellow"
+              ],
+              "citation": "Skeat s.v. SOUND",
+              "sensor": "skeat_etym_chain",
+              "entry_head": "SOUND. 575   Sour, q.v. Hence also we find A.S. stire, sorrel, Cockayne’s® SOT, "
+            }
+          ],
+          "check1_rule": "per-word: the fired word itself must trigger (her walk 07-26; attribution never migrates)",
+          "check1_cut": 0.014943544323258378,
+          "check1_tier": "ADOPTED (flagship)",
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.16405534665034135
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.03664406247510532,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.16173179884041894
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.021994066265339937,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": -0.02513360079855908
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.011265860168869261,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.26339123077578624
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.012062757303738925,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.14679601904504608
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -4.602807938085263e-05,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.10402846057865363
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.0005211146195842967,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.08274328106725473
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.048039088180895986,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.09038058187659215
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.006362930864994744,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.043551610446577155
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.0011993297761761085,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.1711013661881039
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.01718433200800009,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": false,
+          "reason": "no en-etymon inventory (Skeat FIELD_TERMS covers colour/dark only)",
+          "scalar_check1": 0.03858608902689475
+        }
+      }
+    ],
+    "zh:gushi19_05": [
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.015283672009310717,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.02319380772193498,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.01667972363804275,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.0013106217989866387,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.034093343448470655,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.06415759633369426,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.017153924902839783,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.02416883985211206,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.03391507183488564,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": false,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.3093925558797831,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.006399829769490021,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": false,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.17358659805574483,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.02633283929878378,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.03625513611011998,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.01366839867995264,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.06048274948020987,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.01658354580510714,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": false,
+          "carrier_present": true,
+          "fires_bool": false,
+          "scalar_check1": 0.04743843965798447,
+          "carriers": [
+            "商"
+          ],
+          "fires": [
+            {
+              "word": "清商",
+              "carriers": [
+                "商"
+              ],
+              "receipts": [
+                {
+                  "char": "商"
+                }
+              ],
+              "sensor": "hownet_single_char_inventory[sound]",
+              "word_hownet_realized": false
+            }
+          ],
+          "fires_three_check": false
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.01915591728079916,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": true,
+          "fires_bool": true,
+          "scalar_check1": 0.08705478807156636,
+          "carriers": [
+            "曲"
+          ],
+          "fires": [
+            {
+              "word": "中曲",
+              "carriers": [
+                "曲"
+              ],
+              "receipts": [
+                {
+                  "char": "曲"
+                }
+              ],
+              "sensor": "hownet_single_char_inventory[sound]",
+              "word_hownet_realized": false
+            }
+          ],
+          "check1_rule": "per-word: the fired word itself must trigger (her walk 07-26; attribution never migrates)",
+          "check1_cut": 0.02417336407884733,
+          "check1_tier": "SUGGESTED boundary (her ruling 07-26 — lower confidence, declared)",
+          "check1_trigger_token": "中曲",
+          "check1_trigger_delta": 0.06521770531444634,
+          "fires_three_check": true
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.02557612271609478,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": true,
+          "fires_bool": true,
+          "scalar_check1": 0.14664454987371003,
+          "carriers": [
+            "弹"
+          ],
+          "fires": [
+            {
+              "word": "一弹",
+              "carriers": [
+                "弹"
+              ],
+              "receipts": [
+                {
+                  "char": "弹"
+                }
+              ],
+              "sensor": "hownet_single_char_inventory[sound]",
+              "word_hownet_realized": false
+            }
+          ],
+          "check1_rule": "per-word: the fired word itself must trigger (her walk 07-26; attribution never migrates)",
+          "check1_cut": 0.02417336407884733,
+          "check1_tier": "SUGGESTED boundary (her ruling 07-26 — lower confidence, declared)",
+          "check1_trigger_token": "一弹",
+          "check1_trigger_delta": 0.09485272240971696,
+          "fires_three_check": true
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.011403176669028554,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.06374344262387384,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.01374799334498345,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": false,
+          "carrier_present": true,
+          "fires_bool": false,
+          "scalar_check1": 0.09587819274973536,
+          "carriers": [
+            "歌"
+          ],
+          "fires": [
+            {
+              "word": "歌者",
+              "carriers": [
+                "歌"
+              ],
+              "receipts": [
+                {
+                  "char": "歌"
+                }
+              ],
+              "sensor": "hownet_single_char_inventory[sound]",
+              "word_hownet_realized": false
+            }
+          ],
+          "fires_three_check": false
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.003019685485090507,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": false,
+          "carrier_present": true,
+          "fires_bool": false,
+          "scalar_check1": 0.10391852902533132,
+          "carriers": [
+            "音"
+          ],
+          "fires": [
+            {
+              "word": "知音",
+              "carriers": [
+                "音"
+              ],
+              "receipts": [
+                {
+                  "char": "音"
+                }
+              ],
+              "sensor": "hownet_single_char_inventory[sound]",
+              "word_hownet_realized": false
+            }
+          ],
+          "fires_three_check": false
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.02062861119275135,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": -0.011892750444217282,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        }
+      },
+      {
+        "color": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.019026598331228838,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        },
+        "sound": {
+          "available": true,
+          "boolean_silent": true,
+          "carrier_present": false,
+          "fires_bool": false,
+          "scalar_check1": 0.10876309540006748,
+          "carriers": [],
+          "fires": [],
+          "fires_three_check": false
+        }
+      }
+    ]
+  },
+  "referent_row": {
+    "en:birrell": [
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      }
+    ],
+    "en:owen": [
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      }
+    ],
+    "en:waley_1918": [
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      }
+    ],
+    "en:watson": [
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      }
+    ],
+    "en:xu_yuanchong": [
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here.",
+        "_line_redacted": true
+      }
+    ],
+    "zh:gushi19_05": [
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      },
+      {
+        "available": true,
+        "field": "color",
+        "referent_trigger_words": [],
+        "trigger_source": "committed definition-witness json (where covered)",
+        "ccfd_context_only": "lexical_resources/impression_norms/ccfd_2021 — TRUTH-side context, NEVER a trigger; cited not enumerated (openpyxl absent)",
+        "degree": "credentialed meter EXISTS — word_latent_v5_referent_color_54.py (color_salience_axis_48.npz key 'axis', LaBSE; attempt-6 F1 .800 precision 1.000 floor .70 THIN n=6, 2026-07-22). Per-line degree RIDES the line colour scalar (same axis/encoder law, read at line grain); the meter's word-grain protocol does NOT re-run here."
+      }
+    ]
+  },
+  "referent_per_line_colour": {
+    "tier": "calibration PASS + DISCRIMINATION CREDENTIAL (sealed exam +.171; ruled-key v2 tables)",
+    "label": "lexical type-prior (her Q5c ruling) — what the chosen word carries in general usage; NOT an in-line measurement",
+    "join_sha256": "aaaa8b99db8f7048f5e3e6600d6e74c532d1c7b83f68d867ec5def382b5ea0af",
+    "board_data": {
+      "null_stats": {
+        "n_control": 61,
+        "mean": -6.420571089658448e-05,
+        "sd": 0.0035735214592864527,
+        "degenerate": false
+      },
+      "renderings": {
+        "zh:gushi19_05": []
+      }
+    }
+  },
+  "sound_referent_per_line": {
+    "tier": "type-prior (her Q5c); sound sealed-exam +.120; SUGGESTED per-line (occurrence lookup, not in-line measurement)",
+    "source_sha256": "bbc0f5fe37c729ad5b1956c8b273b8627dc4315db34e26e4b9a4eca11338cb44",
+    "n_pool": 82,
+    "renderings": {
+      "zh:gushi19_05": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "word": "风",
+            "charge": 0.0038163051540299787,
+            "z": 0.8119995840068365,
+            "call": false,
+            "role": "positive"
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  "consider_exhibit": {
+    "word": "consider",
+    "field_outside_shelf": "star",
+    "found": true,
+    "terms": [
+      "constellation",
+      "sidereal",
+      "sidus",
+      "star"
+    ],
+    "citation": "Skeat s.v. CONSIDER",
+    "note": "L-F5: the founding example (sidus/star inside consider); 'star' is OUTSIDE the five-field shelf — informational exhibit."
+  },
+  "transitions": {
+    "en:birrell": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    },
+    "en:owen": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    },
+    "en:waley_1918": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    },
+    "en:watson": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    },
+    "en:xu_yuanchong": {
+      "fields_domain": [
+        "color",
+        "sound"
+      ]
+    }
+  }
+}

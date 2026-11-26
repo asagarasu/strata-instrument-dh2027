@@ -1,0 +1,28 @@
+{
+ "field": "color",
+ "gate": true,
+ "n_rows": 867,
+ "committed": {
+  "STIRRED": 267,
+  "UNHEARD": 158,
+  "GHOST-CARRY": 242,
+  "ECHO": 40,
+  "SURVIVAL": 70,
+  "LATENT-INVENTION": 11,
+  "GHOST-GROUNDED": 7,
+  "RENDERED": 31,
+  "DEFORMATION": 16,
+  "INVENTION": 24,
+  "PARTIAL-LOSS": 1
+ },
+ "committed_sum": 867,
+ "both_text_total": 864,
+ "n_stated": 127,
+ "n_ghost": 438,
+ "n_absent": 302,
+ "both_text_stated": 125,
+ "both_text_ghost": 437,
+ "both_text_absent": 302,
+ "self_contained": true,
+ "mt_removed": true
+}

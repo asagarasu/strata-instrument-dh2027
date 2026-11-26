@@ -1,0 +1,119 @@
+{
+ "what": "news-normed relative line-scalar z — per-(lang,field) mu/sigma",
+ "registration": "news_norms_z_registration_0728_62.md",
+ "date": "2026-07-28",
+ "chair": "#62",
+ "certificates": {
+  "en": 0.0,
+  "zh": 0.0,
+  "de": 0.0,
+  "fr": 0.0
+ },
+ "anchor_delta": 0.0,
+ "axes": {
+  "color": {
+   "npz": "color_salience_axis_48.npz",
+   "key": "axis"
+  },
+  "sound": {
+   "npz": "sound_salience_axis_v3_49.npz",
+   "key": "axis"
+  }
+ },
+ "fields": {
+  "color": {
+   "en": {
+    "mu": 0.002035738221488095,
+    "sigma": 0.02587762421274715,
+    "n": 10000,
+    "p5": -0.0391021964474009,
+    "p50": 0.0017036642374624366,
+    "p95": 0.04434950482061283
+   },
+   "zh": {
+    "mu": 0.0020690579188771684,
+    "sigma": 0.02875445552116214,
+    "n": 10000,
+    "p5": -0.04227703925267373,
+    "p50": 0.001128566148325432,
+    "p95": 0.0479587208357848
+   },
+   "de": {
+    "mu": -1.3912851721046937e-05,
+    "sigma": 0.025992046916539165,
+    "n": 10000,
+    "p5": -0.04093190421141366,
+    "p50": -0.0007236626271445758,
+    "p95": 0.042339755622843304
+   },
+   "fr": {
+    "mu": -0.0035309961608789246,
+    "sigma": 0.025808915815863497,
+    "n": 10000,
+    "p5": -0.04439731633514947,
+    "p50": -0.004200857992590199,
+    "p95": 0.03797383482923145
+   }
+  },
+  "sound": {
+   "en": {
+    "mu": 0.004459650691181136,
+    "sigma": 0.035720805725440924,
+    "n": 10000,
+    "p5": -0.05240292760867746,
+    "p50": 0.0033363854828942115,
+    "p95": 0.06364304981315608
+   },
+   "zh": {
+    "mu": 0.0012316109491781971,
+    "sigma": 0.041081645100817715,
+    "n": 10000,
+    "p5": -0.06118082700734357,
+    "p50": -0.0011031025275450431,
+    "p95": 0.0693658485733453
+   },
+   "de": {
+    "mu": -0.001404847796573503,
+    "sigma": 0.03638112196162296,
+    "n": 10000,
+    "p5": -0.05921173452108854,
+    "p50": -0.0025292866111082946,
+    "p95": 0.060204779679268405
+   },
+   "fr": {
+    "mu": -0.0011104216958689682,
+    "sigma": 0.036943140006537714,
+    "n": 10000,
+    "p5": -0.05822338636267933,
+    "p50": -0.0024951838368510457,
+    "p95": 0.06026215147825257
+   }
+  }
+ },
+ "provenance": {
+  "en": {
+   "corpus_id": "eng_news_2025_1M",
+   "source_file": "lexical_resources/leipzig_en/leipzig_en_sentences.txt",
+   "source_sha256": "19ca4fb4d30f327860af26b7c3f3458976e4adb8703d98e484d9857b8a7ae7b0",
+   "tarball_sha256": null
+  },
+  "zh": {
+   "corpus_id": "zho_news_2020_300K",
+   "source_file": "lexical_resources/leipzig_zh/zho_news_2020_300K/zho_news_2020_300K-sentences.txt",
+   "source_sha256": "869ac7ceb53b4da0bdd9a4cd427316f184cca25409ed53456c00bbefe2e39ac3",
+   "tarball_sha256": "28e6d92f35ea8c0eea20b7329407384905e16e9394941f02d0fcf451c5da4543"
+  },
+  "de": {
+   "corpus_id": "deu_news_2024_300K",
+   "source_file": "lexical_resources/leipzig_de/leipzig_de_sentences.txt",
+   "source_sha256": "4511291a70a31b82cf3a8b5c878bd31c262c247e608cc4bd91e139799b0152a5",
+   "tarball_sha256": "9483168103f47a41380f0c164012c979f788af161867c1645249d3b4c5cbb6a8"
+  },
+  "fr": {
+   "corpus_id": "fra_news_2024_300K",
+   "source_file": "lexical_resources/leipzig_fr/leipzig_fr_sentences.txt",
+   "source_sha256": "b47280881536a50f671cc764c785c0dce87966e7e51521bf630d49e54a1f11d7",
+   "tarball_sha256": "66e99462efbe1feb71c0239eb795fc405de220cdef174971d87104770f6c4103"
+  }
+ }
+}

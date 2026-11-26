@@ -1,0 +1,270 @@
+{
+ "what": "findings v5.1 — the star-reversal era, census of record for COUNTS (salience-positive trigger + fr star retirement; token-ghost law and PI-approved alignments carried from v4.3)",
+ "date": "2026-07-28",
+ "chair": "#60",
+ "law": "linegrain_law_60 @ ghost-pinned-at-word; alignment files corpus/alignments/ (chair-verified, PI-approved)",
+ "supersedes": "findings_v50 (salience-positive era), v49, v4x line",
+ "totals_full_stack": {
+  "GHOST-CARRY": 657,
+  "STIRRED": 321,
+  "UNHEARD": 300,
+  "RENDERED": 125,
+  "SURVIVAL": 85,
+  "ECHO": 53,
+  "INVENTION": 34,
+  "DEFORMATION": 18,
+  "LATENT-INVENTION": 11,
+  "GHOST-GROUNDED": 11,
+  "REVIVAL": 8,
+  "LATENT-ECHO": 2,
+  "PARTIAL-LOSS": 1
+ },
+ "totals_suggestive_starred": {
+  "STIRRED": 116,
+  "UNHEARD": 35,
+  "INVENTION": 29,
+  "GHOST-CARRY": 7,
+  "DEFORMATION": 5,
+  "LATENT-INVENTION": 4
+ },
+ "comparisons_scored": 1822,
+ "wording_only_census": {
+  "UNHEARD": 387,
+  "INVENTION": 120,
+  "SURVIVAL": 85,
+  "STIRRED": 77,
+  "RENDERED": 76,
+  "DEFORMATION": 73,
+  "GHOST-CARRY": 32,
+  "ECHO": 4
+ },
+ "changed_verdicts_total": 1403,
+ "change_matrix": {
+  "(silent) → STIRRED": 407,
+  "(silent) → GHOST-CARRY": 308,
+  "UNHEARD → GHOST-CARRY": 277,
+  "(silent) → UNHEARD": 229,
+  "DEFORMATION → ECHO": 49,
+  "INVENTION → RENDERED": 49,
+  "STIRRED → GHOST-CARRY": 47,
+  "(silent) → LATENT-INVENTION": 15,
+  "INVENTION → REVIVAL": 8,
+  "(silent) → GHOST-GROUNDED": 7,
+  "UNHEARD → GHOST-GROUNDED": 4,
+  "(silent) → LATENT-ECHO": 2,
+  "DEFORMATION → PARTIAL-LOSS": 1
+ },
+ "per_board": {
+  "sonnet18": {
+   "GHOST-CARRY": 92,
+   "UNHEARD": 72,
+   "STIRRED": 36,
+   "ECHO": 10,
+   "DEFORMATION": 6,
+   "RENDERED": 5,
+   "SURVIVAL": 4,
+   "LATENT-INVENTION": 2,
+   "INVENTION": 2,
+   "GHOST-GROUNDED": 1
+  },
+  "qingqing": {
+   "GHOST-CARRY": 51,
+   "STIRRED": 40,
+   "UNHEARD": 30,
+   "SURVIVAL": 21,
+   "RENDERED": 8,
+   "DEFORMATION": 3,
+   "ECHO": 3,
+   "INVENTION": 1,
+   "LATENT-INVENTION": 1,
+   "GHOST-GROUNDED": 1
+  },
+  "tiaotiao": {
+   "GHOST-CARRY": 49,
+   "STIRRED": 22,
+   "UNHEARD": 21,
+   "RENDERED": 6,
+   "INVENTION": 5,
+   "SURVIVAL": 4,
+   "LATENT-INVENTION": 3,
+   "ECHO": 2,
+   "GHOST-GROUNDED": 2
+  },
+  "xibei": {
+   "STIRRED": 40,
+   "GHOST-CARRY": 30,
+   "SURVIVAL": 15,
+   "UNHEARD": 15,
+   "RENDERED": 10,
+   "ECHO": 9,
+   "REVIVAL": 8,
+   "INVENTION": 3,
+   "LATENT-INVENTION": 2,
+   "LATENT-ECHO": 2,
+   "DEFORMATION": 1
+  },
+  "albatros": {
+   "GHOST-CARRY": 94,
+   "STIRRED": 93,
+   "UNHEARD": 34,
+   "INVENTION": 14,
+   "SURVIVAL": 11,
+   "RENDERED": 9,
+   "ECHO": 6,
+   "DEFORMATION": 3,
+   "GHOST-GROUNDED": 3,
+   "LATENT-INVENTION": 1
+  },
+  "correspondances": {
+   "GHOST-CARRY": 114,
+   "STIRRED": 52,
+   "RENDERED": 39,
+   "UNHEARD": 22,
+   "SURVIVAL": 19,
+   "ECHO": 18,
+   "DEFORMATION": 7,
+   "INVENTION": 5,
+   "GHOST-GROUNDED": 1
+  },
+  "invitation": {
+   "GHOST-CARRY": 156,
+   "UNHEARD": 107,
+   "STIRRED": 100,
+   "RENDERED": 29,
+   "INVENTION": 22,
+   "SURVIVAL": 11,
+   "DEFORMATION": 3,
+   "GHOST-GROUNDED": 2,
+   "LATENT-INVENTION": 1
+  },
+  "elevation": {
+   "GHOST-CARRY": 78,
+   "STIRRED": 54,
+   "UNHEARD": 34,
+   "RENDERED": 19,
+   "INVENTION": 11,
+   "ECHO": 5,
+   "LATENT-INVENTION": 5,
+   "PARTIAL-LOSS": 1,
+   "GHOST-GROUNDED": 1
+  }
+ },
+ "per_field": {
+  "color": {
+   "STIRRED": 267,
+   "GHOST-CARRY": 242,
+   "UNHEARD": 158,
+   "SURVIVAL": 70,
+   "ECHO": 40,
+   "RENDERED": 31,
+   "INVENTION": 24,
+   "DEFORMATION": 16,
+   "LATENT-INVENTION": 11,
+   "GHOST-GROUNDED": 7,
+   "PARTIAL-LOSS": 1
+  },
+  "sound": {
+   "GHOST-CARRY": 422,
+   "UNHEARD": 177,
+   "STIRRED": 170,
+   "RENDERED": 94,
+   "INVENTION": 39,
+   "SURVIVAL": 15,
+   "ECHO": 13,
+   "REVIVAL": 8,
+   "DEFORMATION": 7,
+   "GHOST-GROUNDED": 4,
+   "LATENT-INVENTION": 4,
+   "LATENT-ECHO": 2
+  }
+ },
+ "seat_class": {
+  "human": {
+   "GHOST-CARRY": 664,
+   "STIRRED": 437,
+   "UNHEARD": 335,
+   "RENDERED": 125,
+   "SURVIVAL": 85,
+   "INVENTION": 63,
+   "ECHO": 53,
+   "DEFORMATION": 23,
+   "LATENT-INVENTION": 15,
+   "GHOST-GROUNDED": 11,
+   "REVIVAL": 8,
+   "LATENT-ECHO": 2,
+   "PARTIAL-LOSS": 1
+  }
+ },
+ "unheard": {
+  "human_total": 335,
+  "by_seat_top": {
+   "invitation/zh:dai_wangshu": 19,
+   "invitation/zh:guo_hongan": 18,
+   "invitation/en:millay": 17,
+   "invitation/zh:qian_chunqi": 16,
+   "invitation/en:aggeler": 13,
+   "invitation/en:campbell": 13,
+   "invitation/en:wilbur": 11,
+   "sonnet18/zh:tu_an_1955": 10,
+   "sonnet18/jp:tsubouchi": 9,
+   "elevation/zh:guo_hongan": 9,
+   "sonnet18/de:bodenstedt_1862": 8,
+   "sonnet18/de:wolff_1903": 8
+  }
+ },
+ "aligned_via_file": [
+  "qingqing/de:bethge_1907",
+  "qingqing/en:pound_1915",
+  "qingqing/en:waley_1918",
+  "tiaotiao/de:forke_1899",
+  "invitation/zh:guo_hongan"
+ ],
+ "line_residual_registry": [
+  {
+   "board": "sonnet18",
+   "rid": "zh:liang_zongdai",
+   "line": 2,
+   "field": "color",
+   "reading": 0.0458
+  },
+  {
+   "board": "correspondances",
+   "rid": "zh:qian_chunqi",
+   "line": 13,
+   "field": "sound",
+   "reading": 0.108
+  },
+  {
+   "board": "elevation",
+   "rid": "zh:guo_hongan",
+   "line": 14,
+   "field": "sound",
+   "reading": 0.0972
+  }
+ ],
+ "translator_additions_declared": [
+  {
+   "board": "qingqing",
+   "seat": "de:bethge_1907",
+   "seat_line": 13,
+   "note": "Bethge's appended moral line 1: 'Hat man ein Kleinod, soll mans gut verwahren.' ",
+   "field_fires": []
+  },
+  {
+   "board": "qingqing",
+   "seat": "de:bethge_1907",
+   "seat_line": 14,
+   "note": "Bethge's appended moral line 2: 'Herr Gatte, Euer Kleinod hat zwei Füße:' — adde",
+   "field_fires": []
+  },
+  {
+   "board": "qingqing",
+   "seat": "de:bethge_1907",
+   "seat_line": 15,
+   "note": "Bethge's appended moral line 3: 'Gebt acht, daß Euch das Kleinod nicht entwischt",
+   "field_fires": []
+  }
+ ],
+ "declared": [],
+ "header_relabelled": "#63, 2026-07-29 — header only, data untouched (the v4.3/#60 label was wrapper heritage); reporting labels live in findings_v6 per census_coverage_relabel_registration_0729_63.md"
+}
